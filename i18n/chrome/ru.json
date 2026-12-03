@@ -1,0 +1,223 @@
+{
+ "page": "chrome",
+ "lang": "ru",
+ "items": [
+  {
+   "id": 1,
+   "kind": "chrome",
+   "where": "tab_take: first tab on the front page, gold: jumps to the three steps that get you started",
+   "en": "Take a note",
+   "t": "Взять купюру"
+  },
+  {
+   "id": 2,
+   "kind": "chrome",
+   "where": "tab_home: first tab on every other page",
+   "en": "Home",
+   "t": "Главная"
+  },
+  {
+   "id": 3,
+   "kind": "chrome",
+   "where": "tab_litepaper: tab: the short paper",
+   "en": "Litepaper",
+   "t": "Краткое описание"
+  },
+  {
+   "id": 4,
+   "kind": "chrome",
+   "where": "tab_whitepaper: tab: the full technical paper, which exists ONLY IN ENGLISH — in other languages say so briefly, e.g. 'Whitepaper (EN)'",
+   "en": "Whitepaper",
+   "t": "Whitepaper (англ.)"
+  },
+  {
+   "id": 5,
+   "kind": "chrome",
+   "where": "tab_faq: tab: the questions-and-answers page",
+   "en": "Questions",
+   "t": "Вопросы"
+  },
+  {
+   "id": 6,
+   "kind": "chrome",
+   "where": "tab_companies: tab: the page for businesses",
+   "en": "Companies",
+   "t": "Компаниям"
+  },
+  {
+   "id": 7,
+   "kind": "chrome",
+   "where": "tab_about: tab: who we are",
+   "en": "About",
+   "t": "О нас"
+  },
+  {
+   "id": 8,
+   "kind": "chrome",
+   "where": "pages_label: screen-reader label for the row of tabs",
+   "en": "Pages",
+   "t": "Страницы"
+  },
+  {
+   "id": 9,
+   "kind": "chrome",
+   "where": "note_label: screen-reader label for the header, which is drawn as a banknote",
+   "en": "Marigold specimen note",
+   "t": "Образец купюры Marigold"
+  },
+  {
+   "id": 10,
+   "kind": "chrome",
+   "where": "flower_alt: description of the flower picture",
+   "en": "Marigold flower",
+   "t": "Цветок Marigold"
+  },
+  {
+   "id": 11,
+   "kind": "chrome",
+   "where": "specimen: printed on the banknote header as 'Nº 000004 — specimen', like a sample banknote",
+   "en": "specimen",
+   "t": "образец"
+  },
+  {
+   "id": 12,
+   "kind": "chrome",
+   "where": "to_top: label of the round button that scrolls back up",
+   "en": "Back to the top",
+   "t": "Наверх"
+  },
+  {
+   "id": 13,
+   "kind": "chrome",
+   "where": "theme_label: screen-reader label of the sun/moon button",
+   "en": "Switch between day and night",
+   "t": "Переключить день и ночь"
+  },
+  {
+   "id": 14,
+   "kind": "chrome",
+   "where": "lang_label: screen-reader label of the language picker",
+   "en": "Language",
+   "t": "Язык"
+  },
+  {
+   "id": 15,
+   "kind": "chrome",
+   "where": "footer1: footer line",
+   "en": "No token sale. No presale. Nothing to buy yet.",
+   "t": "Никаких продаж токенов. Никакого пресейла. Покупать пока нечего."
+  },
+  {
+   "id": 16,
+   "kind": "chrome",
+   "where": "footer2: footer line",
+   "en": "When there is something real, it will be here.",
+   "t": "Когда появится что-то настоящее, оно будет здесь."
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "home_tagline: the front page's line on the banknote header, under the name",
+   "en": "Digital cash in fixed notes of <strong>1, 10, 100</strong> and <strong>1,000</strong>.<br>Notes you hold, hand over, and understand.",
+   "t": "Цифровые наличные в купюрах по <strong>1, 10, 100</strong> и <strong>1000</strong>.<br>Купюры, которые можно держать, передавать и понимать."
+  },
+  {
+   "id": 18,
+   "kind": "chrome",
+   "where": "home_status: small gold line on the front page's banknote, a link to the three steps",
+   "en": "Public testnet · open",
+   "t": "Публичная тестовая сеть · открыта"
+  },
+  {
+   "id": 19,
+   "kind": "chrome",
+   "where": "litepaper_status: small gold line on the litepaper's banknote header",
+   "en": "Litepaper · eight languages",
+   "t": "Краткое описание · восемь языков"
+  },
+  {
+   "id": 20,
+   "kind": "chrome",
+   "where": "faq_title: the questions page's title on its banknote header",
+   "en": "Questions",
+   "t": "Вопросы"
+  },
+  {
+   "id": 21,
+   "kind": "chrome",
+   "where": "faq_tag: the line under that title, lowercase in English",
+   "en": "short answers, with the trade-offs stated rather than smoothed over",
+   "t": "короткие ответы, где компромиссы названы прямо, а не сглажены"
+  },
+  {
+   "id": 22,
+   "kind": "chrome",
+   "where": "faq_status: small gold line on the same header",
+   "en": "Questions · and straight answers",
+   "t": "Вопросы · и прямые ответы"
+  },
+  {
+   "id": 23,
+   "kind": "chrome",
+   "where": "companies_title: the companies page's title on its banknote header",
+   "en": "For companies",
+   "t": "Для компаний"
+  },
+  {
+   "id": 24,
+   "kind": "chrome",
+   "where": "companies_tag: the line under that title, lowercase in English",
+   "en": "prove your records were there: a lane of your own on the chain",
+   "t": "докажите, что ваши записи существовали: собственная полоса в блокчейне"
+  },
+  {
+   "id": 25,
+   "kind": "chrome",
+   "where": "companies_status: small gold line on the same header",
+   "en": "For companies · anchoring",
+   "t": "Для компаний · якорение"
+  },
+  {
+   "id": 26,
+   "kind": "chrome",
+   "where": "about_title: the about page's title on its banknote header",
+   "en": "About",
+   "t": "О нас"
+  },
+  {
+   "id": 27,
+   "kind": "chrome",
+   "where": "about_tag: the line under that title, lowercase in English",
+   "en": "who we are, and the company behind Marigold",
+   "t": "кто мы и какая компания стоит за Marigold"
+  },
+  {
+   "id": 28,
+   "kind": "chrome",
+   "where": "about_status: small gold line on the same header",
+   "en": "About · marigold.cash",
+   "t": "О нас · marigold.cash"
+  },
+  {
+   "id": 29,
+   "kind": "chrome",
+   "where": "faucet_title: the faucet page's title on its banknote header",
+   "en": "The faucet",
+   "t": "Кран"
+  },
+  {
+   "id": 30,
+   "kind": "chrome",
+   "where": "faucet_tag: the line under that title, lowercase in English",
+   "en": "three real notes an hour, for the testnet",
+   "t": "три настоящие купюры в час для тестовой сети"
+  },
+  {
+   "id": 31,
+   "kind": "chrome",
+   "where": "faucet_status: small gold line on the same header",
+   "en": "Testnet faucet · 11.10 MAGLD a claim",
+   "t": "Кран тестовой сети · 11,10 MAGLD за раз"
+  }
+ ]
+}

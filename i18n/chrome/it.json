@@ -1,0 +1,223 @@
+{
+ "page": "chrome",
+ "lang": "it",
+ "items": [
+  {
+   "id": 1,
+   "kind": "chrome",
+   "where": "tab_take: first tab on the front page, gold: jumps to the three steps that get you started",
+   "en": "Take a note",
+   "t": "Prendi una banconota"
+  },
+  {
+   "id": 2,
+   "kind": "chrome",
+   "where": "tab_home: first tab on every other page",
+   "en": "Home",
+   "t": "Home"
+  },
+  {
+   "id": 3,
+   "kind": "chrome",
+   "where": "tab_litepaper: tab: the short paper",
+   "en": "Litepaper",
+   "t": "Litepaper"
+  },
+  {
+   "id": 4,
+   "kind": "chrome",
+   "where": "tab_whitepaper: tab: the full technical paper, which exists ONLY IN ENGLISH — in other languages say so briefly, e.g. 'Whitepaper (EN)'",
+   "en": "Whitepaper",
+   "t": "Whitepaper (EN)"
+  },
+  {
+   "id": 5,
+   "kind": "chrome",
+   "where": "tab_faq: tab: the questions-and-answers page",
+   "en": "Questions",
+   "t": "Domande"
+  },
+  {
+   "id": 6,
+   "kind": "chrome",
+   "where": "tab_companies: tab: the page for businesses",
+   "en": "Companies",
+   "t": "Aziende"
+  },
+  {
+   "id": 7,
+   "kind": "chrome",
+   "where": "tab_about: tab: who we are",
+   "en": "About",
+   "t": "Chi siamo"
+  },
+  {
+   "id": 8,
+   "kind": "chrome",
+   "where": "pages_label: screen-reader label for the row of tabs",
+   "en": "Pages",
+   "t": "Pagine"
+  },
+  {
+   "id": 9,
+   "kind": "chrome",
+   "where": "note_label: screen-reader label for the header, which is drawn as a banknote",
+   "en": "Marigold specimen note",
+   "t": "Banconota Marigold in facsimile"
+  },
+  {
+   "id": 10,
+   "kind": "chrome",
+   "where": "flower_alt: description of the flower picture",
+   "en": "Marigold flower",
+   "t": "Fiore di tagete (marigold)"
+  },
+  {
+   "id": 11,
+   "kind": "chrome",
+   "where": "specimen: printed on the banknote header as 'Nº 000004 — specimen', like a sample banknote",
+   "en": "specimen",
+   "t": "facsimile"
+  },
+  {
+   "id": 12,
+   "kind": "chrome",
+   "where": "to_top: label of the round button that scrolls back up",
+   "en": "Back to the top",
+   "t": "Torna su"
+  },
+  {
+   "id": 13,
+   "kind": "chrome",
+   "where": "theme_label: screen-reader label of the sun/moon button",
+   "en": "Switch between day and night",
+   "t": "Alterna giorno e notte"
+  },
+  {
+   "id": 14,
+   "kind": "chrome",
+   "where": "lang_label: screen-reader label of the language picker",
+   "en": "Language",
+   "t": "Lingua"
+  },
+  {
+   "id": 15,
+   "kind": "chrome",
+   "where": "footer1: footer line",
+   "en": "No token sale. No presale. Nothing to buy yet.",
+   "t": "Nessuna vendita di token. Nessuna prevendita. Non c'è ancora nulla da comprare."
+  },
+  {
+   "id": 16,
+   "kind": "chrome",
+   "where": "footer2: footer line",
+   "en": "When there is something real, it will be here.",
+   "t": "Quando ci sarà qualcosa di reale, sarà qui."
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "home_tagline: the front page's line on the banknote header, under the name",
+   "en": "Digital cash in fixed notes of <strong>1, 10, 100</strong> and <strong>1,000</strong>.<br>Notes you hold, hand over, and understand.",
+   "t": "Contante digitale in banconote di taglio fisso da <strong>1, 10, 100</strong> e <strong>1.000</strong>.<br>Banconote che tieni, passi di mano e capisci."
+  },
+  {
+   "id": 18,
+   "kind": "chrome",
+   "where": "home_status: small gold line on the front page's banknote, a link to the three steps",
+   "en": "Public testnet · open",
+   "t": "Rete di prova pubblica · aperta"
+  },
+  {
+   "id": 19,
+   "kind": "chrome",
+   "where": "litepaper_status: small gold line on the litepaper's banknote header",
+   "en": "Litepaper · eight languages",
+   "t": "Litepaper · otto lingue"
+  },
+  {
+   "id": 20,
+   "kind": "chrome",
+   "where": "faq_title: the questions page's title on its banknote header",
+   "en": "Questions",
+   "t": "Domande"
+  },
+  {
+   "id": 21,
+   "kind": "chrome",
+   "where": "faq_tag: the line under that title, lowercase in English",
+   "en": "short answers, with the trade-offs stated rather than smoothed over",
+   "t": "risposte brevi, con i compromessi detti chiaramente invece che smussati"
+  },
+  {
+   "id": 22,
+   "kind": "chrome",
+   "where": "faq_status: small gold line on the same header",
+   "en": "Questions · and straight answers",
+   "t": "Domande · e risposte schiette"
+  },
+  {
+   "id": 23,
+   "kind": "chrome",
+   "where": "companies_title: the companies page's title on its banknote header",
+   "en": "For companies",
+   "t": "Per le aziende"
+  },
+  {
+   "id": 24,
+   "kind": "chrome",
+   "where": "companies_tag: the line under that title, lowercase in English",
+   "en": "prove your records were there: a lane of your own on the chain",
+   "t": "dimostra che i tuoi documenti c'erano: una corsia tutta tua sulla catena"
+  },
+  {
+   "id": 25,
+   "kind": "chrome",
+   "where": "companies_status: small gold line on the same header",
+   "en": "For companies · anchoring",
+   "t": "Per le aziende · ancoraggio"
+  },
+  {
+   "id": 26,
+   "kind": "chrome",
+   "where": "about_title: the about page's title on its banknote header",
+   "en": "About",
+   "t": "Chi siamo"
+  },
+  {
+   "id": 27,
+   "kind": "chrome",
+   "where": "about_tag: the line under that title, lowercase in English",
+   "en": "who we are, and the company behind Marigold",
+   "t": "chi siamo, e la società dietro Marigold"
+  },
+  {
+   "id": 28,
+   "kind": "chrome",
+   "where": "about_status: small gold line on the same header",
+   "en": "About · marigold.cash",
+   "t": "Chi siamo · marigold.cash"
+  },
+  {
+   "id": 29,
+   "kind": "chrome",
+   "where": "faucet_title: the faucet page's title on its banknote header",
+   "en": "The faucet",
+   "t": "Il faucet"
+  },
+  {
+   "id": 30,
+   "kind": "chrome",
+   "where": "faucet_tag: the line under that title, lowercase in English",
+   "en": "three real notes an hour, for the testnet",
+   "t": "tre banconote vere all'ora, per la rete di prova"
+  },
+  {
+   "id": 31,
+   "kind": "chrome",
+   "where": "faucet_status: small gold line on the same header",
+   "en": "Testnet faucet · 11.10 MAGLD a claim",
+   "t": "Faucet della rete di prova · 11,10 MAGLD a ritiro"
+  }
+ ]
+}

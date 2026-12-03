@@ -1,0 +1,188 @@
+{
+ "page": "companies",
+ "lang": "ru",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold for companies — prove your records were there",
+   "t": "Marigold для компаний — докажите, что ваши записи существовали"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "A lane of your own on the Marigold chain: anchor your records' fingerprints in one transaction a batch, and let anyone verify them years later without asking you, us, or anyone.",
+   "t": "Собственная полоса в блокчейне Marigold: заякоривайте отпечатки своих записей одной транзакцией на пакет, и любой сможет проверить их годы спустя, не спрашивая ни вас, ни нас, ни кого-либо ещё."
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "Образец купюры Marigold: цифровые наличные в купюрах по 1, 10, 100 и 1000"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold for companies — prove your records were there",
+   "t": "Marigold для компаний — докажите, что ваши записи существовали"
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "A lane of your own on the Marigold chain: anchor your records' fingerprints in one transaction a batch, and let anyone verify them years later without asking you, us, or anyone.",
+   "t": "Собственная полоса в блокчейне Marigold: заякоривайте отпечатки своих записей одной транзакцией на пакет, и любой сможет проверить их годы спустя, не спрашивая ни вас, ни нас, ни кого-либо ещё."
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "If your business signs contracts, attendance sheets, invoices or reports, you will one day have to prove that a particular record existed on a particular day and has not been altered since. Marigold gives you a place on the chain to make that proof, and a way to check it that depends on nobody, us included.",
+   "t": "Если ваша компания подписывает договоры, табели учёта, счета или отчёты, однажды вам придётся доказать, что определённая запись существовала в определённый день и с тех пор не менялась. Marigold даёт вам место в блокчейне для такого доказательства и способ его проверить, не зависящий ни от кого, включая нас."
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "That place is a <strong>lane</strong>: your company's own corner of the chain, a four-letter tag, like a ticker symbol, that every entry you make carries. Anyone looking for your records finds them by that tag, and nobody else can make entries under it. You claim a lane once, with a single transaction from the Marigold wallet — <code>lane claim ACME &lt;your company's key&gt; \"Acme Ltd\"</code> — for 100 MAGLD paid to the registry. The first valid claim of a tag holds it. The claim is recorded on the chain itself, so there is no form to fill, no account with us, and no one who can take it away; keep the transaction number the wallet gives you, it is your proof of ownership. <em>On the testnet today</em> you can claim a lane right away with test coins from the faucet, to learn the procedure and build your integration; testnet money is worth nothing and the testnet may be reset before launch, so you claim your real lane again at launch, on the main network.",
+   "t": "Это место — <strong>полоса</strong>: собственный уголок вашей компании в блокчейне, метка из четырёх букв, как биржевой тикер, которую несёт каждая ваша запись. Любой, кто ищет ваши записи, находит их по этой метке, и никто другой не может делать записи под ней. Полосу занимают один раз, одной транзакцией из кошелька Marigold — <code>lane claim ACME &lt;your company's key&gt; \"Acme Ltd\"</code> — за 100 MAGLD, уплаченных в реестр полос. Метка достаётся первой действительной заявке на неё. Заявка записывается в самом блокчейне, поэтому нет ни анкет, ни учётной записи у нас, ни того, кто мог бы полосу отнять; сохраните номер транзакции, который выдаст кошелёк, — это ваше доказательство владения. <em>Сегодня в тестовой сети</em> полосу можно занять сразу, тестовыми монетами из крана, чтобы освоить процедуру и построить интеграцию; деньги тестовой сети ничего не стоят, и до запуска её могут сбросить, так что при запуске вы займёте свою настоящую полосу заново, в основной сети."
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "h3 in #anchoring",
+   "en": "What it does for you",
+   "t": "Что это вам даёт"
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Every digital file has a fingerprint: a short string of letters and numbers (a <em>hash</em>) that a computer works out from the file's contents. Change one character in the file and the fingerprint changes completely. It cannot be turned back into the file, so it gives nothing away.",
+   "t": "У каждого цифрового файла есть отпечаток: короткая строка из букв и цифр (<em>хеш</em>), которую компьютер вычисляет по содержимому файла. Измените в файле один символ — и отпечаток изменится полностью. Из него нельзя восстановить файл, поэтому он ничего не выдаёт."
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Anchoring a record means putting its fingerprint on the chain, in your lane, in one small transaction. From that moment the chain holds a timestamped statement that a file with exactly that fingerprint existed. To anchor many records at once, a standard technique (a <em>Merkle tree</em>) combines all their fingerprints into one, so a whole month of signed documents costs one transaction. Each customer receives their record, a short <em>inclusion proof</em> that ties it to that combined fingerprint, and the transaction number.",
+   "t": "Заякорить запись — значит поместить её отпечаток в блокчейн, на вашу полосу, одной небольшой транзакцией. С этого момента в блокчейне есть заявление с отметкой времени о том, что файл именно с таким отпечатком существовал. Чтобы заякорить много записей сразу, стандартный приём (<em>дерево Меркла</em>) объединяет все их отпечатки в один, так что целый месяц подписанных документов стоит одну транзакцию. Каждый клиент получает свою запись, короткое <em>доказательство включения</em>, которое связывает её с этим общим отпечатком, и номер транзакции."
+  },
+  {
+   "id": 11,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "That is the whole integration: one transaction per batch, nothing of the records themselves on the chain, and no coins in your customers' hands. The only thing your system needs is a small amount of MAGLD to pay the transaction fees.",
+   "t": "Вот и вся интеграция: одна транзакция на пакет, ничего из самих записей в блокчейне и никаких монет в руках ваших клиентов. Вашей системе нужно только немного MAGLD, чтобы платить комиссии за транзакции."
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "h3 in #anchoring",
+   "en": "What verification takes",
+   "t": "Что нужно для проверки"
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Years later, anyone holding a record and its proof can check it without asking you, us, or anyone:",
+   "t": "Годы спустя любой, у кого есть запись и её доказательство, может проверить её, не спрашивая ни вас, ни нас, ни кого-либо ещё:"
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "li in #anchoring",
+   "en": "Work out the record's fingerprint again. If it was part of a set of records, you need to walk back the Merkle tree; our software takes care of that.",
+   "t": "Снова вычислите отпечаток записи. Если она входила в набор записей, нужно пройти по дереву Меркла обратно; это сделает наша программа."
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "li in #anchoring",
+   "en": "Look up the transaction, by its number or by searching your lane, on an <em>archival node</em>: a copy of the chain that keeps the full history instead of pruning old entries.",
+   "t": "Найдите транзакцию — по номеру или поиском по вашей полосе — на <em>архивном узле</em>: копии блокчейна, которая хранит всю историю, а не удаляет старые записи."
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "li in #anchoring",
+   "en": "Check the transaction carries that combined fingerprint, and read the time of the block that holds it. That time is the attestation.",
+   "t": "Убедитесь, что транзакция содержит этот общий отпечаток, и посмотрите время блока, в котором она лежит. Это время и есть подтверждение."
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "The encoding is published in full, so a developer can write both the anchoring and the checking side in an afternoon, in any language.",
+   "t": "Формат кодирования опубликован полностью, так что разработчик напишет и сторону якорения, и сторону проверки за полдня, на любом языке."
+  },
+  {
+   "id": 18,
+   "kind": "block",
+   "where": "div.cta in #anchoring",
+   "en": "<a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/LANE-REGISTRY.md\">The registry, in full</a><a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/ANCHORING-GATEWAY.md\">The encoding</a>",
+   "t": "<a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/LANE-REGISTRY.md\">Реестр полос целиком</a><a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/ANCHORING-GATEWAY.md\">Формат кодирования</a>"
+  },
+  {
+   "id": 19,
+   "kind": "block",
+   "where": "h3 in #anchoring",
+   "en": "Verification as a service",
+   "t": "Проверка как услуга"
+  },
+  {
+   "id": 20,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Checking against an archival node is free, and you may run your own. If you would rather not, marigold.cash runs one and answers verification calls over a simple web interface: is this fingerprint anchored, in which block, at what time.",
+   "t": "Проверка по архивному узлу бесплатна, и вы можете держать собственный. Если не хотите, marigold.cash держит такой узел и отвечает на запросы проверки через простой веб-интерфейс: заякорен ли этот отпечаток, в каком блоке, в какое время."
+  },
+  {
+   "id": 21,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "10 MAGLD a month per lane, which keeps the archive running whether or not anyone verifies. 0.01 MAGLD per verification call. Both are drawn from a balance you top up in marigold, and shown on your lane's page.",
+   "t": "10 MAGLD в месяц за полосу — это поддерживает работу архива независимо от того, проверяет ли кто-нибудь. 0,01 MAGLD за каждый запрос проверки. Обе суммы списываются с баланса, который вы пополняете в marigold, и видны на странице вашей полосы."
+  },
+  {
+   "id": 22,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "<strong>The chain takes nothing.</strong> Every fee paid on the chain goes to the miners who secure it. What the verification service charges is what marigold.cash charges for a service it runs, the way any host charges for hosting, and it pays for the archive and for the people who build the software. Your records, your lane and your proofs never depend on that service: if it vanished tomorrow, every check above still works against any archival node.",
+   "t": "<strong>Блокчейн ничего не берёт себе.</strong> Каждая комиссия, уплаченная в блокчейне, уходит майнерам, которые его защищают. Плата за службу проверки — это то, что marigold.cash берёт за услугу, которую сам оказывает, как любой хостинг берёт плату за хостинг, и она оплачивает архив и людей, которые пишут программы. Ваши записи, ваша полоса и ваши доказательства никогда не зависят от этой службы: если она завтра исчезнет, каждая описанная выше проверка по-прежнему будет работать с любым архивным узлом."
+  },
+  {
+   "id": 23,
+   "kind": "block",
+   "where": "p.note-of-caution in #anchoring",
+   "en": "The verification service opens with the anchoring gateway. Until then, verify against any archival node, ours included, for nothing.",
+   "t": "Служба проверки откроется вместе со шлюзом якорения. До тех пор проверяйте бесплатно по любому архивному узлу, в том числе нашему."
+  },
+  {
+   "id": 24,
+   "kind": "block",
+   "where": "p.kicker in #who",
+   "en": "Who runs this",
+   "t": "Кто этим управляет"
+  },
+  {
+   "id": 25,
+   "kind": "block",
+   "where": "h2 in #who",
+   "en": "The archive, the service and the chain are three different things",
+   "t": "Архив, служба и блокчейн — три разные вещи"
+  },
+  {
+   "id": 26,
+   "kind": "block",
+   "where": "p in #who",
+   "en": "The chain is public and belongs to nobody; your lane, your proofs and anyone's ability to verify them live there and depend on no company. The archival node and the verification service are run by the non-profit marigold.cash Ltd, the company that builds the Marigold software, and they are a convenience, not a dependency. <a href=\"/about/\">Who we are</a> says what the company is and what it does.",
+   "t": "Блокчейн публичен и никому не принадлежит; ваша полоса, ваши доказательства и возможность любого человека их проверить живут там и ни от какой компании не зависят. Архивный узел и службу проверки держит некоммерческая компания marigold.cash Ltd, которая пишет программы Marigold, и это удобство, а не зависимость. Что это за компания и чем она занимается, рассказано на странице <a href=\"/about/\">«О нас»</a>."
+  }
+ ]
+}

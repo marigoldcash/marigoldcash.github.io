@@ -1,0 +1,383 @@
+<!doctype html>
+<!--
+  FAQ. Structured so entries can be added by copying one <details> block:
+  the anchor id is what the wallet and other pages link to, so ids are
+  permanent once published — change the question text freely, never the id.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marigold — Fragen</title>
+<meta name="description" content="Fragen zu Marigold: einen eigenen Knoten betreiben, was der Betreiber eines Knotens sehen kann, und was Scheine als Inhaberpapier für dich bedeuten.">
+<meta property="og:title" content="Marigold — Fragen">
+<meta property="og:description" content="Kurze Antworten, die Nachteile offen benannt statt geglättet.">
+<meta property="og:url" content="https://marigold.cash/de/faq/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://marigold.cash/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ein Marigold-Musterschein: digitales Bargeld in festen Scheinen zu 1, 10, 100 und 1.000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marigoldcash">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/chrome.css?v=746dca38">
+<style>
+  :root{
+    --ink:#141f19; --note:#18291f; --note-edge:#0f1813; --gold:#e4a33d;
+    --amber:#c9761f; --petal:#f3cf82; --cream:#efe7d3; --moss:#9aa894;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--page-bg); color:var(--page-fg);
+    font-family:"Fraunces",serif; font-weight:300; line-height:1.7;
+    padding:0;
+  }
+  main{max-width:62rem; margin:0 auto; padding:3rem 1.2rem 0}
+  .kicker{
+    font-family:"IBM Plex Mono",monospace; font-size:.7rem; font-weight:500;
+    letter-spacing:.22em; text-transform:uppercase; color:var(--amber);
+    margin-bottom:.9rem;
+  }
+  h1{font-size:clamp(2rem,6vw,2.8rem); font-weight:400; line-height:1.15; margin:0 0 .6rem}
+  .lede{color:var(--text-3); margin:0 0 2.5rem}
+  h2{
+    font-family:"IBM Plex Mono",monospace; font-size:.72rem; font-weight:500;
+    letter-spacing:.2em; text-transform:uppercase; color:var(--moss);
+    margin:3rem 0 .8rem; border-top:1px solid var(--hair-2); padding-top:1.4rem;
+  }
+  details{border-bottom:1px solid var(--hair); padding:1.1rem 0}
+  summary{
+    cursor:pointer; font-size:1.12rem; font-weight:400; list-style:none;
+    display:flex; gap:.8rem; align-items:baseline;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+"; color:var(--amber); font-family:"IBM Plex Mono",monospace; flex:none}
+  details[open] summary::before{content:"\2212"}
+  details > *:not(summary){color:var(--text-3)}
+  details p:first-of-type{margin-top:1rem}
+  code{
+    font-family:"IBM Plex Mono",monospace; font-size:.85em;
+    background:var(--code-bg); padding:.15em .45em; border-radius:4px;
+  }
+  table{border-collapse:collapse; width:100%; margin:1.2rem 0; font-size:.95rem}
+  th,td{text-align:left; padding:.6rem .8rem; border-bottom:1px solid var(--hair); vertical-align:top}
+  th{font-family:"IBM Plex Mono",monospace; font-size:.68rem; letter-spacing:.14em;
+     text-transform:uppercase; color:var(--moss); font-weight:500}
+  a{color:var(--amber)}
+  footer{margin-top:4rem; font-family:"IBM Plex Mono",monospace; font-size:.72rem;
+         letter-spacing:.06em; color:var(--moss)}
+</style>
+<!-- chrome:header -->
+<script>
+  (function () {
+    var root = document.documentElement;
+    var t = null; try { t = localStorage.getItem("marigold-theme"); } catch (e) {}
+    if (t === "dark" || t === "light") root.setAttribute("data-theme", t);
+    var LANGS = ["es", "de", "fr", "it", "pt", "ru", "zh"], all = ["en"].concat(LANGS);
+    if (new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$").test(location.pathname)) return;
+    var pick = function (c) { c = String(c || "").toLowerCase().split(/[-_]/)[0]; return all.indexOf(c) >= 0 ? c : null; };
+    var want = null;
+    try { want = pick(new URLSearchParams(location.search).get("lang")); } catch (e) {}
+    if (!want) { try { want = pick(localStorage.getItem("marigold-lang")); } catch (e) {} }
+    if (!want) { var w = navigator.languages || [navigator.language]; for (var i = 0; i < w.length && !want; i++) want = pick(w[i]); }
+    if (!want || want === "en") return;
+    // the litepaper once kept every language in one page, with anchors like
+    // #phone-de; a link made then still lands on the right section
+    var hash = location.hash.replace(new RegExp("-" + want + "$"), "");
+    location.replace("/" + want + location.pathname + hash);
+  })();
+</script>
+<nav class="topbar">
+  <button class="tgl" id="themeBtn" type="button" aria-pressed="false">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M4.2 12H2M22 12h-2.2M6.5 6.5 4.9 4.9M19.1 19.1l-1.6-1.6M17.5 6.5l1.6-1.6M4.9 19.1l1.6-1.6"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2Z"/></svg>
+    <span class="sr" id="themeLabel">Zwischen Tag und Nacht wechseln</span>
+  </button>
+  <div class="grow"></div>
+  <label class="langpick">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+    <span class="sr" id="langLabel">Sprache</span>
+    <select id="langSel" aria-labelledby="langLabel">
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="de" selected>Deutsch</option>
+      <option value="fr">Français</option>
+      <option value="it">Italiano</option>
+      <option value="pt">Português</option>
+      <option value="ru">Русский</option>
+      <option value="zh">中文</option>
+    </select>
+  </label>
+</nav>
+<div class="sky">
+  <header class="note compact" aria-label="Marigold-Musterschein">
+    <div class="micro top" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+
+    <span class="corner tl" aria-hidden="true">1</span>
+    <span class="corner tr" aria-hidden="true">10</span>
+    <span class="corner bl" aria-hidden="true">100</span>
+    <span class="corner br" aria-hidden="true">1000</span>
+
+    <div class="face">
+      <img class="rosette" src="/rosette.svg" width="118" height="118" alt="Marigold-Blüte">
+
+      <p class="wordmark"><a href="/de/">Marigold</a></p>
+
+      <h1 class="title">Fragen</h1>
+
+      <p class="tag">kurze Antworten, die Nachteile offen benannt statt geglättet</p>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <p class="status">Fragen · und klare Antworten</p>
+
+      <nav class="ways" aria-label="Seiten">
+        <a href="/de/">Startseite</a>
+        <a href="/de/litepaper/">Litepaper</a>
+        <a href="/whitepaper/">Whitepaper (EN)</a>
+        <a aria-current="page" href="/de/faq/">Fragen</a>
+        <a href="/de/companies/">Unternehmen</a>
+        <a href="/de/about/">Über uns</a>
+      </nav>
+    </div>
+
+    <div class="serial-row" aria-hidden="true">
+      <span>Nº 000004 — <span>Muster</span></span>
+      <span>marigold.cash</span>
+    </div>
+
+    <div class="micro bottom" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+  </header>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById("themeBtn");
+    var dark = function () {
+      var chosen = root.getAttribute("data-theme");
+      return chosen ? chosen === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    };
+    var apply = function () { btn.setAttribute("aria-pressed", dark() ? "true" : "false"); };
+    apply();
+    btn.addEventListener("click", function () {
+      var next = dark() ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("marigold-theme", next); } catch (e) {}
+      apply();
+    });
+    var sel = document.getElementById("langSel");
+    if (!sel || sel.parentNode.hidden) return;
+    var inline = sel.getAttribute("data-mode") === "inline";
+    var m = location.pathname.match(new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$"));
+    var rest = m ? m[2] : location.pathname;
+    if (inline) { var h = (root.getAttribute("lang") || "en").split("-")[0]; if (h) sel.value = h; }
+    sel.addEventListener("change", function () {
+      var l = sel.value;
+      try { localStorage.setItem("marigold-lang", l); } catch (e) {}
+      if (inline) { var u = new URL(location.href); u.searchParams.set("lang", l); location.href = u.href; return; }
+      location.href = (l === "en" ? "" : "/" + l) + rest + location.hash;
+    });
+  })();
+</script>
+<!-- /chrome:header -->
+<main>
+
+  <h2>Verbinden</h2>
+
+  <details id="public-or-local" open>
+    <summary>Soll ich den öffentlichen Knoten nutzen oder einen eigenen betreiben?</summary>
+    <p>Deine Wallet verwahrt deine Scheine. Sie muss trotzdem dem Netzwerk folgen — ob ein Schein echt ist, ob eine Zahlung angekommen ist. Seit v2.85 tut sie das standardmäßig auf leichte Art: Für die Chain verbindet sie sich mit einem öffentlichen Rechner, hält aber ihre eigene Kopie des Scheinbestands, also der Liste aller gültigen Scheine. Diese übernimmt sie zum Stand des jüngsten Ankers der Treuhänder, prüft sie gegen die Unterschriften der Treuhänder und die Prüfsumme im Block und folgt ihr dann Block für Block. Welche Scheine dir gehören, schlägt sie in dieser Kopie nach. Der öffentliche Rechner wird nie gefragt.</p>
+
+    <table>
+      <tr><th></th><th>Öffentlicher Rechner, leichte Wallet</th><th>Dein eigener Knoten</th></tr>
+      <tr><td>Bereit</td><td>In Sekunden</td><td>Wenn er aufgeholt hat, auf einem schnellen Rechner etwa nach einer Stunde</td></tr>
+      <tr><td>Speicherplatz</td><td>Ein paar Megabyte</td><td>Mehrere Gigabyte, und es werden mehr</td></tr>
+      <tr><td>Wer deine Scheine sieht</td><td>Niemand</td><td>Niemand</td></tr>
+      <tr><td>Wer deine Adresse sieht</td><td>Wer den Rechner betreibt, falls du ein Hauptbuch-Konto führst</td><td>Niemand</td></tr>
+      <tr><td>Schürfen</td><td>Nein</td><td>Ja</td></tr>
+    </table>
+
+    <p><strong>Was ein öffentlicher Rechner sehen kann.</strong> Die Chain hält fest, dass ein Schein aus dem Verkehr gezogen und ein neuer ausgegeben wurde. Sie hält nie fest, wer das getan hat oder dass beide derselben Person gehören — genau darum geht es beim ganzen Design. Eine Wallet, die einen Rechner nach <em>ihren eigenen</em> Scheinen fragte, würde ihm genau diese Verbindung liefern, weil die Fragen gemeinsam von einer Adresse kommen; deshalb fragt die leichte Wallet nach dem ganzen Bestand und sucht bei sich selbst. Was der öffentliche Rechner weiterhin sieht, sind die Transaktionen, die du über ihn sendest, im Moment des Sendens, und deine Hauptbuch-Adresse, falls du ein Hauptbuch-Konto führst. Ein öffentlicher Rechner, der zu alt für die leichte Wallet ist, wird auf die alte Art gefragt, und die Wallet sagt dir das.</p>
+
+    <p><strong>Was ein Knoten nicht kann.</strong> Er kann deine Scheine nicht ausgeben, deine Schlüssel nicht sehen und dich nicht daran hindern, jemanden zu bezahlen. Dein Geld ist so oder so nicht in Gefahr. Es geht einzig darum, ob ein Fremder deine Scheine von denen aller anderen unterscheiden kann.</p>
+
+    <p><strong>Eine vernünftige Faustregel.</strong> Die leichte Wallet ist für fast alle die richtige Wahl. Betreib einen eigenen Knoten, wenn du schürfen willst, ein Hauptbuch-Konto führen willst, das niemand sieht, oder dem Netzwerk dienen willst. In der Wallet:</p>
+
+    <p>Wenn eine Wallet ohne Verbindung startet, und wenn du <code>connect</code> tippst, fragt die Wallet: <em>1</em>, ein öffentlicher Rechner, während deine eigene Kopie heruntergeladen wird, für die Privatsphäre — die leichte Wallet, die empfohlene Wahl; oder <em>2</em>, deine eigene Kopie ohne öffentlichen Rechner — ein eigener vollständiger Knoten, anfangs langsam, der Weg zum Schürfen. Die Desktop-App fragt dasselbe auf ihrem Startbildschirm. Kein separates Programm zum Installieren oder Überwachen; der vollständige Knoten, wenn du einen willst, läuft in der Wallet. Du kannst jederzeit wechseln; die Scheine gehören dir so oder so.</p>
+  </details>
+
+  <details id="who-runs-public">
+    <summary>Wer betreibt den öffentlichen Knoten?</summary>
+    <p>Wir. Es ist derselbe Rechner, auf dem einer der Seed-Knoten des Netzwerks läuft. Was er sehen kann, hängt davon ab, wie deine Wallet ihn nutzt.</p>
+    <p><strong>Eine Wallet, die fragt.</strong> Eine Wallet, die einen öffentlichen Knoten nach ihren eigenen Scheinen fragt, zeigt dem Betreiber dieses Knotens, nach welchen Scheinen sie gefragt hat, und die Adresse, von der die Fragen kamen. Das gilt für jeden öffentlichen Knoten, unseren eingeschlossen. Kein Knoten ist neutral, und wir sagen das lieber offen.</p>
+    <p><strong>Die leichte Wallet fragt nicht.</strong> Sie betreibt einen kleinen eigenen Knoten, in der Wallet selbst. Sie startet beim jüngsten Anker der Treuhänder, lädt nur den neuesten Teil der Chain herunter und die Liste aller gültigen Scheine zum Stand dieses Ankers, und findet deine Scheine in ihrer eigenen Kopie. Vom öffentlichen Knoten nimmt sie nur Daten der Chain, für alle dieselben. Der öffentliche Knoten sieht also die Adresse, von der aus du dich verbindest, die Transaktionen, die du sendest, und deine Hauptbuch-Adresse, falls du ein Hauptbuch-Konto führst, aber nie, welche Scheine dir gehören. Deshalb startet die leichte Wallet schnell, braucht wenig Speicherplatz und schützt deine Privatsphäre.</p>
+    <p><strong>Ein eigener vollständiger Knoten</strong> fragt niemanden nach irgendetwas, muss aber zuerst die ganze Chain herunterladen und prüfen: beim ersten Start eine Stunde oder länger, und Gigabytes an Speicherplatz, die immer mehr werden. Er ist der Weg zum Schürfen, oder um ein Hauptbuch-Konto zu führen, das niemand sieht.</p>
+    <p>Ist ein öffentlicher Knoten zu alt für die leichte Wallet, fragt die Wallet ihn auf die alte Art und sagt dir das. Nur dann kann der Betreiber sehen, nach welchen Scheinen du gefragt hast.</p>
+  </details>
+
+  <details id="node-cost">
+    <summary>Wie viel Speicherplatz und Zeit braucht ein eigener Knoten?</summary>
+    <p>Mehrere Gigabyte, die mit der Chain wachsen, und beim ersten Start muss er die Chain herunterladen und prüfen, bevor dein Guthaben stimmt. Du kannst die Wallet weiter benutzen, während er aufholt; die Zahlen bleiben unvollständig, bis er so weit ist.</p>
+    <p>Er liegt neben deinen Wallet-Dateien, also entfernt das Löschen deines Marigold-Ordners beides — es bleiben keine Gigabytes zurück, von denen du nicht weißt, woher sie kommen.</p>
+  </details>
+
+  <h2>Scheine und Geld</h2>
+
+  <details id="what-is-a-note">
+    <summary>Was genau ist ein Schein?</summary>
+    <p>Ein Schlüssel, der einen festen Betrag wert ist. Kein Guthaben auf einem Konto — ein Gegenstand, den du hast, wie ein Geldschein. Den Schlüssel zu haben <em>heißt</em>, das Geld zu besitzen, und den Schlüssel weiterzugeben <em>heißt</em>, jemanden zu bezahlen. Darin gibt es keinen Absender, keinen Empfänger und nirgends ein Konto.</p>
+    <p>Scheine gibt es in festen Größen — 0,01, 0,1, 1, 10, 100 und mehr —, deshalb sieht ein 10-MAGLD-Schein genauso aus wie jeder andere 10-MAGLD-Schein.</p>
+  </details>
+
+  <details id="why-serial-numbers">
+    <summary>Warum haben Scheine Seriennummern?</summary>
+    <p>Ein Schein ist ein Wert, ein Schlüssel und eine Seriennummer. Der Schlüssel sagt, wer ihn ausgeben darf. Die Seriennummer sagt, <em>welcher</em> Schein es ist — und irgendetwas muss das sagen, denn unter einem Schlüssel können mehrere Scheine derselben Größe liegen, wie mehrere Zehn-Euro-Scheine in derselben Tasche. Ohne Seriennummer könnte das System sie nicht auseinanderhalten, nicht beweisen, dass <em>dieser</em> Schein noch existiert, wenn ihn dir jemand gibt, und nicht verhindern, dass eine schon benutzte Zahlung gegen einen neuen Schein unter demselben Schlüssel noch einmal eingespielt wird.</p>
+    <p>Die Seriennummer vergibt niemand. Sie wird aus der Transaktion berechnet, die den Schein erzeugt hat, so wie eine Bonnummer aus der Kasse kommt; es gibt also keinen Zähler und nirgends ein Verzeichnis der Seriennummern. Und sie folgt nicht dem Geld: Jede Zahlung zieht die alte Seriennummer aus dem Verkehr und gibt dem neuen Schein eine frische, sodass die Seriennummer eines Scheins nichts darüber verrät, wo er schon war. Sie ist der Name des Scheins, solange es ihn gibt, und mehr nicht.</p>
+  </details>
+
+  <details id="lost-notes">
+    <summary>Was passiert, wenn ich meine Scheine verliere?</summary>
+    <p>Dann sind sie weg. Das ist die Seite von Geld als Inhaberpapier, die nicht abgefedert ist: keine Wiederherstellung, keine Hotline, kein Rückgängigmachen — genau wie bei einem Geldschein, der dir auf der Straße aus der Tasche fällt.</p>
+    <p>Mach also ein Backup — die Wallet kann eins für dich führen, siehe die Antworten weiter unten — und lies sie bitte, statt anzunehmen, es funktioniere wie bei anderen Wallets. Das tut es nicht.</p>
+  </details>
+
+  <details id="words-are-not-a-backup">
+    <summary>Sind die 24 Wiederherstellungswörter ein Backup meines Geldes?</summary>
+    <p><strong>Nein — und das musst du über Marigold wirklich verstehen.</strong></p>
+
+    <p>In den meisten Krypto-Wallets <em>ist</em> eine Wiederherstellungsphrase das Geld: Tipp die Wörter in ein neues Gerät, und jeder Coin ist wieder da, weil die Coins Einträge in einem Hauptbuch sind und aus der Phrase die Schlüssel abgeleitet werden, mit denen man sie beansprucht.</p>
+
+    <p>Marigold funktioniert nicht so. Jeder Schein ist sein eigenes, unabhängiges Geheimnis. Nichts leitet sie ab, denn könnte irgendetwas das, wären sie keine Inhaberpapiere. Die Scheine sind <strong>Dateien</strong> in deiner Wallet. Die Wörter schließen diese Dateien auf — sie sind keine Kopie davon.</p>
+
+    <table>
+      <tr><th>Was du hast</th><th>Was du wiederherstellen kannst</th></tr>
+      <tr><td>Ein Backup + die 24 Wörter</td><td>Alles</td></tr>
+      <tr><td>Ein Backup + dein Wallet-Passwort</td><td><strong>Nichts.</strong> Ein Backup lässt sich nie mit dem Passwort öffnen (siehe die nächste Antwort)</td></tr>
+      <tr><td>Nur die 24 Wörter</td><td><strong>Nichts.</strong> Ein Schlüssel zu Scheinen, die nicht da sind</td></tr>
+      <tr><td>Nur ein Backup, keine Wörter</td><td><strong>Nichts.</strong> Dateien, die nichts öffnet</td></tr>
+    </table>
+
+    <p>Du brauchst also <strong>beides</strong>, und beides sollte nicht dasselbe Schicksal teilen. Bewahr eine Kopie der Wallet-Dateien dort auf, wo sie nicht mit verloren geht, wenn die ursprüngliche Festplatte ausfällt, und die Wörter an einem getrennten Ort — ein Feuer, das das eine erreicht, sollte das andere nicht erreichen.</p>
+
+    <p>In der Wallet schreibt <code>backup</code> das verschlüsselte Backup in eine Datei, und mit <code>telegram backup</code> hält die Wallet von selbst eines in deinem Telegram-Chat aktuell. Beide umfassen jede Wallet auf deinem Rechner, jede mit ihren eigenen 24 Wörtern verschlossen. Zum Wiederherstellen brauchst du das Backup und die Wörter: <code>wallet restore &lt;file&gt;</code> oder <code>telegram restore</code>, dann bei der Abfrage die 24 Wörter jeder Wallet, die du zurückhaben willst.</p>
+  </details>
+
+  <details id="backup-words-not-password">
+    <summary>Warum öffnet sich ein Backup mit den 24 Wörtern und nicht mit meinem Passwort?</summary>
+    <p>Weil ein Backup auf Servern liegt, die du nicht kontrollierst — Telegram, ein Cloud-Speicher, ein USB-Stick in einer Schublade —, wo jeder, der eine Kopie hat, sie offline angreifen kann, in aller Ruhe, so lange er will.</p>
+    <p>Dein Wallet-Passwort tippst du jeden Tag, und du hast es so gewählt, dass du es dir merken kannst. Damit ist es von vornherein nicht zufällig, und ein nicht zufälliges Geheimnis ist genau das, was ein Angreifer ohne Zeitdruck durch Ausprobieren knackt. Die 24 Wörter sind 256 Bit, die niemand gewählt hat; sie lassen sich nicht erraten. Deshalb ist jedes Backup, das die Wallet anlegt — die Datei von <code>backup</code> und die Kopien, die sie an Telegram schickt —, mit einem Schlüssel verschlossen, der aus den Wörtern abgeleitet ist, und das Passwort öffnet nie eines. Seit Oktober 2026 enthält ein Backup jede Wallet auf dem Rechner, und der Teil jeder Wallet ist mit einem öffentlichen Schlüssel verschlossen, den ihre eigenen Wörter bestimmen, sodass sich jeder Teil allein mit seinen eigenen Wörtern öffnet — nie mit denen einer anderen Wallet.</p>
+    <p>Deshalb zeigt dir die Wallet die Wörter, wenn sie angelegt wird, erklärt sie und fragt dich nach zweien davon, mit ihrer Nummer, bevor sie dich weitermachen lässt. Schreib sie auf Papier und bewahr es dort auf, wohin ein Feuer, das deinen Rechner erreicht, nicht kommt, oder leg sie in deinem Passwort-Manager ab — die Wallet gibt sie so aus, dass sie sich sauber kopieren lassen. Niemals als Screenshot oder Foto: Die landen in einer Fotomediathek und deren Cloud-Backup, unverschlüsselt, oft auf jedem Gerät der Familie.</p>
+    <p>Das automatische Backup, ganz einfach erklärt: Nachdem du einmal <code>telegram backup</code> ausgeführt hast, schickt die Wallet eine verschlüsselte Kopie jeder Wallet auf dem Rechner in den Chat deines Bots und hält sie aktuell, solange sie geöffnet ist — jeden Tag eine vollständige Kopie, die Änderungen wenige Minuten nach einer Zahlung, still, nur die letzten beiden vollständigen Kopien bleiben im Chat. Zum Wiederherstellen auf einem neuen Rechner führst du dort <code>telegram restore</code> aus, leitest dem Bot alles ab der letzten gestrichelten Linie im Chat bis zum Ende weiter und gibst die Wörter der Wallet ein, die du zurückhaben willst; einmal pro Wallet.</p>
+  </details>
+
+  <details id="forgot-password">
+    <summary>Ich habe mein Wallet-Passwort vergessen. Ist mein Geld weg?</summary>
+    <p>Nein. Dein Geld ist mit deinen 24 Wörtern verschlossen; das Passwort schützt nur die Wallet auf diesem Rechner. Schließ die Wallet und tippe <code>wallet password reset &lt;name&gt;</code> in der Terminal-Wallet. Sie fragt nach den 24 Wörtern, prüft sie gegen die Wallet, fragt nach einem neuen Passwort und lässt deine Scheine genau so, wie sie waren. Die alte Schlüsseldatei bleibt neben der Wallet liegen, falls dir das alte Passwort wieder einfällt.</p>
+    <p>Um ein Passwort zu ändern, das du noch weißt, öffne die Wallet und tippe <code>wallet password</code>. Backups sind so oder so nie betroffen: Sie sind mit den Wörtern verschlossen, nicht mit dem Passwort.</p>
+  </details>
+
+  <details id="backup-covers-every-wallet">
+    <summary>Umfasst das Backup alle meine Wallets oder nur die geöffnete?</summary>
+    <p>Alle, seit Oktober 2026. Eine Wallet, die du beiseitegelegt hast und nie öffnest, ist genau die, die eine kaputte Festplatte für immer mitnehmen würde. Deshalb sichert jede geöffnete Wallet alle Wallets im Ordner: ihre eigenen Dateien und die der anderen.</p>
+    <p>Der Teil jeder Wallet ist mit einem öffentlichen Schlüssel verschlossen, den ihre eigenen 24 Wörter bestimmen; der passende private Schlüssel wird nirgends gespeichert, und der öffentliche liegt als <code>backup.pub</code> neben der Wallet. Dadurch lässt sich eine geschlossene Wallet sichern, ohne dass ihre Wörter oder ihr Passwort zur Hand sind, und das Versprechen bleibt gültig, dass die Wörter einer Wallet genau diese Wallet öffnen und keine andere. Das Backup nennt die Namen seiner Wallets offen, damit die Wiederherstellung nach den richtigen Wörtern fragen kann; was darin steckt, bleibt verschlossen.</p>
+    <p>Eine Wallet, die vor dieser Änderung angelegt wurde, hat einen solchen Schlüssel erst, wenn sie einmal mit ihrem Passwort geöffnet wird — die Wallet sagt dir das — oder wenn du einmal ihre 24 Wörter eingibst: Bei <code>open</code> listet die Wallet die Wallets auf, die noch warten, erklärt, warum, und fragt (die Eingabetaste überspringt eine vorerst, <code>never</code> lässt sie weg; <code>telegram cover</code> fragt noch einmal). Die Wörter werden gegen einen Schein dieser Wallet geprüft, bevor irgendetwas geschrieben wird. Die Desktop-Wallet hat dasselbe Feld in ihrem Tab Backup. <code>telegram</code> zeigt, welche Wallets abgedeckt sind und welche noch warten.</p>
+  </details>
+
+  <details id="offline-payments">
+    <summary>Muss ich zum Bezahlen online sein? Brauche ich eine Wallet, die ständig online ist?</summary>
+    <p>Nein und nein. Bitcoin lässt sich offline als QR-Code aufbewahren, aber nicht so ausgeben: Damit zu bezahlen heißt, eine Transaktion zu senden, also muss jemand online sein, und eine Wallet, die nie online ist, kann nicht bezahlen.</p>
+    <p>Ein Marigold-Schein ist der Schlüssel selbst. Er kann offline von Hand zu Hand gehen, genau wie ein Geldschein — gedruckt, per Nachricht geschickt, als QR-Code gezeigt —, und das Netzwerk wird erst berührt, wenn der neue Besitzer beschließt, das Schloss auszutauschen, was er tun kann, sobald er das nächste Mal eine Verbindung hat. Nichts am Bezahlen verlangt, dass deine Wallet in diesem Moment verbunden ist oder überhaupt ständig online.</p>
+  </details>
+
+  <details id="notes-on-a-phone">
+    <summary>Kann ich Scheine als QR-Codes auf meinem Handy aufbewahren?</summary>
+    <p>Ja, und es lohnt sich, klar zu sagen, was das ist. Marigold hat mit Absicht keine eigene Handy-App: Die vollständige Wallet läuft auf einem Rechner oder Server, den du kontrollierst. Dein Handy lässt sich trotzdem auf zwei Arten nutzen — als Fernbedienung über Telegram, während die Wallet auf einem verbundenen Rechner geöffnet ist, oder einfach als Ort für Bilder von Schein-QR-Codes, so wie du Geldscheine in der Brieftasche aufbewahrst.</p>
+    <p>Ein Schein ist ein Schlüssel, und ein QR-Code dieses Schlüssels <em>ist</em> das Geld. Wer das Bild sieht, kopiert oder scannt, kann den Schein an sich nehmen, indem er sein eigenes Schloss davorhängt. Behandle solche Bilder also genau wie Bargeld: nicht in einem geteilten Album, nicht in einem Chat, nicht auf einem Bildschirm, den jemand anderes fotografieren kann.</p>
+  </details>
+
+  <details id="cost-to-pay">
+    <summary>Was kostet es, jemanden zu bezahlen?</summary>
+    <p>0,01 MAGLD — ein Hundertstel Coin — für jede alltägliche Zahlung, egal wie viel du schickst. Die Gebühr ist ein einzelner kleiner Schein, den du mit der Zahlung übergibst, deshalb kostet es dieselbe Gebühr, einen Kaffee oder ein Auto zu bezahlen. Nur ungewöhnlich große Operationen, die Dutzende Scheine auf einmal bündeln, steigen auf zwei oder drei Hundertstel.</p>
+    <p>Und wenn ein Hundertstel Coin kein Kleingeld mehr ist? Der kleinste Schein ist 0,01 MAGLD, und die Gebühr ist ein solcher Schein. Sollte 1 MAGLD einmal mehr als etwa einen Dollar wert sein, sieht der festgehaltene Plan vor, per Netzwerk-Upgrade einen 0,001-Schein (oder einen kleineren) hinzuzufügen und die Gebühr zu diesem neuen kleinsten Schein zu machen. Jeder bestehende Schein bleibt genau, wie er ist; in der Tabelle der Scheingrößen ist Platz für die neue Stufe reserviert. Die Leiter beginnt nicht bei einem Blütenblatt, weil jede Scheingröße ein eigener Schlüssel ist, der bei jeder Zahlung ausgetauscht werden muss — beim Bargeld ist aus demselben Grund beim Cent Schluss.</p>
+</details>
+
+  <h2>Dein Handy und dein Bot</h2>
+
+  <details id="make-the-bot">
+    <summary>Wie lege ich den Telegram-Bot an, Schritt für Schritt?</summary>
+    <p>Weniger als zehn Minuten, einmalig. Du legst in Telegram einen eigenen Bot an, gibst sein Token deiner Wallet und verbindest beide mit einem Code. Von da an ist dein Handy eine Fernbedienung für die Wallet zu Hause, und der Chat des Bots bewahrt dein Backup auf. Nichts von uns ist dazwischen.</p>
+    <ol>
+      <li><strong>Öffne Telegram</strong> auf deinem Handy (oder die Desktop-App) und suche nach <code>BotFather</code>. Nimm den mit dem blauen Verifizierungshaken, <code>@BotFather</code>. Tippe auf <em>Starten</em>.</li>
+      <li>Schick ihm <code>/newbot</code>.</li>
+      <li>Er fragt nach einem <strong>Namen</strong>: was du willst, so heißt dann der Chat. Zum Beispiel <code>Dom's Marigold</code>. Schick ihn ab.</li>
+      <li>Er fragt nach einem <strong>Benutzernamen</strong>: Buchstaben, Ziffern und Unterstriche, er muss auf <code>bot</code> enden, und niemand darf ihn schon haben. Zum Beispiel <code>dom_marigold_bot</code>. Sagt BotFather, er sei vergeben, probier einen anderen. Schick ihn ab.</li>
+      <li>BotFather antwortet <em>Done! Congratulations on your new bot</em> und zeigt ein <strong>Token</strong>, eine Zeile wie <code>8012345678:AAHx…</code>. Tippe darauf, um es zu kopieren. <strong>Behandle das Token wie ein Passwort:</strong> Wer es hat, kann über den Bot mit deiner Wallet sprechen. Füg es in keinen Chat ein.</li>
+      <li><strong>Gib das Token deiner Wallet.</strong> Terminal-Wallet: Tippe bei geöffneter Wallet <code>telegram link</code>, ein Leerzeichen und das Token. Desktop-Wallet: Füge im Tab Backup das Token in <em>Bot token</em> ein. In beiden Fällen fragt die Wallet nach einer <strong>PIN</strong>: vier oder mehr Ziffern, die du am Handy eintippst, bevor der Bot bezahlt. Sie ist nicht dein Wallet-Passwort. Tippe sie zweimal ein.</li>
+      <li>Die Wallet zeigt eine Zeile wie <code>/start 482913</code>. <strong>Zurück in Telegram</strong> öffnest du deinen neuen Bot: Tippe auf den Link, den BotFather gezeigt hat (<code>t.me/dom_marigold_bot</code>), oder suche nach seinem Benutzernamen. Tippe auf <em>Starten</em> und schick ihm dann innerhalb von fünfzehn Minuten diese Zeile, <code>/start 482913</code>. Der Bot antwortet mit <em>Paired</em> (verbunden) und zeigt seine Tastatur: Balance, Pay, Request und den Rest.</li>
+      <li><strong>Schalte in Telegram die zweistufige Bestätigung ein</strong>: Einstellungen → Privatsphäre und Sicherheit → Zweistufige Bestätigung. Dieses Telegram-Konto kann jetzt Geld bewegen, und sonst lassen sich Telegram-Konten per SMS wiederherstellen.</li>
+      <li>Die Wallet fragt jetzt einmalig, ob sie <strong>sich automatisch sichern</strong> soll, im Chat des Bots — im Terminal beim nächsten <code>open</code>, in der Desktop-Wallet als Banner. Sag ja. Sie schickt eine verschlüsselte vollständige Kopie und hält sie von selbst aktuell; sie öffnet sich mit deinen 24 Wörtern und mit nichts sonst.</li>
+    </ol>
+    <p>Danach: <code>telegram</code> im Terminal zeigt, wie die Dinge stehen — mit wem der Bot verbunden ist, das Tageslimit (<code>telegram limit &lt;amount&gt;</code> ändert es) und den Stand des Backups. Der Bot antwortet, solange deine Wallet läuft, im Terminal, in der Desktop-App oder als Dienst. Gerät das Token je in fremde Hände, schick BotFather <code>/revoke</code>, wähl den Bot und mach erneut <code>telegram link</code> mit dem neuen Token; das alte funktioniert sofort nicht mehr.</p>
+  </details>
+
+  <details id="one-bot-several-wallets">
+    <summary>Kann ein Bot mehrere Wallets bedienen?</summary>
+    <p>Ja, für Wallets auf demselben Rechner, die nacheinander geöffnet werden. Telegram erlaubt zwanzig Bots pro Konto, ein Bot pro Wallet würde also nicht weit reichen; verbinde jede Wallet mit <code>telegram link</code> mit demselben Token, und der Bot folgt der Wallet, die gerade geöffnet ist. Zwei gleichzeitig geöffnete Wallets mit demselben Bot bekommen das gesagt und wechseln sich ab: Ein Bot hat nur einen Zuhörer.</p>
+    <p>Die Backups brauchen nichts weiter: Jedes Backup umfasst jede Wallet auf dem Rechner (siehe oben), also hält die gerade geöffnete Wallet den einen Chat für alle aktuell. Nur das Antworten bleibt getrennt — ein Zahlungscode in einem Chat sollte von einer einzigen Wallet kommen —, deshalb antwortet der private Chat des Bots für die Wallet, die sich zuerst verbunden hat, und einer zweiten Wallet wird beim Verbinden gesagt, dass der Bot ihr in einer eigenen Gruppe antworten kann, wenn du das willst: Leg eine Gruppe an, füg den Bot hinzu, dann <code>telegram home &lt;group id&gt;</code> in dieser Wallet. Die Backups gehen dann auch in diese Gruppe, mit jeder Wallet darin, und die Wiederherstellung bleibt „alles ab der letzten gestrichelten Linie in diesem Chat weiterleiten“. Mach den Bot zum Admin der Gruppe, dann kann er dort alte Kopien jeden Alters aufräumen.</p>
+  </details>
+
+</main>
+<!-- chrome:footer -->
+<footer class="site-foot">
+  <div class="inner">
+    <p class="lead">
+      <a href="/de/">marigold.cash</a> &middot; <a href="https://marigoldcash.t.me">marigoldcash.t.me</a><br>
+      <span>Kein Token-Verkauf. Kein Vorverkauf. Es gibt noch nichts zu kaufen.</span><br>
+      <span>Wenn es etwas Echtes gibt, steht es hier.</span>
+    </p>
+    <hr>
+    <ul class="links">
+      <li><a href="/de/">Startseite</a></li>
+      <li><a href="/de/litepaper/">Litepaper</a></li>
+      <li><a href="/whitepaper/">Whitepaper (EN)</a></li>
+      <li><a href="/de/faq/">Fragen</a></li>
+      <li><a href="/de/companies/">Unternehmen</a></li>
+      <li><a href="/de/about/">Über uns</a></li>
+    </ul>
+    <ul class="links">
+      <li><a href="https://github.com/marigoldcash">GitHub</a></li>
+      <li><a href="https://x.com/marigoldcash">X</a></li>
+      <li><a href="https://www.youtube.com/@marigoldcash">YouTube</a></li>
+      <li><a href="https://marigoldcash.t.me">Telegram</a></li>
+    </ul>
+  </div>
+</footer>
+<a class="to-top" href="#top" id="toTop" aria-label="Zurück nach oben" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</a>
+<script>
+  (function () {
+    var b = document.getElementById("toTop"); if (!b) return;
+    var show = function () { b.hidden = (window.scrollY || document.documentElement.scrollTop) < 600; };
+    window.addEventListener("scroll", show, { passive: true }); show();
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
+      var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+    });
+  })();
+</script>
+<!-- /chrome:footer --><!-- i18n:alternates -->
+<link rel="canonical" href="https://marigold.cash/de/faq/">
+<link rel="alternate" hreflang="en" href="https://marigold.cash/faq/">
+<link rel="alternate" hreflang="es" href="https://marigold.cash/es/faq/">
+<link rel="alternate" hreflang="de" href="https://marigold.cash/de/faq/">
+<link rel="alternate" hreflang="fr" href="https://marigold.cash/fr/faq/">
+<link rel="alternate" hreflang="it" href="https://marigold.cash/it/faq/">
+<link rel="alternate" hreflang="pt" href="https://marigold.cash/pt/faq/">
+<link rel="alternate" hreflang="ru" href="https://marigold.cash/ru/faq/">
+<link rel="alternate" hreflang="zh-Hans" href="https://marigold.cash/zh/faq/">
+<link rel="alternate" hreflang="x-default" href="https://marigold.cash/faq/">
+<meta property="og:locale" content="de_DE">
+<!-- /i18n:alternates -->
+

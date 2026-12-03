@@ -1,0 +1,174 @@
+{
+ "page": "about",
+ "lang": "ru",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "About Marigold — who we are",
+   "t": "О Marigold — кто мы"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "Who builds Marigold, what marigold.cash Ltd is and holds, and what the registrar does for the things a chain cannot check.",
+   "t": "Кто создаёт Marigold, что такое marigold.cash Ltd и чем она владеет, и что делает регистратор с тем, чего не может проверить блокчейн."
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "Образец купюры Marigold: цифровые наличные в купюрах по 1, 10, 100 и 1000"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "About Marigold — who we are",
+   "t": "О Marigold — кто мы"
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Who builds Marigold, what marigold.cash Ltd is and holds, and what the registrar does for the things a chain cannot check.",
+   "t": "Кто создаёт Marigold, что такое marigold.cash Ltd и чем она владеет, и что делает регистратор с тем, чего не может проверить блокчейн."
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p.lede",
+   "en": "<strong>Marigold is built in the open</strong> by a small group of people who think digital money forgot what cash got right. The software, the papers and this site are public on <a href=\"https://github.com/marigoldcash\">GitHub</a>, the chain runs as a public testnet that anyone can join, and nothing about it is for sale.",
+   "t": "<strong>Marigold создаётся открыто</strong> небольшой группой людей, которые считают, что цифровые деньги забыли то, что наличные делали правильно. Программы, документы и этот сайт открыты на <a href=\"https://github.com/marigoldcash\">GitHub</a>, блокчейн работает как публичная тестовая сеть, к которой может присоединиться любой, и ничего из этого не продаётся."
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "p.kicker in #what-we-do",
+   "en": "What we do",
+   "t": "Что мы делаем"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "h2 in #what-we-do",
+   "en": "Build the software, keep the lights on",
+   "t": "Пишем программы и поддерживаем всё в рабочем состоянии"
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "p in #what-we-do",
+   "en": "We write and sign the wallet and the node, in the open, under an open-source licence. We run what a public testnet needs to be usable on day one: the public node that a fresh wallet connects to, an archival node that keeps the whole history, the faucet that hands out test notes, and the release channel that tells a wallet when a newer version exists. Every one of those is a convenience, not a dependency: a wallet can run its own node, anyone can run an archive, and the chain does not know we exist.",
+   "t": "Мы пишем и подписываем кошелёк и узел — открыто, под лицензией с открытым исходным кодом. Мы держим то, что нужно публичной тестовой сети, чтобы ею можно было пользоваться с первого дня: публичный узел, к которому подключается новый кошелёк, архивный узел, хранящий всю историю, кран, раздающий тестовые купюры, и канал релизов, который сообщает кошельку о выходе новой версии. Всё это — удобство, а не зависимость: кошелёк может держать собственный узел, архив может держать кто угодно, а блокчейн вообще не знает о нашем существовании."
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "p.kicker in #company",
+   "en": "The company",
+   "t": "Компания"
+  },
+  {
+   "id": 11,
+   "kind": "block",
+   "where": "h2 in #company",
+   "en": "marigold.cash Ltd",
+   "t": "marigold.cash Ltd"
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "p in #company",
+   "en": "<strong>A company limited by guarantee, registered in England and Wales.</strong> Marigold.cash Ltd, company number 17514169, registered on 12 October 2026.",
+   "t": "<strong>Компания с ответственностью, ограниченной гарантиями участников (company limited by guarantee), зарегистрированная в Англии и Уэльсе.</strong> Marigold.cash Ltd, регистрационный номер 17514169, зарегистрирована 12 октября 2026 года."
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "p in #company",
+   "en": "A company limited by guarantee has no shareholders and pays no dividends. The articles carry open-source clauses: the software the company publishes stays under an open-source licence, and the company cannot be turned into something that sells it.",
+   "t": "У такой компании нет акционеров, и она не выплачивает дивидендов. В её устав включены положения об открытом исходном коде: программы, которые публикует компания, остаются под лицензией с открытым исходным кодом, и компанию нельзя превратить в ту, что их продаёт."
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "p in #company",
+   "en": "<strong>What the company holds:</strong> the name, the domain, the keys that sign the releases, and the services listed above. <strong>What it does not hold:</strong> the coin. Nobody issues Marigold; it is mined, and the chain's rules decide who gets what. There is no token sale, no presale and nothing to buy, and if someone offers you Marigold for money before the network launches, they are not us.",
+   "t": "<strong>Чем компания владеет:</strong> названием, доменом, ключами, которыми подписываются релизы, и перечисленными выше службами. <strong>Чем она не владеет:</strong> монетой. Marigold никто не выпускает; его добывают майнингом, и кто что получает, решают правила блокчейна. Нет ни продажи токенов, ни пресейла, ни чего-либо, что можно купить, и если кто-то предлагает вам Marigold за деньги до запуска сети — это не мы."
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "p.kicker in #registrar",
+   "en": "The registrar",
+   "t": "Регистратор"
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "h2 in #registrar",
+   "en": "What the chain cannot check, someone has to",
+   "t": "Что не может проверить блокчейн, должен проверить кто-то"
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "p in #registrar",
+   "en": "Almost everything on Marigold is checked by the chain itself: a note is real or it is not, a company's lane belongs to whoever claimed it first, a proof verifies or it does not. A few things are facts about the world that no chain can check, and for those the company acts as the <strong>registrar</strong>.",
+   "t": "Почти всё в Marigold проверяет сам блокчейн: купюра либо настоящая, либо нет; полоса компании принадлежит тому, кто занял её первым; доказательство либо сходится, либо нет. Но некоторые вещи — это факты о реальном мире, которые не может проверить никакой блокчейн, и для них компания выступает <strong>регистратором</strong>."
+  },
+  {
+   "id": 18,
+   "kind": "block",
+   "where": "p in #registrar",
+   "en": "The first such thing is before our testers now: a proposal to pay shops that take Marigold at the till, a small share of the block reward as a thank-you for taking Marigold. But this is only for verified, genuine shops. Checking that a business is real is the registrar's work, and so is taking a till off the register when the shop closes or the device is stolen. The rules the registrar works by, how a shop is verified, revoked and appealed, are written and published before the first shop is registered, and the design is public while it is being discussed.",
+   "t": "Первое такое дело уже на рассмотрении у наших тестировщиков: предложение платить магазинам, которые принимают Marigold на кассе, небольшую долю награды за блок — в благодарность за то, что они принимают Marigold. Но только проверенным, настоящим магазинам. Проверить, что бизнес настоящий, — работа регистратора, как и снять кассу с учёта, когда магазин закрывается или устройство украдено. Правила, по которым работает регистратор, — как магазин проверяют, как снимают с учёта и как это обжаловать, — будут написаны и опубликованы до регистрации первого магазина, а сама схема открыта, пока её обсуждают."
+  },
+  {
+   "id": 19,
+   "kind": "block",
+   "where": "p in #registrar",
+   "en": "Company lanes need no registrar. The chain is the registry: the first valid claim of a tag holds it, and nobody keeps a list.",
+   "t": "Полосам компаний регистратор не нужен. Реестр полос — это сам блокчейн: метка достаётся первой действительной заявке, и никто не ведёт никакого списка."
+  },
+  {
+   "id": 20,
+   "kind": "block",
+   "where": "p.kicker in #contact",
+   "en": "Get in touch",
+   "t": "Связаться с нами"
+  },
+  {
+   "id": 21,
+   "kind": "block",
+   "where": "h2 in #contact",
+   "en": "Where to find us",
+   "t": "Где нас найти"
+  },
+  {
+   "id": 22,
+   "kind": "block",
+   "where": "li in #contact",
+   "en": "<a href=\"https://marigoldcash.t.me\">marigoldcash.t.me</a> to contact us.",
+   "t": "<a href=\"https://marigoldcash.t.me\">marigoldcash.t.me</a> — чтобы связаться с нами."
+  },
+  {
+   "id": 23,
+   "kind": "block",
+   "where": "li in #contact",
+   "en": "<a href=\"https://github.com/marigoldcash\">github.com/marigoldcash</a> for the code, the papers and the issue tracker.",
+   "t": "<a href=\"https://github.com/marigoldcash\">github.com/marigoldcash</a> — код, документы и трекер задач."
+  },
+  {
+   "id": 24,
+   "kind": "block",
+   "where": "li in #contact",
+   "en": "<a href=\"https://t.me/marigoldcash_official\">@marigoldcash_official</a> on Telegram for release notes.",
+   "t": "<a href=\"https://t.me/marigoldcash_official\">@marigoldcash_official</a> в Telegram — новости о релизах."
+  }
+ ]
+}

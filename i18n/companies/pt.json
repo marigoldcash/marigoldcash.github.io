@@ -1,0 +1,188 @@
+{
+ "page": "companies",
+ "lang": "pt",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold for companies — prove your records were there",
+   "t": "Marigold para empresas — prove que os seus registros estavam lá"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "A lane of your own on the Marigold chain: anchor your records' fingerprints in one transaction a batch, and let anyone verify them years later without asking you, us, or anyone.",
+   "t": "Uma faixa só sua na cadeia do Marigold: ancore as impressões digitais dos seus registros com uma transação por lote e deixe qualquer pessoa conferi-las anos depois sem perguntar a você, a nós ou a quem quer que seja."
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "Uma cédula-espécime do Marigold: dinheiro vivo digital em cédulas de valor fixo de 1, 10, 100 e 1.000"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold for companies — prove your records were there",
+   "t": "Marigold para empresas — prove que os seus registros estavam lá"
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "A lane of your own on the Marigold chain: anchor your records' fingerprints in one transaction a batch, and let anyone verify them years later without asking you, us, or anyone.",
+   "t": "Uma faixa só sua na cadeia do Marigold: ancore as impressões digitais dos seus registros com uma transação por lote e deixe qualquer pessoa conferi-las anos depois sem perguntar a você, a nós ou a quem quer que seja."
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "If your business signs contracts, attendance sheets, invoices or reports, you will one day have to prove that a particular record existed on a particular day and has not been altered since. Marigold gives you a place on the chain to make that proof, and a way to check it that depends on nobody, us included.",
+   "t": "Se a sua empresa assina contratos, listas de presença, notas fiscais ou relatórios, um dia vai precisar provar que um determinado registro existia numa determinada data e não foi alterado desde então. Marigold dá a você um lugar na cadeia para fazer essa prova, e um jeito de conferi-la que não depende de ninguém, nem de nós."
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "That place is a <strong>lane</strong>: your company's own corner of the chain, a four-letter tag, like a ticker symbol, that every entry you make carries. Anyone looking for your records finds them by that tag, and nobody else can make entries under it. You claim a lane once, with a single transaction from the Marigold wallet — <code>lane claim ACME &lt;your company's key&gt; \"Acme Ltd\"</code> — for 100 MAGLD paid to the registry. The first valid claim of a tag holds it. The claim is recorded on the chain itself, so there is no form to fill, no account with us, and no one who can take it away; keep the transaction number the wallet gives you, it is your proof of ownership. <em>On the testnet today</em> you can claim a lane right away with test coins from the faucet, to learn the procedure and build your integration; testnet money is worth nothing and the testnet may be reset before launch, so you claim your real lane again at launch, on the main network.",
+   "t": "Esse lugar é uma <strong>faixa</strong>: o cantinho da sua empresa na cadeia, uma etiqueta de quatro letras, como o código de uma ação na bolsa, que toda entrada que você faz carrega. Quem procura os seus registros os encontra por essa etiqueta, e ninguém mais pode fazer entradas com ela. Você reivindica uma faixa uma única vez, com uma única transação feita na carteira Marigold — <code>lane claim ACME &lt;your company's key&gt; \"Acme Ltd\"</code> — por 100 MAGLD pagos ao registro. A primeira reivindicação válida de uma etiqueta fica com ela. A reivindicação é gravada na própria cadeia, então não há formulário para preencher, nem conta conosco, nem ninguém que possa tirá-la de você; guarde o número da transação que a carteira mostra, ele é a sua prova de propriedade. <em>Hoje, na rede de testes,</em> você pode reivindicar uma faixa na hora com moedas de teste do faucet, para aprender o procedimento e montar a sua integração; o dinheiro da rede de testes não vale nada e a rede de testes pode ser zerada antes do lançamento, então no lançamento você reivindica de novo a sua faixa de verdade, na rede principal."
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "h3 in #anchoring",
+   "en": "What it does for you",
+   "t": "O que isso faz por você"
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Every digital file has a fingerprint: a short string of letters and numbers (a <em>hash</em>) that a computer works out from the file's contents. Change one character in the file and the fingerprint changes completely. It cannot be turned back into the file, so it gives nothing away.",
+   "t": "Todo arquivo digital tem uma impressão digital: uma sequência curta de letras e números (um <em>hash</em>) que o computador calcula a partir do conteúdo do arquivo. Mude um único caractere no arquivo e a impressão digital muda por completo. Ela não pode ser transformada de volta no arquivo, então não revela nada."
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Anchoring a record means putting its fingerprint on the chain, in your lane, in one small transaction. From that moment the chain holds a timestamped statement that a file with exactly that fingerprint existed. To anchor many records at once, a standard technique (a <em>Merkle tree</em>) combines all their fingerprints into one, so a whole month of signed documents costs one transaction. Each customer receives their record, a short <em>inclusion proof</em> that ties it to that combined fingerprint, and the transaction number.",
+   "t": "Ancorar um registro significa colocar a impressão digital dele na cadeia, na sua faixa, numa pequena transação. A partir desse momento, a cadeia guarda uma declaração com data e hora de que existia um arquivo com exatamente aquela impressão digital. Para ancorar muitos registros de uma vez, uma técnica padrão (uma <em>árvore de Merkle</em>) combina todas as impressões digitais numa só, então um mês inteiro de documentos assinados custa uma transação. Cada cliente recebe o seu registro, uma <em>prova de inclusão</em> curta que o liga àquela impressão digital combinada, e o número da transação."
+  },
+  {
+   "id": 11,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "That is the whole integration: one transaction per batch, nothing of the records themselves on the chain, and no coins in your customers' hands. The only thing your system needs is a small amount of MAGLD to pay the transaction fees.",
+   "t": "Essa é a integração inteira: uma transação por lote, nada dos registros em si na cadeia e nenhuma moeda nas mãos dos seus clientes. A única coisa de que o seu sistema precisa é um pouco de MAGLD para pagar as taxas das transações."
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "h3 in #anchoring",
+   "en": "What verification takes",
+   "t": "O que a verificação exige"
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Years later, anyone holding a record and its proof can check it without asking you, us, or anyone:",
+   "t": "Anos depois, qualquer pessoa que tenha um registro e a prova dele pode conferi-lo sem perguntar a você, a nós ou a quem quer que seja:"
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "li in #anchoring",
+   "en": "Work out the record's fingerprint again. If it was part of a set of records, you need to walk back the Merkle tree; our software takes care of that.",
+   "t": "Calcule de novo a impressão digital do registro. Se ele fazia parte de um conjunto de registros, é preciso percorrer de volta a árvore de Merkle; o nosso software cuida disso."
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "li in #anchoring",
+   "en": "Look up the transaction, by its number or by searching your lane, on an <em>archival node</em>: a copy of the chain that keeps the full history instead of pruning old entries.",
+   "t": "Procure a transação, pelo número ou buscando na sua faixa, num <em>nó de arquivo</em>: uma cópia da cadeia que guarda o histórico completo em vez de descartar as entradas antigas."
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "li in #anchoring",
+   "en": "Check the transaction carries that combined fingerprint, and read the time of the block that holds it. That time is the attestation.",
+   "t": "Confira se a transação traz aquela impressão digital combinada e leia o horário do bloco que a contém. Esse horário é o atestado."
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "The encoding is published in full, so a developer can write both the anchoring and the checking side in an afternoon, in any language.",
+   "t": "A codificação é publicada por inteiro, então um desenvolvedor consegue escrever tanto o lado da ancoragem quanto o da conferência numa tarde, em qualquer linguagem."
+  },
+  {
+   "id": 18,
+   "kind": "block",
+   "where": "div.cta in #anchoring",
+   "en": "<a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/LANE-REGISTRY.md\">The registry, in full</a><a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/ANCHORING-GATEWAY.md\">The encoding</a>",
+   "t": "<a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/LANE-REGISTRY.md\">O registro, por inteiro</a><a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/ANCHORING-GATEWAY.md\">A codificação</a>"
+  },
+  {
+   "id": 19,
+   "kind": "block",
+   "where": "h3 in #anchoring",
+   "en": "Verification as a service",
+   "t": "Verificação como serviço"
+  },
+  {
+   "id": 20,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Checking against an archival node is free, and you may run your own. If you would rather not, marigold.cash runs one and answers verification calls over a simple web interface: is this fingerprint anchored, in which block, at what time.",
+   "t": "Conferir num nó de arquivo é de graça, e você pode rodar o seu. Se preferir não rodar, a marigold.cash roda um e responde a pedidos de verificação por uma interface web simples: esta impressão digital está ancorada, em qual bloco, em que horário."
+  },
+  {
+   "id": 21,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "10 MAGLD a month per lane, which keeps the archive running whether or not anyone verifies. 0.01 MAGLD per verification call. Both are drawn from a balance you top up in marigold, and shown on your lane's page.",
+   "t": "10 MAGLD por mês por faixa, o que mantém o arquivo funcionando, haja ou não alguém verificando. 0,01 MAGLD por pedido de verificação. Os dois saem de um saldo em Marigold que você recarrega, e aparecem na página da sua faixa."
+  },
+  {
+   "id": 22,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "<strong>The chain takes nothing.</strong> Every fee paid on the chain goes to the miners who secure it. What the verification service charges is what marigold.cash charges for a service it runs, the way any host charges for hosting, and it pays for the archive and for the people who build the software. Your records, your lane and your proofs never depend on that service: if it vanished tomorrow, every check above still works against any archival node.",
+   "t": "<strong>A cadeia não fica com nada.</strong> Toda taxa paga na cadeia vai para os mineradores que a protegem. O que o serviço de verificação cobra é o que a marigold.cash cobra por um serviço que ela opera, do jeito que qualquer hospedagem cobra pela hospedagem, e isso paga o arquivo e as pessoas que constroem o software. Os seus registros, a sua faixa e as suas provas nunca dependem desse serviço: se ele sumisse amanhã, toda conferência descrita acima continuaria funcionando em qualquer nó de arquivo."
+  },
+  {
+   "id": 23,
+   "kind": "block",
+   "where": "p.note-of-caution in #anchoring",
+   "en": "The verification service opens with the anchoring gateway. Until then, verify against any archival node, ours included, for nothing.",
+   "t": "O serviço de verificação abre junto com o gateway de ancoragem. Até lá, confira em qualquer nó de arquivo, inclusive o nosso, de graça."
+  },
+  {
+   "id": 24,
+   "kind": "block",
+   "where": "p.kicker in #who",
+   "en": "Who runs this",
+   "t": "Quem opera isto"
+  },
+  {
+   "id": 25,
+   "kind": "block",
+   "where": "h2 in #who",
+   "en": "The archive, the service and the chain are three different things",
+   "t": "O arquivo, o serviço e a cadeia são três coisas diferentes"
+  },
+  {
+   "id": 26,
+   "kind": "block",
+   "where": "p in #who",
+   "en": "The chain is public and belongs to nobody; your lane, your proofs and anyone's ability to verify them live there and depend on no company. The archival node and the verification service are run by the non-profit marigold.cash Ltd, the company that builds the Marigold software, and they are a convenience, not a dependency. <a href=\"/about/\">Who we are</a> says what the company is and what it does.",
+   "t": "A cadeia é pública e não pertence a ninguém; a sua faixa, as suas provas e a possibilidade de qualquer pessoa verificá-las vivem nela e não dependem de empresa nenhuma. O nó de arquivo e o serviço de verificação são operados pela marigold.cash Ltd, uma empresa sem fins lucrativos que constrói o software Marigold, e são uma conveniência, não uma dependência. <a href=\"/about/\">Quem somos</a> conta o que a empresa é e o que ela faz."
+  }
+ ]
+}

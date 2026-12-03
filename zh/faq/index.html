@@ -1,0 +1,383 @@
+<!doctype html>
+<!--
+  FAQ. Structured so entries can be added by copying one <details> block:
+  the anchor id is what the wallet and other pages link to, so ids are
+  permanent once published — change the question text freely, never the id.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marigold — 常见问题</title>
+<meta name="description" content="关于 Marigold 的常见问题：运行你自己的节点、节点运营者能看到什么，以及不记名纸币对你意味着什么。">
+<meta property="og:title" content="Marigold — 常见问题">
+<meta property="og:description" content="简短的回答，权衡取舍直说，不加粉饰。">
+<meta property="og:url" content="https://marigold.cash/zh/faq/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://marigold.cash/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="一张 Marigold 样钞：面额固定为 1、10、100 和 1,000 的数字现金">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marigoldcash">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/chrome.css?v=746dca38">
+<style>
+  :root{
+    --ink:#141f19; --note:#18291f; --note-edge:#0f1813; --gold:#e4a33d;
+    --amber:#c9761f; --petal:#f3cf82; --cream:#efe7d3; --moss:#9aa894;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--page-bg); color:var(--page-fg);
+    font-family:"Fraunces",serif; font-weight:300; line-height:1.7;
+    padding:0;
+  }
+  main{max-width:62rem; margin:0 auto; padding:3rem 1.2rem 0}
+  .kicker{
+    font-family:"IBM Plex Mono",monospace; font-size:.7rem; font-weight:500;
+    letter-spacing:.22em; text-transform:uppercase; color:var(--amber);
+    margin-bottom:.9rem;
+  }
+  h1{font-size:clamp(2rem,6vw,2.8rem); font-weight:400; line-height:1.15; margin:0 0 .6rem}
+  .lede{color:var(--text-3); margin:0 0 2.5rem}
+  h2{
+    font-family:"IBM Plex Mono",monospace; font-size:.72rem; font-weight:500;
+    letter-spacing:.2em; text-transform:uppercase; color:var(--moss);
+    margin:3rem 0 .8rem; border-top:1px solid var(--hair-2); padding-top:1.4rem;
+  }
+  details{border-bottom:1px solid var(--hair); padding:1.1rem 0}
+  summary{
+    cursor:pointer; font-size:1.12rem; font-weight:400; list-style:none;
+    display:flex; gap:.8rem; align-items:baseline;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+"; color:var(--amber); font-family:"IBM Plex Mono",monospace; flex:none}
+  details[open] summary::before{content:"\2212"}
+  details > *:not(summary){color:var(--text-3)}
+  details p:first-of-type{margin-top:1rem}
+  code{
+    font-family:"IBM Plex Mono",monospace; font-size:.85em;
+    background:var(--code-bg); padding:.15em .45em; border-radius:4px;
+  }
+  table{border-collapse:collapse; width:100%; margin:1.2rem 0; font-size:.95rem}
+  th,td{text-align:left; padding:.6rem .8rem; border-bottom:1px solid var(--hair); vertical-align:top}
+  th{font-family:"IBM Plex Mono",monospace; font-size:.68rem; letter-spacing:.14em;
+     text-transform:uppercase; color:var(--moss); font-weight:500}
+  a{color:var(--amber)}
+  footer{margin-top:4rem; font-family:"IBM Plex Mono",monospace; font-size:.72rem;
+         letter-spacing:.06em; color:var(--moss)}
+</style>
+<!-- chrome:header -->
+<script>
+  (function () {
+    var root = document.documentElement;
+    var t = null; try { t = localStorage.getItem("marigold-theme"); } catch (e) {}
+    if (t === "dark" || t === "light") root.setAttribute("data-theme", t);
+    var LANGS = ["es", "de", "fr", "it", "pt", "ru", "zh"], all = ["en"].concat(LANGS);
+    if (new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$").test(location.pathname)) return;
+    var pick = function (c) { c = String(c || "").toLowerCase().split(/[-_]/)[0]; return all.indexOf(c) >= 0 ? c : null; };
+    var want = null;
+    try { want = pick(new URLSearchParams(location.search).get("lang")); } catch (e) {}
+    if (!want) { try { want = pick(localStorage.getItem("marigold-lang")); } catch (e) {} }
+    if (!want) { var w = navigator.languages || [navigator.language]; for (var i = 0; i < w.length && !want; i++) want = pick(w[i]); }
+    if (!want || want === "en") return;
+    // the litepaper once kept every language in one page, with anchors like
+    // #phone-de; a link made then still lands on the right section
+    var hash = location.hash.replace(new RegExp("-" + want + "$"), "");
+    location.replace("/" + want + location.pathname + hash);
+  })();
+</script>
+<nav class="topbar">
+  <button class="tgl" id="themeBtn" type="button" aria-pressed="false">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M4.2 12H2M22 12h-2.2M6.5 6.5 4.9 4.9M19.1 19.1l-1.6-1.6M17.5 6.5l1.6-1.6M4.9 19.1l1.6-1.6"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2Z"/></svg>
+    <span class="sr" id="themeLabel">切换日间与夜间</span>
+  </button>
+  <div class="grow"></div>
+  <label class="langpick">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+    <span class="sr" id="langLabel">语言</span>
+    <select id="langSel" aria-labelledby="langLabel">
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="de">Deutsch</option>
+      <option value="fr">Français</option>
+      <option value="it">Italiano</option>
+      <option value="pt">Português</option>
+      <option value="ru">Русский</option>
+      <option value="zh" selected>中文</option>
+    </select>
+  </label>
+</nav>
+<div class="sky">
+  <header class="note compact" aria-label="Marigold 样钞">
+    <div class="micro top" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+
+    <span class="corner tl" aria-hidden="true">1</span>
+    <span class="corner tr" aria-hidden="true">10</span>
+    <span class="corner bl" aria-hidden="true">100</span>
+    <span class="corner br" aria-hidden="true">1000</span>
+
+    <div class="face">
+      <img class="rosette" src="/rosette.svg" width="118" height="118" alt="Marigold 花">
+
+      <p class="wordmark"><a href="/zh/">Marigold</a></p>
+
+      <h1 class="title">常见问题</h1>
+
+      <p class="tag">简短的回答，权衡取舍直说，不加粉饰</p>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <p class="status">问题 · 以及直截了当的回答</p>
+
+      <nav class="ways" aria-label="页面">
+        <a href="/zh/">首页</a>
+        <a href="/zh/litepaper/">简明白皮书</a>
+        <a href="/whitepaper/">白皮书（英文）</a>
+        <a aria-current="page" href="/zh/faq/">常见问题</a>
+        <a href="/zh/companies/">企业</a>
+        <a href="/zh/about/">关于我们</a>
+      </nav>
+    </div>
+
+    <div class="serial-row" aria-hidden="true">
+      <span>Nº 000004 — <span>样钞</span></span>
+      <span>marigold.cash</span>
+    </div>
+
+    <div class="micro bottom" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+  </header>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById("themeBtn");
+    var dark = function () {
+      var chosen = root.getAttribute("data-theme");
+      return chosen ? chosen === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    };
+    var apply = function () { btn.setAttribute("aria-pressed", dark() ? "true" : "false"); };
+    apply();
+    btn.addEventListener("click", function () {
+      var next = dark() ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("marigold-theme", next); } catch (e) {}
+      apply();
+    });
+    var sel = document.getElementById("langSel");
+    if (!sel || sel.parentNode.hidden) return;
+    var inline = sel.getAttribute("data-mode") === "inline";
+    var m = location.pathname.match(new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$"));
+    var rest = m ? m[2] : location.pathname;
+    if (inline) { var h = (root.getAttribute("lang") || "en").split("-")[0]; if (h) sel.value = h; }
+    sel.addEventListener("change", function () {
+      var l = sel.value;
+      try { localStorage.setItem("marigold-lang", l); } catch (e) {}
+      if (inline) { var u = new URL(location.href); u.searchParams.set("lang", l); location.href = u.href; return; }
+      location.href = (l === "en" ? "" : "/" + l) + rest + location.hash;
+    });
+  })();
+</script>
+<!-- /chrome:header -->
+<main>
+
+  <h2>连接</h2>
+
+  <details id="public-or-local" open>
+    <summary>我该用公共节点，还是自己运行一个？</summary>
+    <p>你的钱包保管着你的纸币。但它仍然得跟着网络走——一张纸币是不是真的，一笔付款到没到。从 v2.85 起，它默认用一种轻量的方式做到这一点：它连接一台公共计算机来获取链上数据，但自己保存一份纸币池的副本，也就是所有现存纸币的清单。这份清单以受托人最新的锚点为起点，用受托人的签名和该区块的承诺加以核对，然后逐个区块地跟进。哪些纸币是你的，它在这份副本里查找。公共计算机从来不会被问到。</p>
+
+    <table>
+      <tr><th></th><th>公共计算机，轻钱包</th><th>你自己的节点</th></tr>
+      <tr><td>就绪</td><td>几秒钟</td><td>追上进度之后；在快的机器上大约一小时</td></tr>
+      <tr><td>磁盘</td><td>几 MB</td><td>几 GB，而且还会增长</td></tr>
+      <tr><td>谁能看到你的纸币</td><td>没有人</td><td>没有人</td></tr>
+      <tr><td>谁能看到你的地址</td><td>运营那台计算机的人，如果你有账本账户的话</td><td>没有人</td></tr>
+      <tr><td>挖矿</td><td>不能</td><td>能</td></tr>
+    </table>
+
+    <p><strong>公共计算机能看到什么。</strong>链上记录的是一张纸币被注销、一张新纸币被发行。它从不记录这是谁做的，也不记录这两张纸币属于同一个人——整个设计就在于此。一个向计算机询问<em>自己</em>纸币的钱包，会把这种关联交到对方手上，因为这些问题都从同一个地址一起到达；所以轻钱包要的是整个纸币池，然后在本地查找。公共计算机仍然能看到的，是你通过它发出的交易（在你发出的那一刻），以及你的账本地址（如果你有账本账户的话）。如果一台公共计算机太旧，无法为轻钱包服务，钱包会改用旧的方式询问它，并且会告诉你。</p>
+
+    <p><strong>节点做不到什么。</strong>它花不了你的纸币，看不到你的钥匙，也拦不住你付钱给别人。不管哪种方式，你的钱都没有风险。真正关系到的，只是陌生人能不能把你的纸币和其他所有人的区分开来。</p>
+
+    <p><strong>一条合理的规则。</strong>轻钱包对几乎所有人都是正确的选择。当你想挖矿、想拥有一个谁也看不到的账本账户，或者想为网络出力时，就运行你自己的节点。在钱包里：</p>
+
+    <p>当钱包在没有连接的情况下打开，或者你输入 <code>connect</code> 时，钱包会问你：<em>1</em>，在你自己的副本下载期间使用一台公共计算机，以保护隐私——这就是轻钱包，推荐的选择；或者 <em>2</em>，只用你自己的副本，不用公共计算机——一个属于你自己的全节点，起初较慢，想挖矿就选它。桌面应用在打开时的界面上问的也是同样的问题。没有需要另外安装或照看的程序；需要全节点时，它就在钱包内部运行。你随时可以切换；不管哪种方式，纸币都是你的。</p>
+  </details>
+
+  <details id="who-runs-public">
+    <summary>公共节点由谁运行？</summary>
+    <p>我们。它和网络的一个种子节点在同一台机器上运行。它能看到什么，取决于你的钱包怎样使用它。</p>
+    <p><strong>会询问的钱包。</strong>一个向公共节点询问自己纸币的钱包，会让运行那个节点的人看到它问了哪些纸币，以及这些问题是从哪个地址发来的。任何公共节点都是如此，我们的也不例外。没有哪个节点是中立的，我们宁愿把这一点直说。</p>
+    <p><strong>轻钱包不会询问。</strong>它在钱包内部运行一个属于自己的小节点。它以受托人最新的锚点为起点，只下载链上最新的一段，以及截至那个锚点的所有现存纸币的清单，然后在自己的副本里找出你的纸币。它从公共节点拿的只有链上数据，对每个人都一样。所以公共节点能看到的，是你连接时用的地址、你发出的交易，以及你的账本地址（如果你有账本账户的话），但永远看不到哪些纸币是你的。正因如此，轻钱包启动快、占用磁盘少，而且保护隐私。</p>
+    <p><strong>你自己的全节点</strong>不向任何人询问任何东西，但它得先下载并核验整条链：第一次运行要一个小时甚至更久，还要占用几 GB 并且不断增长的磁盘空间。想挖矿，或者想拥有一个谁也看不到的账本账户，就用它。</p>
+    <p>如果一个公共节点太旧，无法为轻钱包服务，钱包就会改用旧的方式询问它，并且会告诉你。只有在这种情况下，运营者才能看到你问了哪些纸币。</p>
+  </details>
+
+  <details id="node-cost">
+    <summary>运行自己的节点要占多少磁盘、花多少时间？</summary>
+    <p>几 GB，并随着链的增长而增长；第一次运行时，它得先下载并验证整条链，你的余额才会准确。在它追赶进度期间，你可以照常使用钱包；在追上之前，显示的数字会不完整。</p>
+    <p>它就放在你的钱包文件旁边，所以删掉 Marigold 目录会把两者一起删掉——不会给你留下几个 GB 来路不明的东西。</p>
+  </details>
+
+  <h2>纸币与钱</h2>
+
+  <details id="what-is-a-note">
+    <summary>纸币到底是什么？</summary>
+    <p>一把值固定金额的钥匙。不是账户里的余额——而是一件你持有的东西，就像一张钞票。持有钥匙<em>就是</em>拥有这笔钱，把钥匙交出去<em>就是</em>付款。这里面没有付款方，没有收款方，也没有任何账户。</p>
+    <p>纸币有固定的几种面额——0.01、0.1、1、10、100，以及更大的——所以一张 10 MAGLD 的纸币，看上去和其他每一张 10 MAGLD 的纸币完全一样。</p>
+  </details>
+
+  <details id="why-serial-numbers">
+    <summary>纸币为什么有编号？</summary>
+    <p>一张纸币由一个面额、一把钥匙和一个编号组成。钥匙说明谁可以花它。编号说明它是<em>哪一张</em>纸币——这一点必须有东西来说明，因为一把钥匙可以持有好几张同样面额的纸币，就像同一个口袋里装着好几张十元钞票。没有编号，系统就分不清它们，就无法在有人把<em>这张</em>纸币交给你时证明它仍然存在，也就无法阻止一笔用过的付款被拿到同一把钥匙下的新纸币上重放。</p>
+    <p>编号不是任何人发放的号码。它是由创建这张纸币的那笔交易计算出来的，就像收据号码来自收银机一样，所以任何地方都没有计数器，也没有编号登记册。而且它不跟着钱走：每一次付款都会注销旧编号，并给新纸币一个全新的编号，所以一张纸币的编号说明不了它去过哪里。它是这张纸币存在期间的名字，仅此而已。</p>
+  </details>
+
+  <details id="lost-notes">
+    <summary>如果我弄丢了纸币，会怎样？</summary>
+    <p>它们就没了。这是不记名货币里没有任何缓冲的那一面：没有找回的办法，没有客服热线，没法撤销，和你掉在街上的一张钞票一模一样。</p>
+    <p>所以要留一份备份——钱包可以替你保管一份，见后面的回答——并且请把那些回答读一读，而不是以为它和其他钱包的做法一样。它不一样。</p>
+  </details>
+
+  <details id="words-are-not-a-backup">
+    <summary>那 24 个恢复单词，是我的钱的备份吗？</summary>
+    <p><strong>不是——这是关于 Marigold 你真的必须弄明白的一件事。</strong></p>
+
+    <p>在大多数加密钱包里，助记词<em>就是</em>钱：把这些单词输进一台新设备，每一枚币都会重新出现，因为币是账本上的条目，而助记词能推导出认领这些币的钥匙。</p>
+
+    <p>Marigold 不是这样运作的。每一张纸币都是它自己独立的秘密。没有任何东西能推导出它们，因为如果能推导出来，它们就不是不记名票据了。纸币是你钱包里的<strong>文件</strong>。这些单词用来解锁那些文件——它们不是那些文件的副本。</p>
+
+    <table>
+      <tr><th>你手上有什么</th><th>你能找回什么</th></tr>
+      <tr><td>一份备份 + 24 个单词</td><td>全部</td></tr>
+      <tr><td>一份备份 + 你的钱包密码</td><td><strong>什么也找不回。</strong>备份从来不能用密码打开（见下一个回答）</td></tr>
+      <tr><td>只有 24 个单词</td><td><strong>什么也找不回。</strong>一把钥匙，对应的纸币却不在</td></tr>
+      <tr><td>只有一份备份，没有单词</td><td><strong>什么也找不回。</strong>一堆什么都打不开的文件</td></tr>
+    </table>
+
+    <p>所以你需要<strong>两样都有</strong>，而且它们不应该同生共死。把钱包文件的副本放在一个即使原来的硬盘坏了也不会受牵连的地方，再把单词另外放一个地方——烧到其中一处的火，不该烧到另一处。</p>
+
+    <p>在钱包里，<code>backup</code> 会把加密备份写成一个文件，<code>telegram backup</code> 则让钱包自己在你的 Telegram 聊天里保持一份最新的备份。两者都涵盖你电脑上的每一个钱包，每个钱包都用它自己的 24 个单词封存。恢复时需要备份和单词：<code>wallet restore &lt;file&gt;</code> 或 <code>telegram restore</code>，然后在提示处输入你想找回的每个钱包的 24 个单词。</p>
+  </details>
+
+  <details id="backup-words-not-password">
+    <summary>为什么备份要用 24 个单词打开，而不是用我的密码？</summary>
+    <p>因为备份放在你控制不了的地方——Telegram、云盘、抽屉里的一个 U 盘——任何拿到副本的人都可以离线地、慢条斯理地、想试多久就试多久地破解它。</p>
+    <p>你的钱包密码是你每天都在敲、特意选得好记的东西。这就决定了它天生不是随机的，而不随机的秘密，正是一个不慌不忙的攻击者可以暴力破解的。24 个单词是没有任何人挑选过的 256 位随机数；它们是猜不出来的。所以钱包做的每一份备份——<code>backup</code> 生成的文件，以及它发到 Telegram 的副本——都用一把从这些单词推导出的钥匙封存，密码永远打不开它们。自 2026 年 10 月起，一份备份包含电脑上的每一个钱包，每个钱包的那一部分都用它自己的单词所对应的公钥封存，所以每一部分只用它自己的单词就能打开——绝不能用另一个钱包的单词打开。</p>
+    <p>这就是为什么钱包在创建时会把单词显示给你、解释它们，并在让你继续之前按序号抽问其中两个。把它们写在纸上，放在一个烧到你电脑的火烧不到的地方，或者存进你的密码管理器——钱包以纯文本显示它们，复制时干干净净。千万不要截图或拍照：这些图片最后会进入相册和它的云备份，没有加密，往往还会同步到家里的每一台设备上。</p>
+    <p>自动备份，说白了是这样：你运行一次 <code>telegram backup</code> 之后，钱包就会把电脑上每一个钱包的加密副本发到你的机器人的聊天里，并在钱包打开期间保持最新——每天一份完整副本，每次付款后几分钟内补上变动，静悄悄的，聊天里只保留最近两份完整副本。要在新机器上恢复，就在那台机器上运行 <code>telegram restore</code>，把聊天里从最后一条虚线到末尾的所有消息转发给机器人，再输入你想找回的那个钱包的单词；每个钱包做一次。</p>
+  </details>
+
+  <details id="forgot-password">
+    <summary>我忘了钱包密码。我的钱没了吗？</summary>
+    <p>没有。你的钱是用你的 24 个单词封存的；密码只守护这台电脑上的钱包。关闭钱包，在终端钱包里输入 <code>wallet password reset &lt;name&gt;</code>。它会要你输入 24 个单词，拿它们和钱包核对，再要你设一个新密码，你的纸币则原封不动。旧的密钥文件会留在钱包旁边，以防你又想起了旧密码。</p>
+    <p>要修改一个你还记得的密码，打开钱包，输入 <code>wallet password</code>。无论哪种情况，备份都不受影响：它们是用单词封存的，不是用密码。</p>
+  </details>
+
+  <details id="backup-covers-every-wallet">
+    <summary>备份涵盖我所有的钱包，还是只涵盖打开的那个？</summary>
+    <p>自 2026 年 10 月起，涵盖所有钱包。一个你搁在一边、从不打开的钱包，恰恰是硬盘一坏就会永远丢失的那个，所以无论打开的是哪个钱包，它都会备份文件夹里的每一个钱包：它自己的文件，以及其他钱包的文件。</p>
+    <p>每个钱包的那一部分，都用它自己的 24 个单词所对应的公钥封存；配对的私钥从不写到任何地方，而公钥以 <code>backup.pub</code> 的形式放在钱包旁边。正因如此，一个关着的钱包也能在它的单词和密码都不在场的情况下被备份，同时也守住了这个承诺：一个钱包的单词只打开这个钱包，不打开别的。备份以明文列出它包含哪些钱包，好让恢复时能要你输入正确的单词；里面的内容依然是封存的。</p>
+    <p>在这项改动之前创建的钱包，没有这样的钥匙，直到用它的密码打开一次——钱包会提醒你——或者直到你输入一次它的 24 个单词：在 <code>open</code> 时，钱包会列出仍在等待的钱包，解释原因，并询问你（按回车键暂时跳过一个，输入 <code>never</code> 则把它排除在外；<code>telegram cover</code> 会再问一次）。在写入任何东西之前，这些单词会先和那个钱包里的一张纸币核对。桌面钱包在它的 Backup（备份）标签页上有同样的输入框。<code>telegram</code> 会显示哪些钱包已涵盖，哪些还在等待。</p>
+  </details>
+
+  <details id="offline-payments">
+    <summary>付款需要联网吗？需要一个一直开着的钱包吗？</summary>
+    <p>不需要，也不需要。比特币可以离线保存为一个 QR 码，却没法离线花掉：用它付款就是要广播一笔交易，所以总得有人在线，一个从不上线的钱包是付不了款的。</p>
+    <p>一张 Marigold 纸币本身就是钥匙。它可以离线地在人与人之间传递，和一张钞票一模一样——打印出来、用短信发出去、显示成一个 QR 码——只有当新的持有人决定换锁时，才会碰到网络，而他们可以等下次有网络时再换。付款这件事，不需要你的钱包在那一刻联网，更不需要它永远在线。</p>
+  </details>
+
+  <details id="notes-on-a-phone">
+    <summary>我能把纸币以 QR 码的形式存在手机上吗？</summary>
+    <p>可以，而且值得把这件事说清楚。Marigold 有意不做独立的手机应用：完整的钱包运行在你自己掌控的电脑或服务器上。你的手机仍然有两种用法——通过 Telegram 当遥控器，前提是钱包在一台联网的机器上开着；或者干脆当作存放纸币 QR 码图片的地方，就像你把钞票放进皮夹一样。</p>
+    <p>一张纸币就是一把钥匙，而这把钥匙的 QR 码<em>就是</em>钱本身。任何人只要看到、复制或扫描这张图片，就能给它换上自己的锁，把这张纸币据为己有。所以请把这些图片完全当作现金对待：不放进共享相册，不发到聊天里，不放在别人能拍到的屏幕上。</p>
+  </details>
+
+  <details id="cost-to-pay">
+    <summary>付钱给别人要花多少钱？</summary>
+    <p>0.01 MAGLD——一枚币的百分之一——适用于任何日常付款，不管你转的是多少。手续费就是随付款一起递出去的一张小面额纸币，所以买一杯咖啡和买一辆车，搬动的代价一样。只有特别大的操作，一次打包几十张纸币，才会涨到百分之二或百分之三。</p>
+    <p>那么，等到一枚币的百分之一不再是零钱了呢？最小的纸币是 0.01 MAGLD，手续费就是一张这样的纸币。倘若 1 MAGLD 的价值超过大约一美元，已经记录在案的计划是通过一次网络升级加入 0.001（或更小）的纸币，并把手续费改为这张新的最小纸币。所有现有纸币保持原样；纸币面额表已经为这新的一级预留了位置。面额阶梯之所以不从一个花瓣开始，是因为每一种面额都是一把独立的钥匙，每次付款都要轮换——现金停在「分」这一级，也是同样的道理。</p>
+</details>
+
+  <h2>你的手机和你的机器人</h2>
+
+  <details id="make-the-bot">
+    <summary>怎样一步步做出 Telegram 机器人？</summary>
+    <p>不到十分钟，只做一次。你在 Telegram 里做一个属于你自己的机器人，把它的令牌交给你的钱包，再用一个码把两者配对。从此你的手机就是家里那个钱包的遥控器，而机器人的聊天窗口替你保管备份。中间没有任何属于我们的东西。</p>
+    <ol>
+      <li>在手机（或桌面应用）上<strong>打开 Telegram</strong>，搜索 <code>BotFather</code>。选带蓝色认证标记的那个，<code>@BotFather</code>。点 <em>Start</em>（开始）。</li>
+      <li>给它发送 <code>/newbot</code>。</li>
+      <li>它会要你取一个<strong>名字</strong>：随便取，这是聊天窗口显示的名称。比如 <code>Dom's Marigold</code>。发送出去。</li>
+      <li>它会要你取一个<strong>用户名</strong>：只能用字母、数字和下划线，必须以 <code>bot</code> 结尾，而且不能是别人已经用了的。比如 <code>dom_marigold_bot</code>。如果 BotFather 说已被占用，就换一个。发送出去。</li>
+      <li>BotFather 会回复 <em>Done! Congratulations on your new bot</em>（完成！恭喜你有了新机器人），并显示一个<strong>令牌</strong>，形如 <code>8012345678:AAHx…</code> 的一行。点一下就能复制。<strong>像对待密码一样对待这个令牌：</strong>谁拿到它，谁就能通过这个机器人跟你的钱包说话。不要把它粘贴到任何聊天里。</li>
+      <li><strong>把令牌交给你的钱包。</strong>终端钱包：在钱包打开时，输入 <code>telegram link</code>，后面跟一个空格和令牌。桌面钱包：在 Backup（备份）标签页，把令牌粘贴到 <em>Bot token</em>（机器人令牌）里。两种方式下，钱包都会要你设一个 <strong>PIN 码</strong>：四位或更多数字，是机器人付款前你要在手机上输入的。它不是你的钱包密码。输入两遍。</li>
+      <li>钱包会显示一行类似 <code>/start 482913</code> 的内容。<strong>回到 Telegram</strong>，打开你的新机器人：点 BotFather 给出的链接（<code>t.me/dom_marigold_bot</code>），或者搜索它的用户名。点 <em>Start</em>（开始），然后在十五分钟内把那一行 <code>/start 482913</code> 发给它。机器人会回复 <em>Paired</em>（已配对），并显示它的键盘：Balance、Pay、Request 等等。</li>
+      <li><strong>在 Telegram 里开启两步验证</strong>：Settings → Privacy and Security → Two-Step Verification（设置 → 隐私与安全 → 两步验证）。这个 Telegram 账号现在能动钱了，而不开的话，Telegram 账号是靠短信找回的。</li>
+      <li>钱包这时会问一次，要不要<strong>自动备份</strong>到机器人的聊天里——终端钱包在下一次 <code>open</code> 时问，桌面钱包则显示一条横幅。答应就好。它会发一份加密的完整副本，并自己保持最新；只有你的 24 个单词能打开它，别的都不行。</li>
+    </ol>
+    <p>之后：在终端里输入 <code>telegram</code>，就能看到当前状况——机器人和谁配对了、每日限额（用 <code>telegram limit &lt;amount&gt;</code> 修改），以及备份的状态。只要你的钱包在运行，机器人就会回应，不管钱包是在终端里、在桌面应用里，还是作为服务运行。万一令牌泄露了，给 BotFather 发送 <code>/revoke</code>，选中这个机器人，再用新令牌执行一次 <code>telegram link</code>；旧令牌会立刻失效。</p>
+  </details>
+
+  <details id="one-bot-several-wallets">
+    <summary>一个机器人能为几个钱包服务吗？</summary>
+    <p>可以，前提是这些钱包在同一台电脑上，并且每次只打开一个。Telegram 每个账号最多允许二十个机器人，所以一个钱包配一个机器人是行不通的；用 <code>telegram link</code> 把每个钱包都连到同一个令牌上，机器人就会跟着当前打开的那个钱包走。如果两个用同一个机器人的钱包同时打开，它们会收到提示并轮流使用：一个机器人只有一个监听者。</p>
+    <p>备份不需要额外设置：每一份备份都涵盖电脑上的每一个钱包（见上文），所以无论打开的是哪个钱包，它都会替所有钱包把同一个聊天保持最新。唯一要分开的是回应——聊天里的付款码应该只来自一个钱包——所以机器人的私聊只为最先配对的那个钱包回应；第二个钱包在配对时会被告知：如果你愿意，机器人可以在它自己的一个群组里回应它。做法是：建一个群组，把机器人加进去，然后在那个钱包里输入 <code>telegram home &lt;group id&gt;</code>。之后备份也会发到那个群组，里面包含每一个钱包，恢复方法仍然是「把这个聊天里从最后一条虚线开始的所有消息转发出去」。把机器人设为群组管理员，它就能清理那里任意时间的旧副本。</p>
+  </details>
+
+</main>
+<!-- chrome:footer -->
+<footer class="site-foot">
+  <div class="inner">
+    <p class="lead">
+      <a href="/zh/">marigold.cash</a> &middot; <a href="https://marigoldcash.t.me">marigoldcash.t.me</a><br>
+      <span>没有代币销售。没有预售。现在没有任何东西可买。</span><br>
+      <span>等到有真东西了，就会出现在这里。</span>
+    </p>
+    <hr>
+    <ul class="links">
+      <li><a href="/zh/">首页</a></li>
+      <li><a href="/zh/litepaper/">简明白皮书</a></li>
+      <li><a href="/whitepaper/">白皮书（英文）</a></li>
+      <li><a href="/zh/faq/">常见问题</a></li>
+      <li><a href="/zh/companies/">企业</a></li>
+      <li><a href="/zh/about/">关于我们</a></li>
+    </ul>
+    <ul class="links">
+      <li><a href="https://github.com/marigoldcash">GitHub</a></li>
+      <li><a href="https://x.com/marigoldcash">X</a></li>
+      <li><a href="https://www.youtube.com/@marigoldcash">YouTube</a></li>
+      <li><a href="https://marigoldcash.t.me">Telegram</a></li>
+    </ul>
+  </div>
+</footer>
+<a class="to-top" href="#top" id="toTop" aria-label="回到顶部" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</a>
+<script>
+  (function () {
+    var b = document.getElementById("toTop"); if (!b) return;
+    var show = function () { b.hidden = (window.scrollY || document.documentElement.scrollTop) < 600; };
+    window.addEventListener("scroll", show, { passive: true }); show();
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
+      var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+    });
+  })();
+</script>
+<!-- /chrome:footer --><!-- i18n:alternates -->
+<link rel="canonical" href="https://marigold.cash/zh/faq/">
+<link rel="alternate" hreflang="en" href="https://marigold.cash/faq/">
+<link rel="alternate" hreflang="es" href="https://marigold.cash/es/faq/">
+<link rel="alternate" hreflang="de" href="https://marigold.cash/de/faq/">
+<link rel="alternate" hreflang="fr" href="https://marigold.cash/fr/faq/">
+<link rel="alternate" hreflang="it" href="https://marigold.cash/it/faq/">
+<link rel="alternate" hreflang="pt" href="https://marigold.cash/pt/faq/">
+<link rel="alternate" hreflang="ru" href="https://marigold.cash/ru/faq/">
+<link rel="alternate" hreflang="zh-Hans" href="https://marigold.cash/zh/faq/">
+<link rel="alternate" hreflang="x-default" href="https://marigold.cash/faq/">
+<meta property="og:locale" content="zh_CN">
+<!-- /i18n:alternates -->
+

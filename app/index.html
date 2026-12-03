@@ -99,33 +99,83 @@
   [hidden]{display:none!important}
 </style>
 <main>
-  <div class="kicker">Marigold · testnet faucet</div>
-  <h1>Take a note.</h1>
-  <p class="sub">One tap gives you three real Marigold bearer notes — 10, 1 and
+  <div class="kicker" data-i18n="4">Marigold · testnet faucet</div>
+  <h1 data-i18n="5">Take a note.</h1>
+  <p class="sub" data-i18n="6">One tap gives you three real Marigold bearer notes — 10, 1 and
   0.1 MAGLD, 11.10 in all. Testnet money: worthless by design, real in every
   other way.</p>
 
-  <button id="claim">Claim a note bundle</button>
+  <button id="claim" data-i18n="7">Claim a note bundle</button>
   <div id="msg" class="msg" hidden></div>
 
-  <div class="warn" id="warn" hidden><strong>These are bearer notes.</strong>
+  <div class="warn" id="warn" hidden data-i18n="8"><strong>These are bearer notes.</strong>
   Whoever holds these codes owns the money. Take them into your wallet now,
   then treat this screen as spent paper.</div>
   <div id="notes"></div>
 
   <section class="how" id="how" hidden>
-    <p class="sub">In your wallet, once it is connected: <code>receive &lt;code&gt;</code>
+    <p class="sub" data-i18n="9">In your wallet, once it is connected: <code>receive &lt;code&gt;</code>
     for each note, <strong>the big one first</strong>. Paste the text or scan
     the QR from another screen. The wallet checks the note on the chain and
     makes it yours alone; from that moment nobody else can spend it.</p>
-    <p class="hint">New here? The wallet is at
+    <p class="hint" data-i18n="10">New here? The wallet is at
     <a href="https://github.com/marigoldcash/marigold-wallet">github.com/marigoldcash/marigold-wallet</a>.</p>
   </section>
 
   <p class="status" id="status"></p>
 </main>
+<script type="application/json" id="page-strings">{"copied": "Copied", "select_and_copy": "Select and copy", "minting": "Minting…", "copy_code": "Copy code", "claimed": "Claimed — take your notes", "unreachable": "Could not reach the faucet. Try again in a moment.", "claim": "Claim a note bundle", "status": "{ready} bundles ready · {served} claims served since restart", "err_daily_limit": "The faucet reached its daily limit — try again tomorrow.", "err_cooldown": "Easy there — one claim per hour per address. Try again in {minutes} minutes.", "err_empty": "The faucet is out of ready notes right now — more are being minted, try again in a minute.", "err_internal": "Internal faucet error — please report this."}</script>
+<!-- i18n:inline -->
+<script type="application/json" id="i18n-table">{"es": {"title": "Marigold", "4": "Marigold · grifo de la red de pruebas", "5": "Toma un billete.", "6": "Un toque te da tres billetes al portador de Marigold de verdad: 10, 1 y 0,1 MAGLD, 11,10 en total. Dinero de la red de pruebas: sin valor a propósito, real en todo lo demás.", "7": "Pedir un lote de billetes", "8": "<strong>Son billetes al portador.</strong> Quien tenga estos códigos es el dueño del dinero. Pásalos a tu monedero ahora y, a partir de ahí, trata esta pantalla como papel ya gastado.", "9": "En tu monedero, una vez conectado: <code>receive &lt;code&gt;</code> para cada billete, <strong>el grande primero</strong>. Pega el texto o escanea el QR desde otra pantalla. El monedero comprueba el billete en la cadena y lo hace solo tuyo; desde ese momento nadie más puede gastarlo.", "10": "¿Primera vez aquí? El monedero está en <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>.", "s:copied": "Copiado", "s:select_and_copy": "Selecciona y copia", "s:minting": "Acuñando…", "s:copy_code": "Copiar código", "s:claimed": "Hecho: toma tus billetes", "s:unreachable": "No se pudo contactar con el grifo. Vuelve a intentarlo en un momento.", "s:claim": "Pedir un lote de billetes", "s:status": "{ready} lotes listos · {served} peticiones atendidas desde el reinicio", "s:err_daily_limit": "El grifo llegó a su límite diario: vuelve a intentarlo mañana.", "s:err_cooldown": "Con calma: una petición por hora y por dirección. Vuelve a intentarlo dentro de {minutes} minutos.", "s:err_empty": "Ahora mismo al grifo no le quedan billetes listos: se están acuñando más, vuelve a intentarlo en un minuto.", "s:err_internal": "Error interno del grifo: por favor, avísanos."}, "de": {"title": "Marigold", "4": "Marigold · Testnetz-Faucet", "5": "Nimm einen Schein.", "6": "Ein Tippen gibt dir drei echte Marigold-Scheine als Inhaberpapier — 10, 1 und 0,1 MAGLD, zusammen 11,10. Testnetz-Geld: absichtlich wertlos, in jeder anderen Hinsicht echt.", "7": "Schein-Bündel abholen", "8": "<strong>Das sind Inhaberpapiere.</strong> Wer diese Codes hat, dem gehört das Geld. Hol sie jetzt in deine Wallet und behandle diesen Bildschirm danach wie entwertetes Papier.", "9": "In deiner Wallet, sobald sie verbunden ist: <code>receive &lt;code&gt;</code> für jeden Schein, <strong>den großen zuerst</strong>. Füg den Text ein oder scanne den QR-Code von einem anderen Bildschirm. Die Wallet prüft den Schein auf der Chain und macht ihn allein zu deinem; von diesem Moment an kann ihn niemand sonst ausgeben.", "10": "Neu hier? Die Wallet gibt es unter <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>.", "s:copied": "Kopiert", "s:select_and_copy": "Markieren und kopieren", "s:minting": "Wird erzeugt…", "s:copy_code": "Code kopieren", "s:claimed": "Abgeholt — nimm deine Scheine", "s:unreachable": "Der Faucet ist nicht erreichbar. Versuch es gleich noch einmal.", "s:claim": "Schein-Bündel abholen", "s:status": "{ready} Bündel bereit · {served} Abholungen seit dem Neustart", "s:err_daily_limit": "Der Faucet hat sein Tageslimit erreicht — versuch es morgen wieder.", "s:err_cooldown": "Langsam — eine Abholung pro Stunde und Adresse. Versuch es in {minutes} Minuten wieder.", "s:err_empty": "Dem Faucet sind gerade die fertigen Scheine ausgegangen — neue werden erzeugt, versuch es in einer Minute wieder.", "s:err_internal": "Interner Fehler im Faucet — bitte melde das."}, "fr": {"title": "Marigold", "4": "Marigold · robinet du réseau de test", "5": "Prenez un billet.", "6": "Une simple touche vous donne trois vrais billets au porteur Marigold — 10, 1 et 0,1 MAGLD, 11,10 en tout. De l'argent de réseau de test : sans valeur, c'est voulu, mais vrai à tous les autres égards.", "7": "Demander un lot de billets", "8": "<strong>Ce sont des billets au porteur.</strong> Qui détient ces codes possède l'argent. Mettez-les tout de suite dans votre portefeuille, puis considérez cet écran comme du papier déjà dépensé.", "9": "Dans votre portefeuille, une fois connecté : <code>receive &lt;code&gt;</code> pour chaque billet, <strong>le plus gros d'abord</strong>. Collez le texte ou scannez le QR code depuis un autre écran. Le portefeuille vérifie le billet sur la chaîne et le rend vôtre, à vous seul ; à partir de ce moment, personne d'autre ne peut le dépenser.", "10": "Nouveau venu ? Le portefeuille se trouve sur <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>.", "s:copied": "Copié", "s:select_and_copy": "Sélectionner et copier", "s:minting": "Création des billets…", "s:copy_code": "Copier le code", "s:claimed": "C'est fait — prenez vos billets", "s:unreachable": "Impossible de joindre le robinet. Réessayez dans un instant.", "s:claim": "Demander un lot de billets", "s:status": "{ready} lots prêts · {served} demandes servies depuis le redémarrage", "s:err_daily_limit": "Le robinet a atteint sa limite quotidienne — réessayez demain.", "s:err_cooldown": "Doucement — une demande par heure et par adresse. Réessayez dans {minutes} minutes.", "s:err_empty": "Le robinet n'a plus de billets prêts pour le moment — d'autres sont en cours de création, réessayez dans une minute.", "s:err_internal": "Erreur interne du robinet — merci de nous la signaler."}, "it": {"title": "Marigold", "4": "Marigold · faucet della rete di prova", "5": "Prendi una banconota.", "6": "Con un tocco ricevi tre vere banconote al portatore Marigold: da 10, 1 e 0,1 MAGLD, 11,10 in tutto. Denaro della rete di prova: senza valore per scelta, vero in tutto il resto.", "7": "Ritira un pacchetto di banconote", "8": "<strong>Queste sono banconote al portatore.</strong> Chi ha questi codici possiede il denaro. Mettili subito nel tuo portafoglio, poi considera questa schermata carta straccia.", "9": "Nel tuo portafoglio, una volta collegato: <code>receive &lt;code&gt;</code> per ogni banconota, <strong>prima quella grande</strong>. Incolla il testo o scansiona il QR da un altro schermo. Il portafoglio controlla la banconota sulla catena e la rende soltanto tua; da quel momento nessun altro può spenderla.", "10": "Sei nuovo? Il portafoglio è su <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>.", "s:copied": "Copiato", "s:select_and_copy": "Seleziona e copia", "s:minting": "Conio in corso…", "s:copy_code": "Copia il codice", "s:claimed": "Ritirato — prendi le tue banconote", "s:unreachable": "Impossibile raggiungere il faucet. Riprova tra un momento.", "s:claim": "Ritira un pacchetto di banconote", "s:status": "{ready} pacchetti pronti · {served} ritiri dall'ultimo riavvio", "s:err_daily_limit": "Il faucet ha raggiunto il limite giornaliero — riprova domani.", "s:err_cooldown": "Calma — un ritiro all'ora per indirizzo. Riprova tra {minutes} minuti.", "s:err_empty": "Il faucet è rimasto senza banconote pronte — se ne stanno coniando altre, riprova tra un minuto.", "s:err_internal": "Errore interno del faucet — per favore segnalacelo."}, "pt": {"title": "Marigold", "4": "Marigold · faucet da rede de testes", "5": "Pegue uma cédula.", "6": "Um toque dá a você três cédulas ao portador Marigold de verdade — de 10, 1 e 0,1 MAGLD, 11,10 ao todo. Dinheiro da rede de testes: sem valor, de propósito, mas de verdade em todo o resto.", "7": "Pegar um pacote de cédulas", "8": "<strong>Estas são cédulas ao portador.</strong> Quem tiver estes códigos é dono do dinheiro. Leve-as para a sua carteira agora e depois trate esta tela como papel já gasto.", "9": "Na sua carteira, depois de conectada: <code>receive &lt;code&gt;</code> para cada cédula, <strong>a maior primeiro</strong>. Cole o texto ou escaneie o QR de outra tela. A carteira confere a cédula na cadeia e a torna só sua; a partir desse momento, ninguém mais pode gastá-la.", "10": "Novo por aqui? A carteira está em <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>.", "s:copied": "Copiado", "s:select_and_copy": "Selecione e copie", "s:minting": "Criando cédulas…", "s:copy_code": "Copiar código", "s:claimed": "Pronto — pegue as suas cédulas", "s:unreachable": "Não foi possível falar com o faucet. Tente de novo daqui a pouco.", "s:claim": "Pegar um pacote de cédulas", "s:status": "{ready} pacotes prontos · {served} pedidos atendidos desde o reinício", "s:err_daily_limit": "O faucet chegou ao limite do dia — tente de novo amanhã.", "s:err_cooldown": "Calma lá — um pedido por hora por endereço. Tente de novo em {minutes} minutos.", "s:err_empty": "O faucet está sem cédulas prontas agora — mais cédulas estão sendo criadas, tente de novo daqui a um minuto.", "s:err_internal": "Erro interno do faucet — por favor, avise a gente."}, "ru": {"title": "Marigold", "4": "Marigold · кран тестовой сети", "5": "Возьмите купюру.", "6": "Одно нажатие — и у вас три настоящие купюры Marigold на предъявителя: 10, 1 и 0,1 MAGLD, всего 11,10. Деньги тестовой сети: намеренно ничего не стоят, но во всём остальном настоящие.", "7": "Получить набор купюр", "8": "<strong>Это купюры на предъявителя.</strong> Кто держит эти коды, тот и владеет деньгами. Сразу заберите их в свой кошелёк, а этот экран считайте пустой бумажкой: после этого денег на нём уже не будет.", "9": "В кошельке, когда он подключён: <code>receive &lt;code&gt;</code> для каждой купюры, <strong>начиная с самой крупной</strong>. Вставьте текст или отсканируйте QR-код с другого экрана. Кошелёк проверит купюру в блокчейне и сделает её только вашей; с этого момента никто другой не сможет её потратить.", "10": "Вы здесь впервые? Кошелёк можно скачать на <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>.", "s:copied": "Скопировано", "s:select_and_copy": "Выделите и скопируйте", "s:minting": "Выпускаем…", "s:copy_code": "Скопировать код", "s:claimed": "Получено — заберите купюры", "s:unreachable": "Не удалось связаться с краном. Попробуйте ещё раз чуть позже.", "s:claim": "Получить набор купюр", "s:status": "Готово наборов: {ready} · выдано с перезапуска: {served}", "s:err_daily_limit": "Кран исчерпал дневной лимит — попробуйте завтра.", "s:err_cooldown": "Не так быстро — не больше одного раза в час с одного адреса. Попробуйте снова через {minutes} мин.", "s:err_empty": "Готовые купюры в кране сейчас закончились — выпускаются новые, попробуйте через минуту.", "s:err_internal": "Внутренняя ошибка крана — пожалуйста, сообщите нам о ней."}, "zh": {"title": "Marigold", "4": "Marigold · 测试网水龙头", "5": "领一张纸币。", "6": "点一下，就能拿到三张真正的 Marigold 不记名纸币——10、1 和 0.1 MAGLD，共 11.10。测试网的钱：按设计一文不值，除此之外样样是真的。", "7": "领取一组纸币", "8": "<strong>这些是不记名纸币。</strong>谁拿着这些码，钱就是谁的。现在就把它们收进你的钱包，然后把这个屏幕当作用过的废纸。", "9": "钱包连上网络之后，对每一张纸币输入 <code>receive &lt;code&gt;</code>，<strong>先收面额最大的那张</strong>。粘贴文字，或者从另一块屏幕扫 QR 码。钱包会在链上核对这张纸币，并让它只属于你；从那一刻起，别人再也花不了它。", "10": "第一次来？钱包在 <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>。", "s:copied": "已复制", "s:select_and_copy": "请选中并复制", "s:minting": "正在铸造…", "s:copy_code": "复制码", "s:claimed": "已领取——收下你的纸币", "s:unreachable": "连不上水龙头。请稍后再试。", "s:claim": "领取一组纸币", "s:status": "{ready} 组可领 · 重启以来已发放 {served} 次", "s:err_daily_limit": "水龙头今天的额度已经用完——请明天再试。", "s:err_cooldown": "别急——每个地址每小时只能领一次。请 {minutes} 分钟后再试。", "s:err_empty": "水龙头眼下没有现成的纸币了——正在铸造新的，请一分钟后再试。", "s:err_internal": "水龙头内部出错——请报告这个问题。"}}</script>
+<script>
+  /* One address, eight languages: pick one before the page's own script runs.
+     ?lang= first, then the language Telegram reports, then a choice made
+     earlier on this site, then the browser. */
+  (function () {
+    var LANGS = ["en", "es", "de", "fr", "it", "pt", "ru", "zh"], table = {};
+    try { table = JSON.parse(document.getElementById("i18n-table").textContent); } catch (e) {}
+    var pick = function (code) { code = String(code || "").toLowerCase().split(/[-_]/)[0]; return LANGS.indexOf(code) >= 0 ? code : null; };
+    var lang = null;
+    try { lang = pick(new URLSearchParams(location.search).get("lang")); } catch (e) {}
+    if (!lang) { try { lang = pick(window.Telegram.WebApp.initDataUnsafe.user.language_code); } catch (e) {} }
+    if (!lang) { try { lang = pick(localStorage.getItem("marigold-lang")); } catch (e) {} }
+    if (!lang) { var w = navigator.languages || [navigator.language]; for (var i = 0; i < w.length && !lang; i++) lang = pick(w[i]); }
+    lang = lang || "en";
+    document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
+    var t = table[lang];
+    if (!t) { var sel0 = document.getElementById("langSel"); if (sel0) sel0.value = "en"; return; }
+    if (t.title) document.title = t.title;
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
+      var v = t[el.getAttribute("data-i18n")]; if (v) el.innerHTML = v;
+    });
+    ["placeholder", "aria-label", "alt", "title"].forEach(function (a) {
+      Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-" + a + "]"), function (el) {
+        var v = t[el.getAttribute("data-i18n-" + a)]; if (v) el.setAttribute(a, v);
+      });
+    });
+    // a page wearing the site's chrome (the faucet): its words, its picker,
+    // and its links to the site follow the chosen language too
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-chrome]"), function (el) {
+      var v = t["c:" + el.getAttribute("data-i18n-chrome")]; if (v) el.innerHTML = v;
+    });
+    var sel = document.getElementById("langSel"); if (sel) sel.value = lang;
+    var LOCAL = ["/", "/faq/", "/companies/", "/about/", "/litepaper/"];
+    Array.prototype.forEach.call(document.querySelectorAll('a[href^="https://marigold.cash/"]'), function (a) {
+      var u = new URL(a.href);
+      if (LOCAL.indexOf(u.pathname) >= 0) { u.pathname = "/" + lang + u.pathname; a.href = u.href; }
+    });
+    var s = document.getElementById("page-strings");
+    if (s) {
+      var en = {}; try { en = JSON.parse(s.textContent); } catch (e) {}
+      Object.keys(en).forEach(function (k) { if (t["s:" + k]) en[k] = t["s:" + k]; });
+      s.textContent = JSON.stringify(en);
+    }
+  })();
+</script>
+<!-- /i18n:inline -->
 <script>
 (function () {
+  const S = JSON.parse(document.getElementById('page-strings').textContent);
   const tg = window.Telegram && window.Telegram.WebApp;
   if (tg) { tg.ready(); tg.expand(); }
   const FAUCET = 'https://faucet.marigold.cash';
@@ -144,19 +194,19 @@
     const done = (t) => { button.textContent = t; setTimeout(() => { button.textContent = label; }, 1500); };
     try {
       await navigator.clipboard.writeText(text);
-      done('Copied');
+      done(S.copied);
     } catch (_) {
       const range = document.createRange();
       range.selectNodeContents(payloadEl);
       const sel = window.getSelection();
       sel.removeAllRanges(); sel.addRange(range);
-      done('Select and copy');
+      done(S.select_and_copy);
     }
   }
 
   $('claim').addEventListener('click', async () => {
     const btn = $('claim');
-    btn.disabled = true; btn.textContent = 'Minting…';
+    btn.disabled = true; btn.textContent = S.minting;
     show($('msg'), false);
     try {
       const headers = {};
@@ -164,14 +214,18 @@
       if (tg && tg.initData) headers['X-Telegram-Init-Data'] = tg.initData;
       const res = await fetch(FAUCET + '/api/claim', { method: 'POST', headers });
       const body = await res.json();
-      if (!res.ok) throw new Error(body.error || ('HTTP ' + res.status));
+      if (!res.ok) {
+      const said = body.code && S['err_' + body.code];
+      throw new Error(said ? said.replace('{minutes}', body.minutes) : (body.error || ('HTTP ' + res.status)));
+    }
       const list = $('notes');
       list.innerHTML = '';
       for (const n of body.notes) {
         const card = document.createElement('div');
         card.className = 'card';
-        card.innerHTML = '<h3>' + n.denomination_magld + ' MAGLD</h3>' + n.qr_svg +
-          '<div class="payload"></div><button class="quiet copy">Copy code</button>';
+        card.innerHTML = '<h3>' + Number(n.denomination_magld).toLocaleString(document.documentElement.lang || 'en', { maximumFractionDigits: 8 }) + ' MAGLD</h3>' + n.qr_svg +
+          '<div class="payload"></div><button class="quiet copy"></button>';
+        card.querySelector('.copy').textContent = S.copy_code;
         card.querySelector('.payload').textContent = n.payload;
         card.querySelector('.copy').addEventListener('click', (e) => {
           copyText(n.payload, e.target, card.querySelector('.payload'));
@@ -180,17 +234,17 @@
       }
       show($('warn'), true);
       show($('how'), true);
-      btn.textContent = 'Claimed — take your notes';
+      btn.textContent = S.claimed;
       if (tg && tg.HapticFeedback) tg.HapticFeedback.notificationOccurred('success');
     } catch (e) {
-      say(e.message === 'Failed to fetch' ? 'Could not reach the faucet. Try again in a moment.' : e.message, true);
-      btn.disabled = false; btn.textContent = 'Claim a note bundle';
+      say(e.message === 'Failed to fetch' ? S.unreachable : e.message, true);
+      btn.disabled = false; btn.textContent = S.claim;
       if (tg && tg.HapticFeedback) tg.HapticFeedback.notificationOccurred('error');
     }
   });
 
   fetch(FAUCET + '/api/status').then(r => r.json()).then(s => {
-    $('status').textContent = s.ready_bundles + ' bundles ready · ' + s.claims_served + ' claims served since restart';
+    $('status').textContent = S.status.replace('{ready}', s.ready_bundles).replace('{served}', s.claims_served);
   }).catch(() => {});
 })();
 </script>

@@ -1,0 +1,818 @@
+{
+ "page": "home",
+ "lang": "ru",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold — digital cash in fixed notes",
+   "t": "Marigold — цифровые наличные в купюрах фиксированного номинала"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "Marigold is digital cash in fixed notes of 1, 10, 100 and 1,000. The public testnet is open: get the wallet, take notes from the faucet, pay and be paid, mine with spare CPU. No token sale.",
+   "t": "Marigold — цифровые наличные в купюрах фиксированного номинала: 1, 10, 100 и 1000. Публичная тестовая сеть открыта: установите кошелёк, возьмите купюры в кране, платите и получайте оплату, майните на свободных мощностях процессора. Никаких продаж токенов."
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold — digital cash in fixed notes",
+   "t": "Marigold — цифровые наличные в купюрах фиксированного номинала"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Digital cash in fixed notes of 1, 10, 100 and 1,000. The testnet is open to try.",
+   "t": "Цифровые наличные в купюрах по 1, 10, 100 и 1000. Тестовая сеть открыта — попробуйте."
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "Образец купюры Marigold: цифровые наличные в купюрах по 1, 10, 100 и 1000"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p.lede",
+   "en": "<strong>Marigold is digital cash in fixed notes.</strong> A note of 1, 10, 100 or 1,000 is yours when you hold its key, changes hands as a code, and never sits in an account. The testnet is open: take some from the faucet, pay a friend, be paid back, mine a few with spare CPU, and tell us what broke.",
+   "t": "<strong>Marigold — это цифровые наличные в купюрах фиксированного номинала.</strong> Купюра в 1, 10, 100 или 1000 принадлежит вам, пока у вас её ключ; она переходит из рук в руки в виде кода и никогда не лежит на счёте. Тестовая сеть открыта: возьмите несколько купюр в кране, заплатите другу, получите оплату обратно, намайните немного на свободных мощностях процессора и расскажите нам, что сломалось."
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "p.kicker in #start",
+   "en": "Three steps",
+   "t": "Три шага"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "h2 in #start",
+   "en": "From nothing to a wallet with money in it",
+   "t": "От нуля до кошелька с деньгами"
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "h3 in #start",
+   "en": "Get the wallet",
+   "t": "Установите кошелёк"
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "p in #start",
+   "en": "The Marigold wallet is an app for your computer. Pick your system and download it; the page guesses from your browser.",
+   "t": "Кошелёк Marigold — это приложение для компьютера. Выберите свою систему и скачайте его; страница сама угадывает систему по вашему браузеру."
+  },
+  {
+   "id": 11,
+   "kind": "attr:aria-label",
+   "where": "aria-label on select in #start",
+   "en": "Your system",
+   "t": "Ваша система"
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "option in #dl-os",
+   "en": "Windows",
+   "t": "Windows"
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "option in #dl-os",
+   "en": "macOS, Apple silicon (M1 to M4)",
+   "t": "macOS, чип Apple (M1–M4)"
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "option in #dl-os",
+   "en": "macOS, Intel",
+   "t": "macOS, процессор Intel"
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "option in #dl-os",
+   "en": "Linux, Debian or Ubuntu (.deb)",
+   "t": "Linux, Debian или Ubuntu (.deb)"
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "option in #dl-os",
+   "en": "Linux, Fedora or openSUSE (.rpm)",
+   "t": "Linux, Fedora или openSUSE (.rpm)"
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "option in #dl-os",
+   "en": "Linux, any other (.AppImage)",
+   "t": "Linux, любой другой (.AppImage)"
+  },
+  {
+   "id": 18,
+   "kind": "block",
+   "where": "a.btn in #start",
+   "en": "Download",
+   "t": "Скачать"
+  },
+  {
+   "id": 19,
+   "kind": "block",
+   "where": "li in #unsigned-mac",
+   "en": "Double-click the .dmg file you downloaded. A new window opens.",
+   "t": "Дважды щёлкните скачанный файл .dmg. Откроется новое окно."
+  },
+  {
+   "id": 20,
+   "kind": "block",
+   "where": "li in #unsigned-mac",
+   "en": "Drag the Marigold icon onto the <em>Applications</em> icon.",
+   "t": "Перетащите значок Marigold на значок <em>Программы</em>."
+  },
+  {
+   "id": 21,
+   "kind": "block",
+   "where": "li in #unsigned-mac",
+   "en": "Go to <em>Applications</em> and double-click Marigold.",
+   "t": "Откройте папку <em>Программы</em> и дважды щёлкните Marigold."
+  },
+  {
+   "id": 22,
+   "kind": "block",
+   "where": "p in #unsigned-mac",
+   "en": "<strong>The first time you open it, your Mac will say the app is damaged.</strong> It is not: the app is not yet signed with Apple, and on an Apple-silicon Mac that is the message you get. One command fixes it, once.",
+   "t": "<strong>При первом запуске Mac сообщит, что приложение повреждено.</strong> Это не так: приложение ещё не подписано у Apple, а на Mac с чипом Apple в таком случае выводится именно это сообщение. Одна команда всё исправляет — один раз и навсегда."
+  },
+  {
+   "id": 23,
+   "kind": "attr:aria-label",
+   "where": "aria-label on svg.shot in #unsigned-mac",
+   "en": "The macOS message: Marigold is damaged and can't be opened, with the buttons Cancel and Move to Bin; then a Terminal window with the command that removes the quarantine mark",
+   "t": "Сообщение macOS: приложение Marigold повреждено, и его не удается открыть, с кнопками «Отменить» и «Переместить в Корзину»; затем окно «Терминала» с командой, которая снимает отметку карантина"
+  },
+  {
+   "id": 24,
+   "kind": "block",
+   "where": "text in #unsigned-mac",
+   "en": "“Marigold” is damaged and",
+   "t": "Приложение «Marigold» повреждено,"
+  },
+  {
+   "id": 25,
+   "kind": "block",
+   "where": "text in #unsigned-mac",
+   "en": "can’t be opened.",
+   "t": "и его не удается открыть."
+  },
+  {
+   "id": 26,
+   "kind": "block",
+   "where": "text in #unsigned-mac",
+   "en": "You should move it to the Bin.",
+   "t": "Его следует переместить в Корзину."
+  },
+  {
+   "id": 27,
+   "kind": "block",
+   "where": "text in #unsigned-mac",
+   "en": "Cancel",
+   "t": "Отменить"
+  },
+  {
+   "id": 28,
+   "kind": "block",
+   "where": "text in #unsigned-mac",
+   "en": "Move to Bin",
+   "t": "Переместить в Корзину"
+  },
+  {
+   "id": 29,
+   "kind": "block",
+   "where": "text in #unsigned-mac",
+   "en": "Terminal",
+   "t": "Терминал"
+  },
+  {
+   "id": 30,
+   "kind": "block",
+   "where": "li in #unsigned-mac",
+   "en": "Click <em>Cancel</em> on the message.",
+   "t": "Нажмите <em>Отменить</em> в сообщении."
+  },
+  {
+   "id": 31,
+   "kind": "block",
+   "where": "li in #unsigned-mac",
+   "en": "Open <em>Terminal</em> (press ⌘ Space, type Terminal, press Enter) and paste this line, then press Enter:",
+   "t": "Откройте <em>Терминал</em> (нажмите ⌘ Пробел, введите «Терминал», нажмите Enter), вставьте эту строку и нажмите Enter:"
+  },
+  {
+   "id": 32,
+   "kind": "block",
+   "where": "li in #unsigned-mac",
+   "en": "Open Marigold from <em>Applications</em> again.",
+   "t": "Снова откройте Marigold из папки <em>Программы</em>."
+  },
+  {
+   "id": 33,
+   "kind": "block",
+   "where": "p in #unsigned-mac",
+   "en": "The Mac's Gatekeeper refuses the app's ad-hoc signature; the command removes the quarantine mark it set on the download. Nothing else changes. The signatures come soon, and the step with them goes away.",
+   "t": "Gatekeeper на Mac не принимает упрощённую подпись приложения (ad-hoc); команда снимает отметку карантина, которую он поставил на скачанный файл. Больше ничего не меняется. Настоящие подписи скоро появятся, и вместе с ними этот шаг исчезнет."
+  },
+  {
+   "id": 34,
+   "kind": "block",
+   "where": "p in #unsigned-mac-intel",
+   "en": "<strong>The first time you open it, your Mac will refuse.</strong> That is us, not malware: the app is not yet signed with Apple, and the Mac says so. It happens once.",
+   "t": "<strong>При первом запуске Mac откажется открыть приложение.</strong> Дело в нас, а не во вредоносной программе: приложение ещё не подписано у Apple, и Mac об этом сообщает. Это бывает один раз."
+  },
+  {
+   "id": 35,
+   "kind": "attr:aria-label",
+   "where": "aria-label on svg.shot in #unsigned-mac-intel",
+   "en": "The macOS message: Marigold Not Opened, with the buttons Done and Move to Trash; then System Settings, Privacy and Security, with the button Open Anyway",
+   "t": "Сообщение macOS: приложение Marigold не открыто, с кнопками «Готово» и «Переместить в Корзину»; затем «Системные настройки», «Конфиденциальность и безопасность» с кнопкой «Все равно открыть»"
+  },
+  {
+   "id": 36,
+   "kind": "block",
+   "where": "text in #unsigned-mac-intel",
+   "en": "“Marigold” Not Opened",
+   "t": "Приложение «Marigold» не открыто"
+  },
+  {
+   "id": 37,
+   "kind": "block",
+   "where": "text in #unsigned-mac-intel",
+   "en": "Apple could not verify “Marigold”",
+   "t": "Apple не удалось проверить «Marigold»"
+  },
+  {
+   "id": 38,
+   "kind": "block",
+   "where": "text in #unsigned-mac-intel",
+   "en": "is free of malware.",
+   "t": "на наличие вредоносного ПО."
+  },
+  {
+   "id": 39,
+   "kind": "block",
+   "where": "text in #unsigned-mac-intel",
+   "en": "Done",
+   "t": "Готово"
+  },
+  {
+   "id": 40,
+   "kind": "block",
+   "where": "text in #unsigned-mac-intel",
+   "en": "Move to Trash",
+   "t": "Переместить в Корзину"
+  },
+  {
+   "id": 41,
+   "kind": "block",
+   "where": "text in #unsigned-mac-intel",
+   "en": "System Settings › Privacy &amp; Security",
+   "t": "Системные настройки › Конфиденциальность и безопасность"
+  },
+  {
+   "id": 42,
+   "kind": "block",
+   "where": "text in #unsigned-mac-intel",
+   "en": "Security",
+   "t": "Безопасность"
+  },
+  {
+   "id": 43,
+   "kind": "block",
+   "where": "text in #unsigned-mac-intel",
+   "en": "“Marigold” was blocked to",
+   "t": "Приложение «Marigold» заблокировано"
+  },
+  {
+   "id": 44,
+   "kind": "block",
+   "where": "text in #unsigned-mac-intel",
+   "en": "protect your Mac.",
+   "t": "для защиты Mac."
+  },
+  {
+   "id": 45,
+   "kind": "block",
+   "where": "text in #unsigned-mac-intel",
+   "en": "Open Anyway",
+   "t": "Все равно открыть"
+  },
+  {
+   "id": 46,
+   "kind": "block",
+   "where": "li in #unsigned-mac-intel",
+   "en": "Click <em>Done</em> on the message.",
+   "t": "Нажмите <em>Готово</em> в сообщении."
+  },
+  {
+   "id": 47,
+   "kind": "block",
+   "where": "li in #unsigned-mac-intel",
+   "en": "Open <em>System Settings</em>, then <em>Privacy &amp; Security</em>, and scroll down.",
+   "t": "Откройте <em>Системные настройки</em>, затем <em>Конфиденциальность и безопасность</em> и прокрутите вниз."
+  },
+  {
+   "id": 48,
+   "kind": "block",
+   "where": "li in #unsigned-mac-intel",
+   "en": "Click <em>Open Anyway</em> next to Marigold, then open Marigold again.",
+   "t": "Нажмите <em>Все равно открыть</em> рядом с Marigold, затем снова откройте Marigold."
+  },
+  {
+   "id": 49,
+   "kind": "block",
+   "where": "p in #unsigned-win",
+   "en": "<strong>The first time you start the installer, Windows will show a blue screen.</strong> That is us, not malware: the installer is not yet signed with a certificate, and Windows says so. It happens once.",
+   "t": "<strong>При первом запуске установщика Windows покажет синий экран.</strong> Дело в нас, а не во вредоносной программе: установщик ещё не подписан сертификатом, и Windows об этом сообщает. Это бывает один раз."
+  },
+  {
+   "id": 50,
+   "kind": "attr:aria-label",
+   "where": "aria-label on svg.shot in #unsigned-win",
+   "en": "The Windows screen: Windows protected your PC, with the link More info, and then the button Run anyway",
+   "t": "Экран Windows: «Система Windows защитила ваш компьютер», со ссылкой «Подробнее», а затем с кнопкой «Выполнить в любом случае»"
+  },
+  {
+   "id": 51,
+   "kind": "block",
+   "where": "text in #unsigned-win",
+   "en": "Windows protected your PC",
+   "t": "Система Windows защитила ваш компьютер"
+  },
+  {
+   "id": 52,
+   "kind": "block",
+   "where": "text in #unsigned-win",
+   "en": "Microsoft Defender SmartScreen prevented an",
+   "t": "Фильтр SmartScreen в Microsoft Defender предотвратил"
+  },
+  {
+   "id": 53,
+   "kind": "block",
+   "where": "text in #unsigned-win",
+   "en": "unrecognized app from starting. Running this",
+   "t": "запуск неопознанного приложения. Запуск этого"
+  },
+  {
+   "id": 54,
+   "kind": "block",
+   "where": "text in #unsigned-win",
+   "en": "app might put your PC at risk.",
+   "t": "приложения может подвергнуть ваш компьютер риску."
+  },
+  {
+   "id": 55,
+   "kind": "block",
+   "where": "text in #unsigned-win",
+   "en": "More info",
+   "t": "Подробнее"
+  },
+  {
+   "id": 56,
+   "kind": "block",
+   "where": "text in #unsigned-win",
+   "en": "Don't run",
+   "t": "Не выполнять"
+  },
+  {
+   "id": 57,
+   "kind": "block",
+   "where": "text in #unsigned-win",
+   "en": "Windows protected your PC",
+   "t": "Система Windows защитила ваш компьютер"
+  },
+  {
+   "id": 58,
+   "kind": "block",
+   "where": "text in #unsigned-win",
+   "en": "App: marigold-wallet.msi",
+   "t": "Приложение: marigold-wallet.msi"
+  },
+  {
+   "id": 59,
+   "kind": "block",
+   "where": "text in #unsigned-win",
+   "en": "Publisher: Unknown publisher",
+   "t": "Издатель: Неизвестный издатель"
+  },
+  {
+   "id": 60,
+   "kind": "block",
+   "where": "text in #unsigned-win",
+   "en": "Run anyway",
+   "t": "Выполнить в любом случае"
+  },
+  {
+   "id": 61,
+   "kind": "block",
+   "where": "text in #unsigned-win",
+   "en": "Don't run",
+   "t": "Не выполнять"
+  },
+  {
+   "id": 62,
+   "kind": "block",
+   "where": "li in #unsigned-win",
+   "en": "Click <em>More info</em> on the blue screen.",
+   "t": "Нажмите <em>Подробнее</em> на синем экране."
+  },
+  {
+   "id": 63,
+   "kind": "block",
+   "where": "li in #unsigned-win",
+   "en": "Click <em>Run anyway</em>.",
+   "t": "Нажмите <em>Выполнить в любом случае</em>."
+  },
+  {
+   "id": 64,
+   "kind": "block",
+   "where": "p in #unsigned-linux-deb",
+   "en": "<strong>Linux asks nothing.</strong> Install the package the way you install any other: double-click it, or in a terminal in your Downloads folder:",
+   "t": "<strong>Linux ничего не спрашивает.</strong> Установите пакет так же, как любой другой: дважды щёлкните по нему или выполните в терминале в папке «Загрузки»:"
+  },
+  {
+   "id": 65,
+   "kind": "block",
+   "where": "p in #unsigned-linux-deb",
+   "en": "Marigold then appears in your applications menu, and the package manager keeps it.",
+   "t": "После этого Marigold появится в меню приложений, а обновлять его будет менеджер пакетов."
+  },
+  {
+   "id": 66,
+   "kind": "block",
+   "where": "p in #unsigned-linux-rpm",
+   "en": "<strong>Linux asks nothing.</strong> Install the package the way you install any other: double-click it, or in a terminal in your Downloads folder:",
+   "t": "<strong>Linux ничего не спрашивает.</strong> Установите пакет так же, как любой другой: дважды щёлкните по нему или выполните в терминале в папке «Загрузки»:"
+  },
+  {
+   "id": 67,
+   "kind": "block",
+   "where": "p in #unsigned-linux-rpm",
+   "en": "On openSUSE, <code>sudo zypper install</code> with the same file. Marigold then appears in your applications menu.",
+   "t": "В openSUSE — <code>sudo zypper install</code> с тем же файлом. После этого Marigold появится в меню приложений."
+  },
+  {
+   "id": 68,
+   "kind": "block",
+   "where": "p in #unsigned-linux-appimage",
+   "en": "<strong>Linux asks nothing, but an AppImage has to be allowed to run.</strong> Right-click the downloaded file, choose Properties, and tick \"Allow executing file as program\" (or \"Executable as Program\"), then double-click it. In a terminal, the same is:",
+   "t": "<strong>Linux ничего не спрашивает, но файлу AppImage нужно разрешить запуск.</strong> Щёлкните скачанный файл правой кнопкой мыши, выберите «Свойства» и отметьте «Разрешить выполнение файла как программы» (или «Исполняемый как программа»), затем дважды щёлкните по нему. В терминале то же самое делается так:"
+  },
+  {
+   "id": 69,
+   "kind": "block",
+   "where": "p in #unsigned-linux-appimage",
+   "en": "Nothing is installed; the file is the app. Keep it where you like. If it refuses to start with a message about FUSE, install <code>libfuse2</code> from your package manager once.",
+   "t": "Ничего не устанавливается: файл и есть приложение. Храните его где хотите. Если он не запускается и выдаёт сообщение про FUSE, один раз установите <code>libfuse2</code> через менеджер пакетов."
+  },
+  {
+   "id": 70,
+   "kind": "block",
+   "where": "p.dl-note in #start",
+   "en": "What you install is exactly what our public build made; from then on the app updates itself after asking you. The signatures come with marigold.cash Ltd, the company behind Marigold.",
+   "t": "Вы устанавливаете ровно то, что собрала наша публичная сборка; дальше приложение обновляется само, предварительно спросив вас. Подписи появятся вместе с marigold.cash Ltd — компанией, которая стоит за Marigold."
+  },
+  {
+   "id": 71,
+   "kind": "block",
+   "where": "summary in #start",
+   "en": "Other ways: the terminal wallet, Docker, a Raspberry Pi",
+   "t": "Другие способы: кошелёк для терминала, Docker, Raspberry Pi"
+  },
+  {
+   "id": 72,
+   "kind": "block",
+   "where": "p in #start",
+   "en": "The same wallet as commands in a terminal, one file and no install, for Linux, macOS, Windows and the Raspberry Pi: <a href=\"https://github.com/marigoldcash/marigold-wallet/releases/latest\">the <code>marigold-cli</code> files on the release page</a>. It updates itself too: type <code>update</code>.",
+   "t": "Тот же кошелёк в виде команд в терминале — один файл, без установки, для Linux, macOS, Windows и Raspberry Pi: <a href=\"https://github.com/marigoldcash/marigold-wallet/releases/latest\">файлы <code>marigold-cli</code> на странице релиза</a>. Он тоже обновляется сам: введите <code>update</code>."
+  },
+  {
+   "id": 73,
+   "kind": "block",
+   "where": "p in #start",
+   "en": "Or the Docker image, if you would rather not run a downloaded program:",
+   "t": "Или образ Docker, если вы не хотите запускать скачанную программу:"
+  },
+  {
+   "id": 74,
+   "kind": "block",
+   "where": "p in #start",
+   "en": "<a href=\"https://github.com/marigoldcash/marigold-wallet#readme\">The guide for both.</a>",
+   "t": "<a href=\"https://github.com/marigoldcash/marigold-wallet#readme\">Руководство по обоим вариантам.</a>"
+  },
+  {
+   "id": 75,
+   "kind": "block",
+   "where": "h3 in #start",
+   "en": "Make a wallet, write down the words",
+   "t": "Создайте кошелёк и запишите слова"
+  },
+  {
+   "id": 76,
+   "kind": "block",
+   "where": "p in #start",
+   "en": "Open the app and choose <em>Create one</em>: a name and a password. The app then shows <strong>24 words</strong> and asks two of them back. Write them on paper or put them in your password manager, never a screenshot: they are the key to everything, and the only thing that opens a backup.",
+   "t": "Откройте приложение и выберите <em>Create one</em> (создать): имя и пароль. Затем приложение покажет <strong>24 слова</strong> и попросит ввести два из них. Запишите их на бумаге или сохраните в менеджере паролей, но ни в коем случае не делайте скриншот: это ключ ко всему и единственное, что открывает резервную копию."
+  },
+  {
+   "id": 77,
+   "kind": "block",
+   "where": "p in #start",
+   "en": "Then choose how to reach the network. <em>A public computer</em> works at once; <em>Sync here, inside the app</em> keeps a copy of the network on your computer so nobody sees which notes are yours, and takes a while the first time.",
+   "t": "Затем выберите, как подключаться к сети. <em>A public computer</em> (публичный компьютер) работает сразу; <em>Sync here, inside the app</em> (синхронизировать здесь, в приложении) хранит копию сети на вашем компьютере, чтобы никто не видел, какие купюры ваши, но в первый раз это занимает время."
+  },
+  {
+   "id": 78,
+   "kind": "block",
+   "where": "h3 in #start",
+   "en": "Take a note",
+   "t": "Возьмите купюру"
+  },
+  {
+   "id": 79,
+   "kind": "block",
+   "where": "p in #start",
+   "en": "The faucet hands out three real bearer notes, 10, 1 and 0.1, once an hour. Copy each code, open the <em>Pay</em> tab in the app (\"A code you were given\"), paste it and press <em>Take it</em>, the big one first, and it is yours alone. The <em>Balance</em> tab shows it.",
+   "t": "Кран раз в час выдаёт три настоящие купюры на предъявителя: 10, 1 и 0,1. Скопируйте каждый код, откройте в приложении вкладку <em>Pay</em> (раздел «A code you were given»), вставьте код и нажмите <em>Take it</em> (забрать), начиная с самой крупной купюры, — и она принадлежит только вам. Её покажет вкладка <em>Balance</em>."
+  },
+  {
+   "id": 80,
+   "kind": "block",
+   "where": "div.cta in #start",
+   "en": "<a class=\"btn\" href=\"https://faucet.marigold.cash\">The faucet</a>",
+   "t": "<a class=\"btn\" href=\"https://faucet.marigold.cash\">Кран</a>"
+  },
+  {
+   "id": 81,
+   "kind": "block",
+   "where": "p.kicker in #try",
+   "en": "Then",
+   "t": "Дальше"
+  },
+  {
+   "id": 82,
+   "kind": "block",
+   "where": "h2 in #try",
+   "en": "Things worth trying",
+   "t": "Что стоит попробовать"
+  },
+  {
+   "id": 83,
+   "kind": "block",
+   "where": "h3 in #try",
+   "en": "Pay someone",
+   "t": "Заплатите кому-нибудь"
+  },
+  {
+   "id": 84,
+   "kind": "block",
+   "where": "p in #try",
+   "en": "<code>pay 5</code> prints a code and a QR. Whoever you give it to types <code>receive</code> and the code; the notes are theirs the moment it lands, and nobody, you included, can spend them after.",
+   "t": "<code>pay 5</code> выводит код и QR-код. Тот, кому вы его отдадите, вводит <code>receive</code> и код; купюры становятся его в тот же миг, и никто, включая вас, больше не сможет их потратить."
+  },
+  {
+   "id": 85,
+   "kind": "block",
+   "where": "h3 in #try",
+   "en": "Be paid while you are away",
+   "t": "Получайте оплату, пока вас нет"
+  },
+  {
+   "id": 86,
+   "kind": "block",
+   "where": "p in #try",
+   "en": "<code>receive key</code> makes a key of yours to hand out. A payment to it is locked: the sender cannot touch it, only you can take it, and if you never do it goes back to them by itself.",
+   "t": "<code>receive key</code> создаёт ваш ключ, который можно раздавать. Платёж на него заперт: отправитель уже не может его тронуть, забрать его можете только вы, а если вы так и не заберёте, он сам вернётся к отправителю."
+  },
+  {
+   "id": 87,
+   "kind": "block",
+   "where": "h3 in #try",
+   "en": "Mine with spare CPU",
+   "t": "Майните на свободных мощностях процессора"
+  },
+  {
+   "id": 88,
+   "kind": "block",
+   "where": "p in #try",
+   "en": "<code>mine start</code> in a wallet that syncs its own copy, or <code>marigold-cli mine-to &lt;address&gt; 50</code> as a service. The threads run at the lowest priority the machine has; you will not feel them.",
+   "t": "<code>mine start</code> в кошельке, который синхронизирует собственную копию сети, или <code>marigold-cli mine-to &lt;address&gt; 50</code> как служба. Потоки работают с самым низким приоритетом, какой есть у машины; вы их не почувствуете."
+  },
+  {
+   "id": 89,
+   "kind": "block",
+   "where": "h3 in #try",
+   "en": "Your phone",
+   "t": "Ваш телефон"
+  },
+  {
+   "id": 90,
+   "kind": "block",
+   "where": "p in #try",
+   "en": "Make a Telegram bot of your own, pair it with <code>telegram link</code> (the Backup tab in the app), and your wallet answers it: balance, pay, receive, a QR to scan. The keys never leave your machine.",
+   "t": "Заведите собственного бота в Telegram, свяжите его с кошельком командой <code>telegram link</code> (вкладка Backup в приложении), и кошелёк будет ему отвечать: баланс, оплата, приём денег, QR-код для сканирования. Ключи никогда не покидают ваш компьютер."
+  },
+  {
+   "id": 91,
+   "kind": "block",
+   "where": "p.kicker in #papers",
+   "en": "Read",
+   "t": "Почитать"
+  },
+  {
+   "id": 92,
+   "kind": "block",
+   "where": "h2 in #papers",
+   "en": "Why notes, and how they hold up",
+   "t": "Почему купюры и насколько они надёжны"
+  },
+  {
+   "id": 93,
+   "kind": "block",
+   "where": "p.kicker in #papers",
+   "en": "Litepaper",
+   "t": "Краткое описание"
+  },
+  {
+   "id": 94,
+   "kind": "block",
+   "where": "h3 in #papers",
+   "en": "Notes you hold, hand over, and understand",
+   "t": "Купюры, которые можно держать, передавать и понимать"
+  },
+  {
+   "id": 95,
+   "kind": "block",
+   "where": "p in #papers",
+   "en": "The idea in an evening's read: fixed denominations, bearer keys, a chain that stays auditable.",
+   "t": "Вся идея — за один вечер чтения: фиксированные номиналы, ключи на предъявителя, цепочка, которую можно проверить."
+  },
+  {
+   "id": 96,
+   "kind": "block",
+   "where": "p.kicker in #papers",
+   "en": "Whitepaper",
+   "t": "Whitepaper (англ.)"
+  },
+  {
+   "id": 97,
+   "kind": "block",
+   "where": "h3 in #papers",
+   "en": "The note pool, in full",
+   "t": "Пул купюр во всех подробностях"
+  },
+  {
+   "id": 98,
+   "kind": "block",
+   "where": "p in #papers",
+   "en": "Consensus rules, the pool commitment, signatures, fees, and what the design deliberately does not promise.",
+   "t": "Правила консенсуса, фиксация пула в блоке, подписи, комиссии — и то, чего архитектура сознательно не обещает."
+  },
+  {
+   "id": 99,
+   "kind": "block",
+   "where": "p.kicker in #companies",
+   "en": "For companies",
+   "t": "Для компаний"
+  },
+  {
+   "id": 100,
+   "kind": "block",
+   "where": "h2 in #companies",
+   "en": "Prove your records were there",
+   "t": "Докажите, что ваши записи существовали"
+  },
+  {
+   "id": 101,
+   "kind": "block",
+   "where": "p in #companies",
+   "en": "If your business signs contracts, attendance sheets, invoices or reports, you will one day have to prove that a record existed on a particular day and has not been altered since. Marigold gives your company a lane of its own on the chain to make that proof, and a way to check it that depends on nobody, us included.",
+   "t": "Если ваша компания подписывает договоры, табели учёта, счета или отчёты, однажды вам придётся доказать, что запись существовала в определённый день и с тех пор не менялась. Marigold даёт вашей компании собственную полосу в блокчейне для такого доказательства и способ его проверить, не зависящий ни от кого, включая нас."
+  },
+  {
+   "id": 102,
+   "kind": "block",
+   "where": "p.row in #companies",
+   "en": "<a class=\"btn\" href=\"/companies/\">How anchoring works, and what it costs</a>",
+   "t": "<a class=\"btn\" href=\"/companies/\">Как работает якорение и сколько оно стоит</a>"
+  },
+  {
+   "id": 103,
+   "kind": "block",
+   "where": "p.kicker in #facts",
+   "en": "The testnet",
+   "t": "Тестовая сеть"
+  },
+  {
+   "id": 104,
+   "kind": "block",
+   "where": "h2 in #facts",
+   "en": "What you are joining",
+   "t": "К чему вы присоединяетесь"
+  },
+  {
+   "id": 105,
+   "kind": "block",
+   "where": "div in #facts",
+   "en": "<b>testnet-10</b>the network id; testnet money is worthless by design",
+   "t": "<b>testnet-10</b>идентификатор сети; деньги тестовой сети намеренно ничего не стоят"
+  },
+  {
+   "id": 106,
+   "kind": "block",
+   "where": "div in #facts",
+   "en": "<b>10 blocks/s</b>a Kaspa-style blockDAG underneath, kHeavyHash",
+   "t": "<b>10 блоков/с</b>в основе — blockDAG по образцу Kaspa, kHeavyHash"
+  },
+  {
+   "id": 107,
+   "kind": "block",
+   "where": "div in #facts",
+   "en": "<b>0.01 to 100,000</b>eight note sizes, tens of each other",
+   "t": "<b>от 0,01 до 100 000</b>восемь номиналов, каждый в десять раз больше предыдущего"
+  },
+  {
+   "id": 108,
+   "kind": "block",
+   "where": "div in #facts",
+   "en": "<b>reset without notice</b>it is a testnet; keep nothing you would miss",
+   "t": "<b>сброс без предупреждения</b>это тестовая сеть; не храните там ничего, что было бы жалко потерять"
+  },
+  {
+   "id": 109,
+   "kind": "string:note_windows",
+   "where": "script message note_windows",
+   "en": "An installer. Windows shows a blue screen once: More info, Run anyway.",
+   "t": "Установщик. Windows один раз покажет синий экран: «Подробнее», «Выполнить в любом случае»."
+  },
+  {
+   "id": 110,
+   "kind": "string:note_macos_arm64",
+   "where": "script message note_macos_arm64",
+   "en": "Not sure which Mac? Apple menu, About This Mac: a chip named M-something is Apple silicon.",
+   "t": "Не знаете, какой у вас Mac? Меню Apple → «Об этом Mac»: если чип называется M-что-то, это чип Apple."
+  },
+  {
+   "id": 111,
+   "kind": "string:note_macos_x86_64",
+   "where": "script message note_macos_x86_64",
+   "en": "A disk image: drag Marigold to Applications. For Macs with an Intel processor.",
+   "t": "Образ диска: перетащите Marigold в папку «Программы». Для Mac с процессором Intel."
+  },
+  {
+   "id": 112,
+   "kind": "string:note_linux_deb",
+   "where": "script message note_linux_deb",
+   "en": "A package for Debian, Ubuntu, Mint and their relatives.",
+   "t": "Пакет для Debian, Ubuntu, Mint и родственных систем."
+  },
+  {
+   "id": 113,
+   "kind": "string:note_linux_rpm",
+   "where": "script message note_linux_rpm",
+   "en": "A package for Fedora, openSUSE, RHEL and their relatives.",
+   "t": "Пакет для Fedora, openSUSE, RHEL и родственных систем."
+  },
+  {
+   "id": 114,
+   "kind": "string:note_linux_appimage",
+   "where": "script message note_linux_appimage",
+   "en": "One file that runs on any Linux. No install.",
+   "t": "Один файл, который работает в любом Linux. Без установки."
+  },
+  {
+   "id": 115,
+   "kind": "string:download",
+   "where": "script message download",
+   "en": "Download",
+   "t": "Скачать"
+  },
+  {
+   "id": 116,
+   "kind": "string:download_version",
+   "where": "script message download_version",
+   "en": "Download {version}",
+   "t": "Скачать {version}"
+  }
+ ]
+}

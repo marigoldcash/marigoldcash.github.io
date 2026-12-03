@@ -1,0 +1,160 @@
+{
+ "page": "app",
+ "lang": "ru",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold",
+   "t": "Marigold"
+  },
+  {
+   "id": 2,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold — Testnet Faucet",
+   "t": "Marigold — кран тестовой сети"
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Take a note. Three testnet bearer notes, 11.10 MAGLD, straight from Telegram.",
+   "t": "Возьмите купюру. Три купюры на предъявителя для тестовой сети, 11,10 MAGLD, прямо из Telegram."
+  },
+  {
+   "id": 4,
+   "kind": "block",
+   "where": "div.kicker",
+   "en": "Marigold · testnet faucet",
+   "t": "Marigold · кран тестовой сети"
+  },
+  {
+   "id": 5,
+   "kind": "block",
+   "where": "h1",
+   "en": "Take a note.",
+   "t": "Возьмите купюру."
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p.sub",
+   "en": "One tap gives you three real Marigold bearer notes — 10, 1 and 0.1 MAGLD, 11.10 in all. Testnet money: worthless by design, real in every other way.",
+   "t": "Одно нажатие — и у вас три настоящие купюры Marigold на предъявителя: 10, 1 и 0,1 MAGLD, всего 11,10. Деньги тестовой сети: намеренно ничего не стоят, но во всём остальном настоящие."
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "button",
+   "en": "Claim a note bundle",
+   "t": "Получить набор купюр"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "div.warn",
+   "en": "<strong>These are bearer notes.</strong> Whoever holds these codes owns the money. Take them into your wallet now, then treat this screen as spent paper.",
+   "t": "<strong>Это купюры на предъявителя.</strong> Кто держит эти коды, тот и владеет деньгами. Сразу заберите их в свой кошелёк, а этот экран считайте пустой бумажкой: после этого денег на нём уже не будет."
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "p.sub in #how",
+   "en": "In your wallet, once it is connected: <code>receive &lt;code&gt;</code> for each note, <strong>the big one first</strong>. Paste the text or scan the QR from another screen. The wallet checks the note on the chain and makes it yours alone; from that moment nobody else can spend it.",
+   "t": "В кошельке, когда он подключён: <code>receive &lt;code&gt;</code> для каждой купюры, <strong>начиная с самой крупной</strong>. Вставьте текст или отсканируйте QR-код с другого экрана. Кошелёк проверит купюру в блокчейне и сделает её только вашей; с этого момента никто другой не сможет её потратить."
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "p.hint in #how",
+   "en": "New here? The wallet is at <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>.",
+   "t": "Вы здесь впервые? Кошелёк можно скачать на <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>."
+  },
+  {
+   "id": 11,
+   "kind": "string:copied",
+   "where": "script message copied",
+   "en": "Copied",
+   "t": "Скопировано"
+  },
+  {
+   "id": 12,
+   "kind": "string:select_and_copy",
+   "where": "script message select_and_copy",
+   "en": "Select and copy",
+   "t": "Выделите и скопируйте"
+  },
+  {
+   "id": 13,
+   "kind": "string:minting",
+   "where": "script message minting",
+   "en": "Minting…",
+   "t": "Выпускаем…"
+  },
+  {
+   "id": 14,
+   "kind": "string:copy_code",
+   "where": "script message copy_code",
+   "en": "Copy code",
+   "t": "Скопировать код"
+  },
+  {
+   "id": 15,
+   "kind": "string:claimed",
+   "where": "script message claimed",
+   "en": "Claimed — take your notes",
+   "t": "Получено — заберите купюры"
+  },
+  {
+   "id": 16,
+   "kind": "string:unreachable",
+   "where": "script message unreachable",
+   "en": "Could not reach the faucet. Try again in a moment.",
+   "t": "Не удалось связаться с краном. Попробуйте ещё раз чуть позже."
+  },
+  {
+   "id": 17,
+   "kind": "string:claim",
+   "where": "script message claim",
+   "en": "Claim a note bundle",
+   "t": "Получить набор купюр"
+  },
+  {
+   "id": 18,
+   "kind": "string:status",
+   "where": "script message status",
+   "en": "{ready} bundles ready · {served} claims served since restart",
+   "t": "Готово наборов: {ready} · выдано с перезапуска: {served}"
+  },
+  {
+   "id": 19,
+   "kind": "string:err_daily_limit",
+   "where": "script message err_daily_limit",
+   "en": "The faucet reached its daily limit — try again tomorrow.",
+   "t": "Кран исчерпал дневной лимит — попробуйте завтра."
+  },
+  {
+   "id": 20,
+   "kind": "string:err_cooldown",
+   "where": "script message err_cooldown",
+   "en": "Easy there — one claim per hour per address. Try again in {minutes} minutes.",
+   "t": "Не так быстро — не больше одного раза в час с одного адреса. Попробуйте снова через {minutes} мин."
+  },
+  {
+   "id": 21,
+   "kind": "string:err_empty",
+   "where": "script message err_empty",
+   "en": "The faucet is out of ready notes right now — more are being minted, try again in a minute.",
+   "t": "Готовые купюры в кране сейчас закончились — выпускаются новые, попробуйте через минуту."
+  },
+  {
+   "id": 22,
+   "kind": "string:err_internal",
+   "where": "script message err_internal",
+   "en": "Internal faucet error — please report this.",
+   "t": "Внутренняя ошибка крана — пожалуйста, сообщите нам о ней."
+  }
+ ]
+}

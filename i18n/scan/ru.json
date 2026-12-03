@@ -1,0 +1,90 @@
+{
+ "page": "scan",
+ "lang": "ru",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold — scan",
+   "t": "Marigold — сканирование"
+  },
+  {
+   "id": 2,
+   "kind": "block",
+   "where": "div.kicker",
+   "en": "Marigold",
+   "t": "Marigold"
+  },
+  {
+   "id": 3,
+   "kind": "block",
+   "where": "h1",
+   "en": "Scan a code",
+   "t": "Отсканируйте код"
+  },
+  {
+   "id": 4,
+   "kind": "block",
+   "where": "p",
+   "en": "Point the camera at a Marigold code. It goes straight to your wallet.",
+   "t": "Наведите камеру на код Marigold. Он сразу попадёт в ваш кошелёк."
+  },
+  {
+   "id": 5,
+   "kind": "block",
+   "where": "button",
+   "en": "Open the camera",
+   "t": "Открыть камеру"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p",
+   "en": "Or paste it:",
+   "t": "Или вставьте его:"
+  },
+  {
+   "id": 7,
+   "kind": "attr:placeholder",
+   "where": "placeholder on textarea",
+   "en": "marigoldpay:… / marigoldnote:… / marigoldreq:…",
+   "t": "marigoldpay:… / marigoldnote:… / marigoldreq:…"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "button.quiet",
+   "en": "Send to my wallet",
+   "t": "Отправить в мой кошелёк"
+  },
+  {
+   "id": 9,
+   "kind": "string:not_a_code",
+   "where": "script message not_a_code",
+   "en": "That is not a Marigold code.",
+   "t": "Это не код Marigold."
+  },
+  {
+   "id": 10,
+   "kind": "string:open_from_bot",
+   "where": "script message open_from_bot",
+   "en": "Open this from your wallet bot in Telegram; that is where the code goes.",
+   "t": "Откройте эту страницу из бота вашего кошелька в Telegram — код отправляется туда."
+  },
+  {
+   "id": 11,
+   "kind": "string:no_camera",
+   "where": "script message no_camera",
+   "en": "No camera here. Paste the code instead.",
+   "t": "Камеры здесь нет. Вставьте код вручную."
+  },
+  {
+   "id": 12,
+   "kind": "string:scan_prompt",
+   "where": "script message scan_prompt",
+   "en": "A Marigold code",
+   "t": "Код Marigold"
+  }
+ ]
+}

@@ -1,0 +1,383 @@
+<!doctype html>
+<!--
+  FAQ. Structured so entries can be added by copying one <details> block:
+  the anchor id is what the wallet and other pages link to, so ids are
+  permanent once published — change the question text freely, never the id.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marigold — Perguntas</title>
+<meta name="description" content="Perguntas sobre o Marigold: rodar o seu próprio nó, o que quem opera um nó consegue ver e o que cédulas ao portador significam para você.">
+<meta property="og:title" content="Marigold — Perguntas">
+<meta property="og:description" content="Respostas curtas, com os prós e contras ditos às claras, sem disfarce.">
+<meta property="og:url" content="https://marigold.cash/pt/faq/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://marigold.cash/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Uma cédula-espécime do Marigold: dinheiro vivo digital em cédulas de valor fixo de 1, 10, 100 e 1.000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marigoldcash">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/chrome.css?v=746dca38">
+<style>
+  :root{
+    --ink:#141f19; --note:#18291f; --note-edge:#0f1813; --gold:#e4a33d;
+    --amber:#c9761f; --petal:#f3cf82; --cream:#efe7d3; --moss:#9aa894;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--page-bg); color:var(--page-fg);
+    font-family:"Fraunces",serif; font-weight:300; line-height:1.7;
+    padding:0;
+  }
+  main{max-width:62rem; margin:0 auto; padding:3rem 1.2rem 0}
+  .kicker{
+    font-family:"IBM Plex Mono",monospace; font-size:.7rem; font-weight:500;
+    letter-spacing:.22em; text-transform:uppercase; color:var(--amber);
+    margin-bottom:.9rem;
+  }
+  h1{font-size:clamp(2rem,6vw,2.8rem); font-weight:400; line-height:1.15; margin:0 0 .6rem}
+  .lede{color:var(--text-3); margin:0 0 2.5rem}
+  h2{
+    font-family:"IBM Plex Mono",monospace; font-size:.72rem; font-weight:500;
+    letter-spacing:.2em; text-transform:uppercase; color:var(--moss);
+    margin:3rem 0 .8rem; border-top:1px solid var(--hair-2); padding-top:1.4rem;
+  }
+  details{border-bottom:1px solid var(--hair); padding:1.1rem 0}
+  summary{
+    cursor:pointer; font-size:1.12rem; font-weight:400; list-style:none;
+    display:flex; gap:.8rem; align-items:baseline;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+"; color:var(--amber); font-family:"IBM Plex Mono",monospace; flex:none}
+  details[open] summary::before{content:"\2212"}
+  details > *:not(summary){color:var(--text-3)}
+  details p:first-of-type{margin-top:1rem}
+  code{
+    font-family:"IBM Plex Mono",monospace; font-size:.85em;
+    background:var(--code-bg); padding:.15em .45em; border-radius:4px;
+  }
+  table{border-collapse:collapse; width:100%; margin:1.2rem 0; font-size:.95rem}
+  th,td{text-align:left; padding:.6rem .8rem; border-bottom:1px solid var(--hair); vertical-align:top}
+  th{font-family:"IBM Plex Mono",monospace; font-size:.68rem; letter-spacing:.14em;
+     text-transform:uppercase; color:var(--moss); font-weight:500}
+  a{color:var(--amber)}
+  footer{margin-top:4rem; font-family:"IBM Plex Mono",monospace; font-size:.72rem;
+         letter-spacing:.06em; color:var(--moss)}
+</style>
+<!-- chrome:header -->
+<script>
+  (function () {
+    var root = document.documentElement;
+    var t = null; try { t = localStorage.getItem("marigold-theme"); } catch (e) {}
+    if (t === "dark" || t === "light") root.setAttribute("data-theme", t);
+    var LANGS = ["es", "de", "fr", "it", "pt", "ru", "zh"], all = ["en"].concat(LANGS);
+    if (new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$").test(location.pathname)) return;
+    var pick = function (c) { c = String(c || "").toLowerCase().split(/[-_]/)[0]; return all.indexOf(c) >= 0 ? c : null; };
+    var want = null;
+    try { want = pick(new URLSearchParams(location.search).get("lang")); } catch (e) {}
+    if (!want) { try { want = pick(localStorage.getItem("marigold-lang")); } catch (e) {} }
+    if (!want) { var w = navigator.languages || [navigator.language]; for (var i = 0; i < w.length && !want; i++) want = pick(w[i]); }
+    if (!want || want === "en") return;
+    // the litepaper once kept every language in one page, with anchors like
+    // #phone-de; a link made then still lands on the right section
+    var hash = location.hash.replace(new RegExp("-" + want + "$"), "");
+    location.replace("/" + want + location.pathname + hash);
+  })();
+</script>
+<nav class="topbar">
+  <button class="tgl" id="themeBtn" type="button" aria-pressed="false">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M4.2 12H2M22 12h-2.2M6.5 6.5 4.9 4.9M19.1 19.1l-1.6-1.6M17.5 6.5l1.6-1.6M4.9 19.1l1.6-1.6"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2Z"/></svg>
+    <span class="sr" id="themeLabel">Alternar entre dia e noite</span>
+  </button>
+  <div class="grow"></div>
+  <label class="langpick">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+    <span class="sr" id="langLabel">Idioma</span>
+    <select id="langSel" aria-labelledby="langLabel">
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="de">Deutsch</option>
+      <option value="fr">Français</option>
+      <option value="it">Italiano</option>
+      <option value="pt" selected>Português</option>
+      <option value="ru">Русский</option>
+      <option value="zh">中文</option>
+    </select>
+  </label>
+</nav>
+<div class="sky">
+  <header class="note compact" aria-label="Cédula-espécime do Marigold">
+    <div class="micro top" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+
+    <span class="corner tl" aria-hidden="true">1</span>
+    <span class="corner tr" aria-hidden="true">10</span>
+    <span class="corner bl" aria-hidden="true">100</span>
+    <span class="corner br" aria-hidden="true">1000</span>
+
+    <div class="face">
+      <img class="rosette" src="/rosette.svg" width="118" height="118" alt="A flor do Marigold">
+
+      <p class="wordmark"><a href="/pt/">Marigold</a></p>
+
+      <h1 class="title">Perguntas</h1>
+
+      <p class="tag">respostas curtas, com os prós e contras ditos às claras, sem disfarce</p>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <p class="status">Perguntas · e respostas diretas</p>
+
+      <nav class="ways" aria-label="Páginas">
+        <a href="/pt/">Início</a>
+        <a href="/pt/litepaper/">Litepaper</a>
+        <a href="/whitepaper/">Whitepaper (em inglês)</a>
+        <a aria-current="page" href="/pt/faq/">Perguntas</a>
+        <a href="/pt/companies/">Empresas</a>
+        <a href="/pt/about/">Sobre</a>
+      </nav>
+    </div>
+
+    <div class="serial-row" aria-hidden="true">
+      <span>Nº 000004 — <span>espécime</span></span>
+      <span>marigold.cash</span>
+    </div>
+
+    <div class="micro bottom" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+  </header>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById("themeBtn");
+    var dark = function () {
+      var chosen = root.getAttribute("data-theme");
+      return chosen ? chosen === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    };
+    var apply = function () { btn.setAttribute("aria-pressed", dark() ? "true" : "false"); };
+    apply();
+    btn.addEventListener("click", function () {
+      var next = dark() ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("marigold-theme", next); } catch (e) {}
+      apply();
+    });
+    var sel = document.getElementById("langSel");
+    if (!sel || sel.parentNode.hidden) return;
+    var inline = sel.getAttribute("data-mode") === "inline";
+    var m = location.pathname.match(new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$"));
+    var rest = m ? m[2] : location.pathname;
+    if (inline) { var h = (root.getAttribute("lang") || "en").split("-")[0]; if (h) sel.value = h; }
+    sel.addEventListener("change", function () {
+      var l = sel.value;
+      try { localStorage.setItem("marigold-lang", l); } catch (e) {}
+      if (inline) { var u = new URL(location.href); u.searchParams.set("lang", l); location.href = u.href; return; }
+      location.href = (l === "en" ? "" : "/" + l) + rest + location.hash;
+    });
+  })();
+</script>
+<!-- /chrome:header -->
+<main>
+
+  <h2>Conexão</h2>
+
+  <details id="public-or-local" open>
+    <summary>Devo usar o nó público ou rodar o meu próprio?</summary>
+    <p>A sua carteira guarda as suas cédulas. Mesmo assim, ela precisa acompanhar a rede — se uma cédula é verdadeira, se um pagamento entrou. Desde a v2.85 ela faz isso de um jeito leve, por padrão: conecta-se a um computador público para acompanhar a cadeia, mas mantém a sua própria cópia do conjunto, a lista de todas as cédulas vivas, que ela pega a partir da âncora mais recente dos guardiões, confere com as assinaturas dos guardiões e com o compromisso do bloco, e acompanha bloco a bloco. Quais cédulas são suas, ela procura nessa cópia. O computador público nunca é consultado sobre isso.</p>
+
+    <table>
+      <tr><th></th><th>Computador público, carteira leve</th><th>Seu próprio nó</th></tr>
+      <tr><td>Pronto para usar</td><td>Em segundos</td><td>Depois de se pôr em dia, cerca de uma hora numa máquina rápida</td></tr>
+      <tr><td>Disco</td><td>Alguns megabytes</td><td>Vários gigabytes, e cresce</td></tr>
+      <tr><td>Quem vê as suas cédulas</td><td>Ninguém</td><td>Ninguém</td></tr>
+      <tr><td>Quem vê o seu endereço</td><td>Quem opera o computador, se você tiver uma conta comum na cadeia</td><td>Ninguém</td></tr>
+      <tr><td>Mineração</td><td>Não</td><td>Sim</td></tr>
+    </table>
+
+    <p><strong>O que um computador público consegue ver.</strong> A cadeia registra que uma cédula foi retirada e que uma nova foi emitida. Nunca registra quem fez isso, nem que as duas pertencem à mesma pessoa — é esse o projeto inteiro. Uma carteira que perguntasse a um computador sobre as <em>suas próprias</em> cédulas entregaria a ele essa ligação, porque as perguntas chegam juntas, de um mesmo endereço; é por isso que a carteira leve pede o conjunto inteiro e procura localmente. O que o computador público ainda vê são as transações que você manda por ele, no momento em que você as manda, e o seu endereço comum, se você tiver uma conta comum na cadeia. Um computador público antigo demais para atender a carteira leve é consultado do jeito antigo, e a carteira avisa.</p>
+
+    <p><strong>O que um nó não consegue fazer.</strong> Ele não pode gastar as suas cédulas, ver as suas chaves nem impedir você de pagar alguém. O seu dinheiro não corre risco em nenhum dos casos. O que está em jogo é só se um estranho consegue distinguir as suas cédulas das de todo mundo.</p>
+
+    <p><strong>Uma regra razoável.</strong> A carteira leve é a escolha certa para quase todo mundo. Rode o seu próprio nó quando quiser minerar, manter uma conta comum na cadeia que ninguém vê ou servir a rede. Na carteira:</p>
+
+    <p>Quando uma carteira abre sem conexão, e quando você digita <code>connect</code>, a carteira pergunta: <em>1</em>, um computador público enquanto a sua própria cópia é baixada, pela privacidade — a carteira leve, a escolha recomendada; ou <em>2</em>, a sua própria cópia sem computador público — um nó completo só seu, lento no começo, o jeito de minerar. O aplicativo para computador pergunta a mesma coisa na tela de abertura. Nenhum programa separado para instalar ou vigiar; o nó completo, quando você quiser um, roda dentro da carteira. Você pode trocar quando quiser; as cédulas são suas de qualquer jeito.</p>
+  </details>
+
+  <details id="who-runs-public">
+    <summary>Quem opera o nó público?</summary>
+    <p>Nós. É a mesma máquina que roda um dos nós semente da rede. O que ela consegue ver depende de como a sua carteira a usa.</p>
+    <p><strong>Uma carteira que pergunta.</strong> Uma carteira que pergunta a um nó público sobre as próprias cédulas mostra a quem opera esse nó sobre quais cédulas ela perguntou, e o endereço de onde vieram as perguntas. Isso vale para qualquer nó público, inclusive o nosso. Nenhum nó é neutro, e preferimos dizer isso com todas as letras.</p>
+    <p><strong>A carteira leve não pergunta.</strong> Ela roda um pequeno nó próprio, dentro da carteira. Começa pela âncora mais recente dos guardiões, baixa só a parte mais nova da cadeia e a lista das cédulas vivas a partir dessa âncora, e encontra as suas cédulas na própria cópia. Tudo o que ela pega do nó público são dados da cadeia, os mesmos para todo mundo. Então o nó público vê o endereço de onde você se conecta, as transações que você manda e o seu endereço comum, se você tiver uma conta comum na cadeia, mas nunca quais cédulas são suas. É por isso que a carteira leve começa rápido, ocupa pouco espaço em disco e preserva a sua privacidade.</p>
+    <p><strong>Um nó completo só seu</strong> não pergunta nada a ninguém, mas antes precisa baixar e conferir a cadeia inteira: uma hora ou mais na primeira vez, e gigabytes de disco que não param de crescer. É o jeito de minerar, ou de manter uma conta comum na cadeia que ninguém vê.</p>
+    <p>Se um nó público for antigo demais para atender a carteira leve, a carteira pergunta a ele do jeito antigo e avisa você. Só nesse caso quem opera o nó consegue ver sobre quais cédulas você perguntou.</p>
+  </details>
+
+  <details id="node-cost">
+    <summary>Quanto espaço em disco e quanto tempo leva rodar o meu próprio nó?</summary>
+    <p>Vários gigabytes, crescendo junto com a cadeia, e na primeira vez ele precisa baixar e verificar a cadeia antes que o seu saldo fique exato. Você pode continuar usando a carteira enquanto ele se põe em dia; os números ficam incompletos até lá.</p>
+    <p>Ele fica ao lado dos arquivos da sua carteira, então apagar a sua pasta do Marigold remove os dois — você não vai ficar com gigabytes sem saber de onde vieram.</p>
+  </details>
+
+  <h2>Cédulas e dinheiro</h2>
+
+  <details id="what-is-a-note">
+    <summary>O que é uma cédula, exatamente?</summary>
+    <p>Uma chave que vale uma quantia fixa. Não um saldo numa conta — um objeto que você guarda, como uma cédula de papel. Estar com a chave <em>é</em> ser dono do dinheiro, e entregar a chave <em>é</em> pagar alguém. Não há remetente, nem destinatário, nem conta em parte nenhuma dela.</p>
+    <p>As cédulas vêm em valores fixos — 0,01, 0,1, 1, 10, 100 e acima —, então uma cédula de 10 MAGLD é exatamente igual a qualquer outra cédula de 10 MAGLD.</p>
+  </details>
+
+  <details id="why-serial-numbers">
+    <summary>Por que as cédulas têm número de série?</summary>
+    <p>Uma cédula é um valor, uma chave e um número de série. A chave diz quem pode gastá-la. O número de série diz <em>qual</em> cédula ela é — e alguma coisa precisa dizer, porque uma chave pode guardar várias cédulas do mesmo valor, como várias cédulas de dez dólares no mesmo bolso. Sem número de série, o sistema não conseguiria diferenciá-las, não conseguiria provar que <em>esta</em> cédula ainda existe quando alguém a entrega a você e não conseguiria impedir que um pagamento já usado fosse repetido contra uma cédula nova na mesma chave.</p>
+    <p>O número de série não é um número que alguém distribui. Ele é calculado a partir da transação que criou a cédula, do jeito que o número de um recibo sai do caixa, então não existe contador nem cadastro de números de série em lugar nenhum. E ele não acompanha o dinheiro: cada pagamento aposenta o número antigo e dá à cédula nova um número novinho, então o número de série de uma cédula não diz nada sobre por onde ela passou. É o nome da cédula enquanto ela existir, e nada mais.</p>
+  </details>
+
+  <details id="lost-notes">
+    <summary>O que acontece se eu perder as minhas cédulas?</summary>
+    <p>Elas se foram. Esta é a parte do dinheiro ao portador que não tem amortecedor: não há recuperação, não há central de atendimento, não há como desfazer, exatamente como uma cédula que você deixa cair na rua.</p>
+    <p>Então mantenha um backup — a carteira pode manter um para você, veja as próximas respostas — e, por favor, leia essas respostas em vez de supor que ela funciona como as outras carteiras. Não funciona.</p>
+  </details>
+
+  <details id="words-are-not-a-backup">
+    <summary>As 24 palavras de recuperação são um backup do meu dinheiro?</summary>
+    <p><strong>Não — e isto é algo que você precisa mesmo entender sobre o Marigold.</strong></p>
+
+    <p>Na maioria das carteiras de criptomoeda, uma frase de recuperação <em>é</em> o dinheiro: você digita as palavras num aparelho novo e todas as moedas reaparecem, porque as moedas são lançamentos num registro e a frase gera as chaves que dão direito a elas.</p>
+
+    <p>O Marigold não funciona assim. Cada cédula é um segredo independente. Nada as gera, porque, se alguma coisa pudesse gerá-las, elas não seriam títulos ao portador. As cédulas são <strong>arquivos</strong> na sua carteira. As palavras destrancam esses arquivos — não são uma cópia deles.</p>
+
+    <table>
+      <tr><th>O que você tem</th><th>O que você consegue recuperar</th></tr>
+      <tr><td>Um backup + as 24 palavras</td><td>Tudo</td></tr>
+      <tr><td>Um backup + a senha da carteira</td><td><strong>Nada.</strong> Um backup nunca abre com a senha (veja a próxima resposta)</td></tr>
+      <tr><td>Só as 24 palavras</td><td><strong>Nada.</strong> Uma chave para cédulas que não estão ali</td></tr>
+      <tr><td>Só um backup, sem as palavras</td><td><strong>Nada.</strong> Arquivos que nada abre</td></tr>
+    </table>
+
+    <p>Então você precisa das <strong>duas coisas</strong>, e elas não devem ter o mesmo destino. Guarde uma cópia dos arquivos da carteira num lugar que não se perca junto se o disco original quebrar, e guarde as palavras em outro lugar — um incêndio que atinja uma não deve atingir a outra.</p>
+
+    <p>Na carteira, <code>backup</code> grava o backup criptografado num arquivo, e <code>telegram backup</code> faz a carteira manter sozinha um backup atualizado no seu chat do Telegram. Os dois cobrem todas as carteiras do seu computador, cada uma lacrada com as suas próprias 24 palavras. Para restaurar, você precisa do backup e das palavras: <code>wallet restore &lt;file&gt;</code> ou <code>telegram restore</code> e depois, quando pedir, as 24 palavras de cada carteira que você quer de volta.</p>
+  </details>
+
+  <details id="backup-words-not-password">
+    <summary>Por que um backup abre com as 24 palavras e não com a minha senha?</summary>
+    <p>Porque um backup fica em servidores que você não controla — o Telegram, um drive na nuvem, um pendrive numa gaveta —, onde quem tiver uma cópia pode atacá-la offline, com toda a calma, pelo tempo que quiser.</p>
+    <p>A senha da carteira é uma coisa que você digita todo dia e escolheu para conseguir lembrar. Isso faz dela, por definição, algo que não é aleatório, e um segredo não aleatório é justamente o que um atacante sem pressa quebra na força bruta. As 24 palavras são 256 bits que ninguém escolheu; não dá para adivinhá-las. Por isso, todo backup que a carteira faz — o arquivo de <code>backup</code> e as cópias que ela publica no Telegram — é lacrado com uma chave derivada das palavras, e a senha nunca abre nenhum deles. Desde outubro de 2026, um backup guarda todas as carteiras do computador, e a parte de cada carteira é lacrada com uma chave pública indicada pelas palavras dela, então cada parte abre só com as palavras da própria carteira — nunca com as de outra.</p>
+    <p>É por isso que a carteira mostra as palavras quando é criada, explica o que elas são e pede duas delas, pelo número, antes de deixar você seguir. Escreva-as num papel e guarde-o num lugar aonde um incêndio que atinja o seu computador não chegue, ou guarde-as no seu gerenciador de senhas — a carteira as exibe de um jeito que dá para copiar sem erro. Nunca como captura de tela ou foto: essas vão parar na galeria de fotos e no backup dela na nuvem, sem criptografia, muitas vezes em todos os aparelhos da família.</p>
+    <p>O backup automático, sem rodeios: depois que você roda <code>telegram backup</code> uma vez, a carteira publica no chat do seu bot uma cópia criptografada de todas as carteiras do computador e a mantém atualizada enquanto estiver aberta — uma cópia completa por dia, as mudanças poucos minutos depois de um pagamento, em silêncio, e só as duas últimas cópias completas ficam no chat. Para restaurar numa máquina nova, rode <code>telegram restore</code> nela, encaminhe ao bot tudo o que estiver entre a última linha tracejada do chat e o fim e informe as palavras da carteira que você quer de volta; faça isso uma vez para cada carteira.</p>
+  </details>
+
+  <details id="forgot-password">
+    <summary>Esqueci a senha da minha carteira. Perdi o meu dinheiro?</summary>
+    <p>Não. O seu dinheiro está lacrado com as suas 24 palavras; a senha só protege a carteira neste computador. Feche a carteira e digite <code>wallet password reset &lt;name&gt;</code> na carteira de terminal. Ela pede as 24 palavras, confere com a carteira, pede uma senha nova e deixa as suas cédulas exatamente como estavam. O arquivo de chaves antigo fica ao lado da carteira, caso você volte a se lembrar da senha antiga.</p>
+    <p>Para trocar uma senha que você ainda sabe, abra a carteira e digite <code>wallet password</code>. Os backups não são afetados em nenhum dos casos: eles são lacrados com as palavras, não com a senha.</p>
+  </details>
+
+  <details id="backup-covers-every-wallet">
+    <summary>O backup cobre todas as minhas carteiras ou só a que está aberta?</summary>
+    <p>Todas, desde outubro de 2026. Uma carteira que você deixou de lado e nunca abre é justamente a que um disco morto levaria para sempre, então qualquer carteira que estiver aberta faz o backup de todas as carteiras da pasta: os próprios arquivos e os das outras.</p>
+    <p>A parte de cada carteira é lacrada com uma chave pública indicada pelas 24 palavras dela; a chave privada correspondente nunca é gravada em lugar nenhum, e a pública fica ao lado da carteira, como <code>backup.pub</code>. É isso que permite fazer o backup de uma carteira fechada sem que as palavras ou a senha dela estejam por perto, e mantém a promessa de que as palavras de uma carteira abrem aquela carteira e nenhuma outra. O backup traz os nomes das carteiras às claras, para que a restauração possa pedir as palavras certas; o conteúdo continua lacrado.</p>
+    <p>Uma carteira criada antes dessa mudança não tem essa chave até ser aberta uma vez com a senha — a carteira avisa — ou até você digitar as 24 palavras dela uma vez: no <code>open</code>, a carteira lista as carteiras que ainda estão esperando, explica por que e pergunta (Enter pula uma por enquanto, <code>never</code> a deixa de fora; <code>telegram cover</code> pergunta de novo). As palavras são conferidas com uma das cédulas daquela carteira antes de qualquer coisa ser gravada. A carteira para computador tem o mesmo campo na aba Backup. <code>telegram</code> mostra quais carteiras estão cobertas e quais estão esperando.</p>
+  </details>
+
+  <details id="offline-payments">
+    <summary>Preciso estar online para pagar? Preciso de uma carteira sempre ligada?</summary>
+    <p>Não e não. Bitcoin pode ficar guardado offline como um código QR, mas não pode ser gasto assim: pagar com ele é transmitir uma transação, então alguém precisa estar online, e uma carteira que nunca está online não consegue pagar.</p>
+    <p>Uma cédula Marigold é a própria chave. Ela pode passar de mão em mão offline, exatamente como uma cédula de papel — impressa, mandada por mensagem, mostrada como QR code —, e a rede só é tocada quando o novo dono resolve trocar a fechadura, o que ele pode fazer na próxima vez que tiver conexão. Nada no ato de pagar exige que a sua carteira esteja conectada naquele momento, nem que fique permanentemente online.</p>
+  </details>
+
+  <details id="notes-on-a-phone">
+    <summary>Posso guardar cédulas no celular como QR codes?</summary>
+    <p>Pode, e vale a pena deixar claro o que isso é. O Marigold não tem um aplicativo de celular independente, de propósito: a carteira completa roda num computador ou num servidor que você controla. O seu celular ainda pode ser usado de dois jeitos — como controle remoto pelo Telegram, com a carteira aberta numa máquina conectada, ou simplesmente como um lugar para guardar imagens de QR codes de cédulas, do jeito que você guarda cédulas de papel na carteira.</p>
+    <p>Uma cédula é uma chave, e o QR code dessa chave <em>é</em> o dinheiro. Quem vê, copia ou escaneia a imagem pode ficar com a cédula colocando a própria fechadura nela. Então trate essas imagens exatamente como dinheiro vivo: nada de álbum compartilhado, nada de chat, nada de tela que outra pessoa possa fotografar.</p>
+  </details>
+
+  <details id="cost-to-pay">
+    <summary>Quanto custa pagar alguém?</summary>
+    <p>0,01 MAGLD — um centésimo de moeda — para qualquer pagamento do dia a dia, por maior que seja a quantia que você está mandando. A taxa é uma única cédula pequena entregue junto com o pagamento, então mover um café e mover um carro custa a mesma coisa. Só operações fora do comum, que empacotam dezenas de cédulas de uma vez, sobem para dois ou três centésimos.</p>
+    <p>E quando um centésimo de moeda deixar de ser trocado miúdo? A menor cédula é de 0,01 MAGLD, e a taxa é uma cédula dessas. Se 1 MAGLD vier a valer mais do que cerca de um dólar, o plano registrado é acrescentar uma cédula de 0,001 (ou menor) por uma atualização da rede e fazer dessa nova menor cédula a taxa. Toda cédula existente fica exatamente como está; a tabela de valores de cédula tem espaço reservado para o novo degrau. A escada não começa na pétala porque cada valor de cédula é uma chave separada a ser trocada a cada pagamento — o dinheiro vivo para no centavo pelo mesmo motivo.</p>
+</details>
+
+  <h2>O seu celular e o seu bot</h2>
+
+  <details id="make-the-bot">
+    <summary>Como eu crio o bot do Telegram, passo a passo?</summary>
+    <p>Menos de dez minutos, uma vez só. Você cria um bot só seu no Telegram, entrega o token dele à sua carteira e pareia os dois com um código. Daí em diante o seu celular é um controle remoto da carteira que fica em casa, e o chat do bot guarda o seu backup. Nada nosso fica no meio.</p>
+    <ol>
+      <li><strong>Abra o Telegram</strong> no celular (ou no aplicativo para computador) e procure <code>BotFather</code>. Escolha o que tem o selo azul de verificado, <code>@BotFather</code>. Toque em <em>Começar</em> (Start).</li>
+      <li>Mande para ele <code>/newbot</code>.</li>
+      <li>Ele pede um <strong>nome</strong>: o que você quiser, é o nome que o chat vai ter. Por exemplo <code>Dom's Marigold</code>. Mande.</li>
+      <li>Ele pede um <strong>nome de usuário</strong>: letras, números e sublinhados; tem que terminar em <code>bot</code> e não pode estar em uso por ninguém. Por exemplo <code>dom_marigold_bot</code>. Se o BotFather disser que já está em uso, tente outro. Mande.</li>
+      <li>O BotFather responde <em>Done! Congratulations on your new bot</em> e mostra um <strong>token</strong>, uma linha como <code>8012345678:AAHx…</code>. Toque nela para copiar. <strong>Trate o token como uma senha:</strong> quem tiver o token pode falar com a sua carteira pelo bot. Não cole o token em nenhum chat.</li>
+      <li><strong>Entregue o token à sua carteira.</strong> Na carteira de terminal: com a carteira aberta, digite <code>telegram link</code> seguido de um espaço e do token. Na carteira para computador: aba Backup, cole o token em <em>Bot token</em>. Nos dois casos a carteira pede um <strong>PIN</strong>: quatro dígitos ou mais, algo que você vai digitar no celular antes de o bot pagar. Não é a senha da carteira. Digite duas vezes.</li>
+      <li>A carteira mostra uma linha como <code>/start 482913</code>. <strong>De volta ao Telegram</strong>, abra o seu bot novo: toque no link que o BotFather mostrou (<code>t.me/dom_marigold_bot</code>) ou procure pelo nome de usuário dele. Toque em <em>Começar</em> (Start) e depois mande para ele aquela linha, <code>/start 482913</code>, em até quinze minutos. O bot responde <em>Paired</em> (pareado) e mostra o teclado dele: Balance, Pay, Request e os outros botões.</li>
+      <li><strong>Ative a verificação em duas etapas no Telegram</strong>: Configurações → Privacidade e Segurança → Verificação em Duas Etapas. Essa conta do Telegram agora move dinheiro, e, sem isso, uma conta do Telegram pode ser recuperada por SMS.</li>
+      <li>Agora a carteira pergunta, uma vez, se deve <strong>fazer backup de si mesma automaticamente</strong> no chat do bot — no terminal, no próximo <code>open</code>; na carteira para computador, numa faixa de aviso. Diga sim. Ela publica uma cópia completa criptografada e a mantém atualizada sozinha; essa cópia abre com as suas 24 palavras e com mais nada.</li>
+    </ol>
+    <p>Depois disso: <code>telegram</code> no terminal mostra como estão as coisas — com quem o bot está pareado, o limite diário (<code>telegram limit &lt;amount&gt;</code> muda o limite) e a situação do backup. O bot responde enquanto a sua carteira estiver rodando, no terminal, no aplicativo para computador ou como serviço. Se o token vazar algum dia, mande <code>/revoke</code> para o BotFather, escolha o bot e use <code>telegram link</code> de novo com o token novo; o antigo para de funcionar na hora.</p>
+  </details>
+
+  <details id="one-bot-several-wallets">
+    <summary>Um bot pode atender várias carteiras?</summary>
+    <p>Pode, para carteiras no mesmo computador, abertas uma de cada vez. O Telegram permite vinte bots por conta, então um bot por carteira não daria conta; ligue cada carteira ao mesmo token com <code>telegram link</code> e o bot acompanha a carteira que estiver aberta. Duas carteiras abertas ao mesmo tempo com o mesmo bot são avisadas disso e se revezam: um bot só tem um ouvinte.</p>
+    <p>Os backups não precisam de mais nada: todo backup cobre todas as carteiras do computador (como explicado acima), então qualquer carteira que estiver aberta mantém aquele único chat atualizado para todas. Responder é a única coisa que fica separada — um código de pagamento num chat deve vir de uma única carteira —, então o chat privado do bot responde pela carteira que pareou primeiro, e uma segunda carteira é avisada, ao parear, de que o bot pode responder a ela num grupo próprio, se você quiser: crie um grupo, adicione o bot e depois digite <code>telegram home &lt;group id&gt;</code> nessa carteira. Os backups passam a ir também para esse grupo, com todas as carteiras dentro, e a restauração continua sendo "encaminhe tudo a partir da última linha tracejada deste chat". Torne o bot administrador do grupo e ele pode apagar ali as cópias antigas, de qualquer idade.</p>
+  </details>
+
+</main>
+<!-- chrome:footer -->
+<footer class="site-foot">
+  <div class="inner">
+    <p class="lead">
+      <a href="/pt/">marigold.cash</a> &middot; <a href="https://marigoldcash.t.me">marigoldcash.t.me</a><br>
+      <span>Sem venda de tokens. Sem pré-venda. Ainda não há nada para comprar.</span><br>
+      <span>Quando houver algo real, estará aqui.</span>
+    </p>
+    <hr>
+    <ul class="links">
+      <li><a href="/pt/">Início</a></li>
+      <li><a href="/pt/litepaper/">Litepaper</a></li>
+      <li><a href="/whitepaper/">Whitepaper (em inglês)</a></li>
+      <li><a href="/pt/faq/">Perguntas</a></li>
+      <li><a href="/pt/companies/">Empresas</a></li>
+      <li><a href="/pt/about/">Sobre</a></li>
+    </ul>
+    <ul class="links">
+      <li><a href="https://github.com/marigoldcash">GitHub</a></li>
+      <li><a href="https://x.com/marigoldcash">X</a></li>
+      <li><a href="https://www.youtube.com/@marigoldcash">YouTube</a></li>
+      <li><a href="https://marigoldcash.t.me">Telegram</a></li>
+    </ul>
+  </div>
+</footer>
+<a class="to-top" href="#top" id="toTop" aria-label="Voltar ao topo" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</a>
+<script>
+  (function () {
+    var b = document.getElementById("toTop"); if (!b) return;
+    var show = function () { b.hidden = (window.scrollY || document.documentElement.scrollTop) < 600; };
+    window.addEventListener("scroll", show, { passive: true }); show();
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
+      var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+    });
+  })();
+</script>
+<!-- /chrome:footer --><!-- i18n:alternates -->
+<link rel="canonical" href="https://marigold.cash/pt/faq/">
+<link rel="alternate" hreflang="en" href="https://marigold.cash/faq/">
+<link rel="alternate" hreflang="es" href="https://marigold.cash/es/faq/">
+<link rel="alternate" hreflang="de" href="https://marigold.cash/de/faq/">
+<link rel="alternate" hreflang="fr" href="https://marigold.cash/fr/faq/">
+<link rel="alternate" hreflang="it" href="https://marigold.cash/it/faq/">
+<link rel="alternate" hreflang="pt" href="https://marigold.cash/pt/faq/">
+<link rel="alternate" hreflang="ru" href="https://marigold.cash/ru/faq/">
+<link rel="alternate" hreflang="zh-Hans" href="https://marigold.cash/zh/faq/">
+<link rel="alternate" hreflang="x-default" href="https://marigold.cash/faq/">
+<meta property="og:locale" content="pt_BR">
+<!-- /i18n:alternates -->
+

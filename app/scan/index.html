@@ -29,17 +29,67 @@
   [hidden]{display:none!important}
 </style>
 <main>
-  <div class="kicker">Marigold</div>
-  <h1>Scan a code</h1>
-  <p id="lead">Point the camera at a Marigold code. It goes straight to your wallet.</p>
-  <button id="scan">Open the camera</button>
-  <p>Or paste it:</p>
-  <textarea id="code" autocapitalize="off" spellcheck="false" placeholder="marigoldpay:… / marigoldnote:… / marigoldreq:…"></textarea>
-  <button class="quiet" id="send">Send to my wallet</button>
+  <div class="kicker" data-i18n="2">Marigold</div>
+  <h1 data-i18n="3">Scan a code</h1>
+  <p id="lead" data-i18n="4">Point the camera at a Marigold code. It goes straight to your wallet.</p>
+  <button id="scan" data-i18n="5">Open the camera</button>
+  <p data-i18n="6">Or paste it:</p>
+  <textarea id="code" autocapitalize="off" spellcheck="false" placeholder="marigoldpay:… / marigoldnote:… / marigoldreq:…" data-i18n-placeholder="7"></textarea>
+  <button class="quiet" id="send" data-i18n="8">Send to my wallet</button>
   <div id="msg" class="msg" hidden></div>
 </main>
+<script type="application/json" id="page-strings">{"not_a_code": "That is not a Marigold code.", "open_from_bot": "Open this from your wallet bot in Telegram; that is where the code goes.", "no_camera": "No camera here. Paste the code instead.", "scan_prompt": "A Marigold code"}</script>
+<!-- i18n:inline -->
+<script type="application/json" id="i18n-table">{"es": {"title": "Marigold — escanear", "2": "Marigold", "3": "Escanea un código", "4": "Apunta la cámara a un código de Marigold. Va directo a tu monedero.", "5": "Abrir la cámara", "6": "O pégalo:", "7": "marigoldpay:… / marigoldnote:… / marigoldreq:…", "8": "Enviar a mi monedero", "s:not_a_code": "Eso no es un código de Marigold.", "s:open_from_bot": "Abre esta página desde el bot de tu monedero en Telegram; es allí adonde va el código.", "s:no_camera": "Aquí no hay cámara. Pega el código.", "s:scan_prompt": "Un código de Marigold"}, "de": {"title": "Marigold — scannen", "2": "Marigold", "3": "Code scannen", "4": "Halte die Kamera auf einen Marigold-Code. Er geht direkt an deine Wallet.", "5": "Kamera öffnen", "6": "Oder füg ihn ein:", "7": "marigoldpay:… / marigoldnote:… / marigoldreq:…", "8": "An meine Wallet senden", "s:not_a_code": "Das ist kein Marigold-Code.", "s:open_from_bot": "Öffne diese Seite über deinen Wallet-Bot in Telegram; dorthin geht der Code.", "s:no_camera": "Hier gibt es keine Kamera. Füg den Code stattdessen ein.", "s:scan_prompt": "Ein Marigold-Code"}, "fr": {"title": "Marigold — scanner", "2": "Marigold", "3": "Scanner un code", "4": "Pointez l'appareil photo vers un code Marigold. Il part directement vers votre portefeuille.", "5": "Ouvrir l'appareil photo", "6": "Ou collez-le :", "7": "marigoldpay:… / marigoldnote:… / marigoldreq:…", "8": "Envoyer à mon portefeuille", "s:not_a_code": "Ce n'est pas un code Marigold.", "s:open_from_bot": "Ouvrez cette page depuis le bot de votre portefeuille dans Telegram ; c'est là que le code est envoyé.", "s:no_camera": "Pas d'appareil photo ici. Collez plutôt le code.", "s:scan_prompt": "Un code Marigold"}, "it": {"title": "Marigold — scansiona", "2": "Marigold", "3": "Scansiona un codice", "4": "Inquadra un codice Marigold con la fotocamera. Va dritto al tuo portafoglio.", "5": "Apri la fotocamera", "6": "Oppure incollalo:", "7": "marigoldpay:… / marigoldnote:… / marigoldreq:…", "8": "Manda al mio portafoglio", "s:not_a_code": "Questo non è un codice Marigold.", "s:open_from_bot": "Apri questa pagina dal bot del tuo portafoglio in Telegram: è lì che va il codice.", "s:no_camera": "Qui non c'è una fotocamera. Incolla il codice.", "s:scan_prompt": "Un codice Marigold"}, "pt": {"title": "Marigold — escanear", "2": "Marigold", "3": "Escaneie um código", "4": "Aponte a câmera para um código Marigold. Ele vai direto para a sua carteira.", "5": "Abrir a câmera", "6": "Ou cole aqui:", "7": "marigoldpay:… / marigoldnote:… / marigoldreq:…", "8": "Enviar para a minha carteira", "s:not_a_code": "Isso não é um código Marigold.", "s:open_from_bot": "Abra esta página pelo bot da sua carteira no Telegram; é para lá que o código vai.", "s:no_camera": "Não há câmera aqui. Cole o código.", "s:scan_prompt": "Um código Marigold"}, "ru": {"title": "Marigold — сканирование", "2": "Marigold", "3": "Отсканируйте код", "4": "Наведите камеру на код Marigold. Он сразу попадёт в ваш кошелёк.", "5": "Открыть камеру", "6": "Или вставьте его:", "7": "marigoldpay:… / marigoldnote:… / marigoldreq:…", "8": "Отправить в мой кошелёк", "s:not_a_code": "Это не код Marigold.", "s:open_from_bot": "Откройте эту страницу из бота вашего кошелька в Telegram — код отправляется туда.", "s:no_camera": "Камеры здесь нет. Вставьте код вручную.", "s:scan_prompt": "Код Marigold"}, "zh": {"title": "Marigold — 扫码", "2": "Marigold", "3": "扫一个码", "4": "把摄像头对准一个 Marigold 码，它会直接送到你的钱包。", "5": "打开摄像头", "6": "或者粘贴进来：", "7": "marigoldpay:… / marigoldnote:… / marigoldreq:…", "8": "发送到我的钱包", "s:not_a_code": "这不是 Marigold 码。", "s:open_from_bot": "请从你在 Telegram 里的钱包机器人打开这个页面；码会送到那里。", "s:no_camera": "这里没有摄像头。请改为粘贴码。", "s:scan_prompt": "一个 Marigold 码"}}</script>
+<script>
+  /* One address, eight languages: pick one before the page's own script runs.
+     ?lang= first, then the language Telegram reports, then a choice made
+     earlier on this site, then the browser. */
+  (function () {
+    var LANGS = ["en", "es", "de", "fr", "it", "pt", "ru", "zh"], table = {};
+    try { table = JSON.parse(document.getElementById("i18n-table").textContent); } catch (e) {}
+    var pick = function (code) { code = String(code || "").toLowerCase().split(/[-_]/)[0]; return LANGS.indexOf(code) >= 0 ? code : null; };
+    var lang = null;
+    try { lang = pick(new URLSearchParams(location.search).get("lang")); } catch (e) {}
+    if (!lang) { try { lang = pick(window.Telegram.WebApp.initDataUnsafe.user.language_code); } catch (e) {} }
+    if (!lang) { try { lang = pick(localStorage.getItem("marigold-lang")); } catch (e) {} }
+    if (!lang) { var w = navigator.languages || [navigator.language]; for (var i = 0; i < w.length && !lang; i++) lang = pick(w[i]); }
+    lang = lang || "en";
+    document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
+    var t = table[lang];
+    if (!t) { var sel0 = document.getElementById("langSel"); if (sel0) sel0.value = "en"; return; }
+    if (t.title) document.title = t.title;
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
+      var v = t[el.getAttribute("data-i18n")]; if (v) el.innerHTML = v;
+    });
+    ["placeholder", "aria-label", "alt", "title"].forEach(function (a) {
+      Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-" + a + "]"), function (el) {
+        var v = t[el.getAttribute("data-i18n-" + a)]; if (v) el.setAttribute(a, v);
+      });
+    });
+    // a page wearing the site's chrome (the faucet): its words, its picker,
+    // and its links to the site follow the chosen language too
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-chrome]"), function (el) {
+      var v = t["c:" + el.getAttribute("data-i18n-chrome")]; if (v) el.innerHTML = v;
+    });
+    var sel = document.getElementById("langSel"); if (sel) sel.value = lang;
+    var LOCAL = ["/", "/faq/", "/companies/", "/about/", "/litepaper/"];
+    Array.prototype.forEach.call(document.querySelectorAll('a[href^="https://marigold.cash/"]'), function (a) {
+      var u = new URL(a.href);
+      if (LOCAL.indexOf(u.pathname) >= 0) { u.pathname = "/" + lang + u.pathname; a.href = u.href; }
+    });
+    var s = document.getElementById("page-strings");
+    if (s) {
+      var en = {}; try { en = JSON.parse(s.textContent); } catch (e) {}
+      Object.keys(en).forEach(function (k) { if (t["s:" + k]) en[k] = t["s:" + k]; });
+      s.textContent = JSON.stringify(en);
+    }
+  })();
+</script>
+<!-- /i18n:inline -->
 <script>
 (function () {
+  const S = JSON.parse(document.getElementById('page-strings').textContent);
   const tg = window.Telegram && window.Telegram.WebApp;
   if (tg) { tg.ready(); tg.expand(); }
   const $ = (id) => document.getElementById(id);
@@ -47,14 +97,14 @@
   function fail(text) { const m = $('msg'); m.textContent = text; m.hidden = false; }
   function handOver(text) {
     text = (text || '').trim();
-    if (!isCode(text)) { fail('That is not a Marigold code.'); return false; }
-    if (!tg || !tg.sendData) { fail('Open this from your wallet bot in Telegram; that is where the code goes.'); return false; }
+    if (!isCode(text)) { fail(S.not_a_code); return false; }
+    if (!tg || !tg.sendData) { fail(S.open_from_bot); return false; }
     tg.sendData(text);   // closes the page; the bot gets the code
     return true;
   }
   $('scan').addEventListener('click', () => {
-    if (!tg || !tg.showScanQrPopup) { fail('No camera here. Paste the code instead.'); return; }
-    tg.showScanQrPopup({ text: 'A Marigold code' }, (text) => {
+    if (!tg || !tg.showScanQrPopup) { fail(S.no_camera); return; }
+    tg.showScanQrPopup({ text: S.scan_prompt }, (text) => {
       if (isCode((text || '').trim())) { tg.closeScanQrPopup(); handOver(text); return true; }
       return false;   // keep scanning
     });

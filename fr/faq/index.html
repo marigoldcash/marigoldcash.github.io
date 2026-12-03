@@ -1,0 +1,383 @@
+<!doctype html>
+<!--
+  FAQ. Structured so entries can be added by copying one <details> block:
+  the anchor id is what the wallet and other pages link to, so ids are
+  permanent once published — change the question text freely, never the id.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marigold — Questions</title>
+<meta name="description" content="Questions sur Marigold : faire tourner votre propre nœud, ce que voit l&#x27;opérateur d&#x27;un nœud, et ce que les billets au porteur changent pour vous.">
+<meta property="og:title" content="Marigold — Questions">
+<meta property="og:description" content="Des réponses courtes, qui énoncent les compromis au lieu de les gommer.">
+<meta property="og:url" content="https://marigold.cash/fr/faq/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://marigold.cash/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un billet spécimen Marigold : de l&#x27;argent liquide numérique en billets à valeur fixe de 1, 10, 100 et 1 000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marigoldcash">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/chrome.css?v=746dca38">
+<style>
+  :root{
+    --ink:#141f19; --note:#18291f; --note-edge:#0f1813; --gold:#e4a33d;
+    --amber:#c9761f; --petal:#f3cf82; --cream:#efe7d3; --moss:#9aa894;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--page-bg); color:var(--page-fg);
+    font-family:"Fraunces",serif; font-weight:300; line-height:1.7;
+    padding:0;
+  }
+  main{max-width:62rem; margin:0 auto; padding:3rem 1.2rem 0}
+  .kicker{
+    font-family:"IBM Plex Mono",monospace; font-size:.7rem; font-weight:500;
+    letter-spacing:.22em; text-transform:uppercase; color:var(--amber);
+    margin-bottom:.9rem;
+  }
+  h1{font-size:clamp(2rem,6vw,2.8rem); font-weight:400; line-height:1.15; margin:0 0 .6rem}
+  .lede{color:var(--text-3); margin:0 0 2.5rem}
+  h2{
+    font-family:"IBM Plex Mono",monospace; font-size:.72rem; font-weight:500;
+    letter-spacing:.2em; text-transform:uppercase; color:var(--moss);
+    margin:3rem 0 .8rem; border-top:1px solid var(--hair-2); padding-top:1.4rem;
+  }
+  details{border-bottom:1px solid var(--hair); padding:1.1rem 0}
+  summary{
+    cursor:pointer; font-size:1.12rem; font-weight:400; list-style:none;
+    display:flex; gap:.8rem; align-items:baseline;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+"; color:var(--amber); font-family:"IBM Plex Mono",monospace; flex:none}
+  details[open] summary::before{content:"\2212"}
+  details > *:not(summary){color:var(--text-3)}
+  details p:first-of-type{margin-top:1rem}
+  code{
+    font-family:"IBM Plex Mono",monospace; font-size:.85em;
+    background:var(--code-bg); padding:.15em .45em; border-radius:4px;
+  }
+  table{border-collapse:collapse; width:100%; margin:1.2rem 0; font-size:.95rem}
+  th,td{text-align:left; padding:.6rem .8rem; border-bottom:1px solid var(--hair); vertical-align:top}
+  th{font-family:"IBM Plex Mono",monospace; font-size:.68rem; letter-spacing:.14em;
+     text-transform:uppercase; color:var(--moss); font-weight:500}
+  a{color:var(--amber)}
+  footer{margin-top:4rem; font-family:"IBM Plex Mono",monospace; font-size:.72rem;
+         letter-spacing:.06em; color:var(--moss)}
+</style>
+<!-- chrome:header -->
+<script>
+  (function () {
+    var root = document.documentElement;
+    var t = null; try { t = localStorage.getItem("marigold-theme"); } catch (e) {}
+    if (t === "dark" || t === "light") root.setAttribute("data-theme", t);
+    var LANGS = ["es", "de", "fr", "it", "pt", "ru", "zh"], all = ["en"].concat(LANGS);
+    if (new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$").test(location.pathname)) return;
+    var pick = function (c) { c = String(c || "").toLowerCase().split(/[-_]/)[0]; return all.indexOf(c) >= 0 ? c : null; };
+    var want = null;
+    try { want = pick(new URLSearchParams(location.search).get("lang")); } catch (e) {}
+    if (!want) { try { want = pick(localStorage.getItem("marigold-lang")); } catch (e) {} }
+    if (!want) { var w = navigator.languages || [navigator.language]; for (var i = 0; i < w.length && !want; i++) want = pick(w[i]); }
+    if (!want || want === "en") return;
+    // the litepaper once kept every language in one page, with anchors like
+    // #phone-de; a link made then still lands on the right section
+    var hash = location.hash.replace(new RegExp("-" + want + "$"), "");
+    location.replace("/" + want + location.pathname + hash);
+  })();
+</script>
+<nav class="topbar">
+  <button class="tgl" id="themeBtn" type="button" aria-pressed="false">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M4.2 12H2M22 12h-2.2M6.5 6.5 4.9 4.9M19.1 19.1l-1.6-1.6M17.5 6.5l1.6-1.6M4.9 19.1l1.6-1.6"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2Z"/></svg>
+    <span class="sr" id="themeLabel">Basculer entre jour et nuit</span>
+  </button>
+  <div class="grow"></div>
+  <label class="langpick">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+    <span class="sr" id="langLabel">Langue</span>
+    <select id="langSel" aria-labelledby="langLabel">
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="de">Deutsch</option>
+      <option value="fr" selected>Français</option>
+      <option value="it">Italiano</option>
+      <option value="pt">Português</option>
+      <option value="ru">Русский</option>
+      <option value="zh">中文</option>
+    </select>
+  </label>
+</nav>
+<div class="sky">
+  <header class="note compact" aria-label="Billet spécimen Marigold">
+    <div class="micro top" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+
+    <span class="corner tl" aria-hidden="true">1</span>
+    <span class="corner tr" aria-hidden="true">10</span>
+    <span class="corner bl" aria-hidden="true">100</span>
+    <span class="corner br" aria-hidden="true">1000</span>
+
+    <div class="face">
+      <img class="rosette" src="/rosette.svg" width="118" height="118" alt="Fleur de Marigold">
+
+      <p class="wordmark"><a href="/fr/">Marigold</a></p>
+
+      <h1 class="title">Questions</h1>
+
+      <p class="tag">des réponses courtes, qui énoncent les compromis au lieu de les gommer</p>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <p class="status">Questions · et réponses franches</p>
+
+      <nav class="ways" aria-label="Pages">
+        <a href="/fr/">Accueil</a>
+        <a href="/fr/litepaper/">Livre blanc abrégé</a>
+        <a href="/whitepaper/">Livre blanc (EN)</a>
+        <a aria-current="page" href="/fr/faq/">Questions</a>
+        <a href="/fr/companies/">Entreprises</a>
+        <a href="/fr/about/">À propos</a>
+      </nav>
+    </div>
+
+    <div class="serial-row" aria-hidden="true">
+      <span>Nº 000004 — <span>spécimen</span></span>
+      <span>marigold.cash</span>
+    </div>
+
+    <div class="micro bottom" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+  </header>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById("themeBtn");
+    var dark = function () {
+      var chosen = root.getAttribute("data-theme");
+      return chosen ? chosen === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    };
+    var apply = function () { btn.setAttribute("aria-pressed", dark() ? "true" : "false"); };
+    apply();
+    btn.addEventListener("click", function () {
+      var next = dark() ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("marigold-theme", next); } catch (e) {}
+      apply();
+    });
+    var sel = document.getElementById("langSel");
+    if (!sel || sel.parentNode.hidden) return;
+    var inline = sel.getAttribute("data-mode") === "inline";
+    var m = location.pathname.match(new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$"));
+    var rest = m ? m[2] : location.pathname;
+    if (inline) { var h = (root.getAttribute("lang") || "en").split("-")[0]; if (h) sel.value = h; }
+    sel.addEventListener("change", function () {
+      var l = sel.value;
+      try { localStorage.setItem("marigold-lang", l); } catch (e) {}
+      if (inline) { var u = new URL(location.href); u.searchParams.set("lang", l); location.href = u.href; return; }
+      location.href = (l === "en" ? "" : "/" + l) + rest + location.hash;
+    });
+  })();
+</script>
+<!-- /chrome:header -->
+<main>
+
+  <h2>Se connecter</h2>
+
+  <details id="public-or-local" open>
+    <summary>Dois-je utiliser le nœud public ou faire tourner le mien ?</summary>
+    <p>Votre portefeuille détient vos billets. Il doit quand même suivre le réseau : savoir si un billet est authentique, si un paiement est arrivé. Depuis la v2.85, il le fait par défaut de façon légère : il se connecte à un ordinateur public pour la chaîne, mais garde sa propre copie de l'ensemble des billets, la liste de tous les billets en circulation. Il la récupère telle qu'elle était à la dernière ancre des garants, la vérifie à l'aide des signatures des garants et de l'empreinte inscrite dans le bloc, puis la suit bloc après bloc. C'est dans cette copie qu'il cherche quels billets sont les vôtres. L'ordinateur public n'est jamais interrogé sur vos billets.</p>
+
+    <table>
+      <tr><th></th><th>Ordinateur public, portefeuille léger</th><th>Votre propre nœud</th></tr>
+      <tr><td>Prêt</td><td>En quelques secondes</td><td>Après le rattrapage, environ une heure sur une machine rapide</td></tr>
+      <tr><td>Disque</td><td>Quelques mégaoctets</td><td>Plusieurs gigaoctets, et ça grossit</td></tr>
+      <tr><td>Qui voit vos billets</td><td>Personne</td><td>Personne</td></tr>
+      <tr><td>Qui voit votre adresse</td><td>Celui qui gère l'ordinateur, si vous avez un compte blockchain ordinaire</td><td>Personne</td></tr>
+      <tr><td>Minage</td><td>Non</td><td>Oui</td></tr>
+    </table>
+
+    <p><strong>Ce qu'un ordinateur public peut voir.</strong> La chaîne enregistre qu'un billet a été retiré et qu'un nouveau a été émis. Elle n'enregistre jamais qui l'a fait, ni que les deux appartiennent à la même personne — c'est tout le principe. Un portefeuille qui interrogerait un ordinateur sur <em>ses propres</em> billets lui livrerait ce lien, parce que les questions arrivent ensemble depuis une même adresse ; c'est pourquoi le portefeuille léger demande l'ensemble complet des billets et fait sa recherche chez lui. Ce que l'ordinateur public voit encore, ce sont les transactions que vous envoyez par son intermédiaire, au moment où vous les envoyez, et, si vous avez un compte blockchain ordinaire, son adresse. Un ordinateur public trop ancien pour servir le portefeuille léger est interrogé à l'ancienne manière, et le portefeuille vous le dit.</p>
+
+    <p><strong>Ce qu'un nœud ne peut pas faire.</strong> Il ne peut ni dépenser vos billets, ni voir vos clés, ni vous empêcher de payer quelqu'un. Votre argent ne court aucun risque, dans un cas comme dans l'autre. Ce qui est en jeu, c'est seulement de savoir si un inconnu peut distinguer vos billets de ceux de tout le monde.</p>
+
+    <p><strong>Une règle raisonnable.</strong> Le portefeuille léger est le bon choix pour presque tout le monde. Faites tourner votre propre nœud si vous voulez miner, avoir un compte blockchain ordinaire que personne ne voit, ou rendre service au réseau. Dans le portefeuille :</p>
+
+    <p>Quand un portefeuille s'ouvre sans connexion, et quand vous tapez <code>connect</code>, le portefeuille demande : <em>1</em>, un ordinateur public pendant que votre propre copie se télécharge, pour la confidentialité — le portefeuille léger, le choix recommandé ; ou <em>2</em>, votre propre copie sans ordinateur public — un nœud complet à vous, lent au début, la façon de miner. L'application de bureau pose la même question sur son écran d'ouverture. Aucun programme séparé à installer ni à surveiller ; le nœud complet, quand vous en voulez un, tourne à l'intérieur du portefeuille. Vous pouvez changer quand vous voulez ; les billets sont à vous dans les deux cas.</p>
+  </details>
+
+  <details id="who-runs-public">
+    <summary>Qui gère le nœud public ?</summary>
+    <p>Nous. C'est la même machine que celle qui fait tourner l'un des nœuds d'amorçage du réseau. Ce qu'elle peut voir dépend de la façon dont votre portefeuille s'en sert.</p>
+    <p><strong>Un portefeuille qui pose des questions.</strong> Un portefeuille qui interroge un nœud public sur ses propres billets montre à celui qui gère ce nœud quels billets l'intéressent, et l'adresse d'où viennent les questions. C'est vrai de n'importe quel nœud public, le nôtre compris. Aucun nœud n'est neutre, et nous préférons le dire clairement.</p>
+    <p><strong>Le portefeuille léger ne pose pas de questions.</strong> Il fait tourner un petit nœud à lui, à l'intérieur du portefeuille. Il part de la dernière ancre des garants, ne télécharge que la partie la plus récente de la chaîne et la liste des billets en circulation telle qu'elle était à cette ancre, et retrouve vos billets dans sa propre copie. Tout ce qu'il prend au nœud public, ce sont les données de la chaîne, les mêmes pour tout le monde. Le nœud public voit donc l'adresse depuis laquelle vous vous connectez, les transactions que vous envoyez et, si vous avez un compte blockchain ordinaire, son adresse — mais jamais quels billets sont les vôtres. C'est ce qui rend le portefeuille léger rapide à démarrer, peu gourmand en disque, et discret.</p>
+    <p><strong>Un nœud complet à vous</strong> ne demande rien à personne, mais il doit d'abord télécharger et vérifier toute la chaîne : une heure ou plus au premier lancement, et des gigaoctets de disque qui ne cessent d'augmenter. C'est la façon de miner, ou d'avoir un compte blockchain ordinaire que personne ne voit.</p>
+    <p>Si un nœud public est trop ancien pour servir le portefeuille léger, le portefeuille l'interroge à l'ancienne manière et vous le signale. C'est seulement dans ce cas que celui qui le gère peut voir sur quels billets vous l'avez interrogé.</p>
+  </details>
+
+  <details id="node-cost">
+    <summary>Combien d'espace disque et de temps faut-il pour faire tourner mon propre nœud ?</summary>
+    <p>Plusieurs gigaoctets, qui augmentent avec la chaîne, et au premier lancement il faut télécharger et vérifier la chaîne avant que votre solde soit exact. Vous pouvez continuer à utiliser le portefeuille pendant le rattrapage ; les montants resteront incomplets tant qu'il n'est pas terminé.</p>
+    <p>Il est rangé à côté des fichiers de votre portefeuille : supprimer votre dossier Marigold efface donc les deux — vous ne vous retrouverez pas avec des gigaoctets dont vous ignorez l'origine.</p>
+  </details>
+
+  <h2>Billets et argent</h2>
+
+  <details id="what-is-a-note">
+    <summary>Qu'est-ce qu'un billet, exactement ?</summary>
+    <p>Une clé qui vaut un montant fixe. Pas un solde sur un compte — un objet que vous détenez, comme un billet de banque. Détenir la clé, <em>c'est</em> posséder l'argent, et remettre la clé, <em>c'est</em> payer quelqu'un. Il n'y a là-dedans ni expéditeur, ni destinataire, ni compte nulle part.</p>
+    <p>Les billets existent en valeurs fixes — 0,01, 0,1, 1, 10, 100 et au-delà — si bien qu'un billet de 10 MAGLD ressemble exactement à tous les autres billets de 10 MAGLD.</p>
+  </details>
+
+  <details id="why-serial-numbers">
+    <summary>Pourquoi les billets ont-ils des numéros de série ?</summary>
+    <p>Un billet, c'est une valeur, une clé et un numéro de série. La clé dit qui peut le dépenser. Le numéro de série dit <em>de quel</em> billet il s'agit — et il faut bien que quelque chose le dise, parce qu'une même clé peut détenir plusieurs billets de même valeur, comme plusieurs billets de dix dollars dans la même poche. Sans numéro de série, le système ne pourrait pas les distinguer, ne pourrait pas prouver que <em>ce</em> billet existe encore quand quelqu'un vous le remet, et ne pourrait pas empêcher qu'un paiement déjà utilisé soit rejoué contre un nouveau billet sous la même clé.</p>
+    <p>Le numéro de série n'est attribué par personne. Il est calculé à partir de la transaction qui a créé le billet, comme le numéro d'un ticket sort de la caisse : il n'y a donc ni compteur ni liste des numéros nulle part. Et il ne suit pas l'argent : chaque paiement retire l'ancien numéro et donne au nouveau billet un numéro neuf, si bien que le numéro d'un billet ne dit rien de l'endroit où il est passé. C'est le nom du billet aussi longtemps que ce billet existe, et rien de plus.</p>
+  </details>
+
+  <details id="lost-notes">
+    <summary>Que se passe-t-il si je perds mes billets ?</summary>
+    <p>Ils sont perdus. C'est le côté sans concession de l'argent au porteur : pas de récupération, pas de numéro d'assistance, aucun moyen d'annuler, exactement comme pour un billet de banque qu'on laisse tomber dans la rue.</p>
+    <p>Alors gardez une sauvegarde — le portefeuille peut en tenir une pour vous, comme l'expliquent les réponses suivantes — et lisez-les, s'il vous plaît, plutôt que de supposer que cela fonctionne comme dans d'autres portefeuilles. Ce n'est pas le cas.</p>
+  </details>
+
+  <details id="words-are-not-a-backup">
+    <summary>Les 24 mots de récupération sont-ils une sauvegarde de mon argent ?</summary>
+    <p><strong>Non — et c'est une chose qu'il faut vraiment comprendre à propos de Marigold.</strong></p>
+
+    <p>Dans la plupart des portefeuilles de cryptomonnaie, une phrase de récupération <em>est</em> l'argent : tapez les mots sur un nouvel appareil et chaque pièce réapparaît, parce que les pièces sont des lignes dans un registre et que la phrase permet de recalculer les clés qui les réclament.</p>
+
+    <p>Marigold ne fonctionne pas ainsi. Chaque billet est un secret à part entière, indépendant des autres. Rien ne permet de les recalculer, car si c'était possible, ce ne seraient pas des titres au porteur. Les billets sont des <strong>fichiers</strong> dans votre portefeuille. Les mots déverrouillent ces fichiers — ils n'en sont pas une copie.</p>
+
+    <table>
+      <tr><th>Ce que vous avez</th><th>Ce que vous pouvez récupérer</th></tr>
+      <tr><td>Une sauvegarde + les 24 mots</td><td>Tout</td></tr>
+      <tr><td>Une sauvegarde + le mot de passe de votre portefeuille</td><td><strong>Rien.</strong> Une sauvegarde ne s'ouvre jamais avec le mot de passe (voir la réponse suivante)</td></tr>
+      <tr><td>Les 24 mots seuls</td><td><strong>Rien.</strong> Une clé pour des billets qui ne sont pas là</td></tr>
+      <tr><td>Une sauvegarde seule, sans les mots</td><td><strong>Rien.</strong> Des fichiers que rien n'ouvre</td></tr>
+    </table>
+
+    <p>Il vous faut donc <strong>les deux</strong>, et ils ne doivent pas pouvoir disparaître ensemble. Gardez une copie des fichiers du portefeuille à un endroit qu'une panne du disque d'origine n'emportera pas, et gardez les mots ailleurs — un incendie qui atteint l'un ne doit pas atteindre l'autre.</p>
+
+    <p>Dans le portefeuille, <code>backup</code> écrit la sauvegarde chiffrée dans un fichier, et <code>telegram backup</code> demande au portefeuille d'en tenir une à jour de lui-même dans votre conversation Telegram. Les deux couvrent tous les portefeuilles de votre ordinateur, chacun scellé par ses propres 24 mots. Pour restaurer, il faut la sauvegarde et les mots : <code>wallet restore &lt;file&gt;</code> ou <code>telegram restore</code>, puis, quand on vous les demande, les 24 mots de chaque portefeuille que vous voulez récupérer.</p>
+  </details>
+
+  <details id="backup-words-not-password">
+    <summary>Pourquoi une sauvegarde s'ouvre-t-elle avec les 24 mots et pas avec mon mot de passe ?</summary>
+    <p>Parce qu'une sauvegarde vit sur des serveurs que vous ne contrôlez pas — Telegram, un stockage en ligne, une clé USB au fond d'un tiroir — où quiconque en détient une copie peut l'attaquer hors ligne, à loisir, aussi longtemps qu'il le veut.</p>
+    <p>Le mot de passe de votre portefeuille, vous le tapez chaque jour et vous l'avez choisi pour pouvoir le retenir. Il n'est donc, par construction, pas aléatoire, et un secret non aléatoire, c'est précisément ce qu'un attaquant qui a tout son temps finit par trouver en essayant toutes les possibilités. Les 24 mots représentent 256 bits que personne n'a choisis ; ils ne se devinent pas. C'est pourquoi chaque sauvegarde que fait le portefeuille — le fichier produit par <code>backup</code> et les copies qu'il dépose sur Telegram — est scellée par une clé tirée des mots, et le mot de passe n'en ouvre jamais aucune. Depuis octobre 2026, une sauvegarde contient tous les portefeuilles de l'ordinateur, et la part de chaque portefeuille est scellée pour une clé publique que désignent ses propres mots : chaque part s'ouvre donc avec ses propres mots seulement — jamais avec ceux d'un autre portefeuille.</p>
+    <p>C'est pourquoi le portefeuille vous montre les mots à sa création, les explique, et vous en redemande deux par leur numéro avant de vous laisser continuer. Écrivez-les sur papier et rangez-le à un endroit qu'un incendie touchant votre ordinateur n'atteindra pas, ou gardez-les dans votre gestionnaire de mots de passe — le portefeuille les affiche de façon à ce qu'ils se copient proprement. Jamais en capture d'écran ni en photo : elles finissent dans une photothèque et dans sa sauvegarde en ligne, non chiffrées, souvent sur tous les appareils de la famille.</p>
+    <p>La sauvegarde automatique, en clair : une fois que vous avez lancé <code>telegram backup</code>, le portefeuille dépose une copie chiffrée de tous les portefeuilles de l'ordinateur dans la conversation de votre bot et la tient à jour tant qu'il est ouvert — une copie complète chaque jour, les changements quelques minutes après un paiement, en silence, et seules les deux dernières copies complètes restent dans la conversation. Pour restaurer sur une nouvelle machine, lancez-y <code>telegram restore</code>, transférez au bot tout ce qui va de la dernière ligne de tirets de la conversation jusqu'à la fin, et donnez les mots du portefeuille que vous voulez récupérer ; faites-le une fois par portefeuille.</p>
+  </details>
+
+  <details id="forgot-password">
+    <summary>J'ai oublié le mot de passe de mon portefeuille. Mon argent est-il perdu ?</summary>
+    <p>Non. Votre argent est scellé par vos 24 mots ; le mot de passe ne protège que le portefeuille sur cet ordinateur. Fermez le portefeuille et tapez <code>wallet password reset &lt;name&gt;</code> dans le portefeuille en ligne de commande. Il demande les 24 mots, les vérifie auprès du portefeuille, demande un nouveau mot de passe, et laisse vos billets exactement comme ils étaient. L'ancien fichier de clés reste à côté du portefeuille, au cas où l'ancien mot de passe vous reviendrait.</p>
+    <p>Pour changer un mot de passe que vous connaissez encore, ouvrez le portefeuille et tapez <code>wallet password</code>. Les sauvegardes ne sont jamais concernées, dans un cas comme dans l'autre : elles sont scellées par les mots, pas par le mot de passe.</p>
+  </details>
+
+  <details id="backup-covers-every-wallet">
+    <summary>La sauvegarde couvre-t-elle tous mes portefeuilles, ou seulement celui qui est ouvert ?</summary>
+    <p>Tous, depuis octobre 2026. Un portefeuille mis de côté et jamais ouvert est justement celui qu'un disque mort emporterait pour de bon ; c'est pourquoi le portefeuille ouvert, quel qu'il soit, sauvegarde tous les portefeuilles du dossier : ses propres fichiers et ceux des autres.</p>
+    <p>La part de chaque portefeuille est scellée pour une clé publique que désignent ses propres 24 mots ; la clé privée correspondante n'est jamais écrite nulle part, et la clé publique se trouve à côté du portefeuille, sous le nom <code>backup.pub</code>. C'est ce qui permet de sauvegarder un portefeuille fermé sans que ses mots ni son mot de passe soient là, et c'est ce qui tient la promesse que les mots d'un portefeuille ouvrent ce portefeuille et aucun autre. La sauvegarde indique en clair le nom de ses portefeuilles, pour que la restauration puisse demander les bons mots ; leur contenu, lui, reste scellé.</p>
+    <p>Un portefeuille créé avant ce changement n'a pas cette clé tant qu'il n'a pas été ouvert une fois avec son mot de passe — le portefeuille le signale — ou tant que vous n'avez pas tapé une fois ses 24 mots : à la commande <code>open</code>, le portefeuille liste les portefeuilles encore en attente, explique pourquoi, et pose la question (Entrée en passe un pour l'instant, <code>never</code> l'écarte ; <code>telegram cover</code> repose la question). Les mots sont vérifiés sur l'un des billets de ce portefeuille avant que quoi que ce soit ne soit écrit. Le portefeuille de bureau a la même case dans son onglet Backup. <code>telegram</code> indique quels portefeuilles sont couverts et lesquels sont en attente.</p>
+  </details>
+
+  <details id="offline-payments">
+    <summary>Faut-il être en ligne pour payer ? Faut-il un portefeuille allumé en permanence ?</summary>
+    <p>Non, et non. Le bitcoin peut être conservé hors ligne sous forme de code QR, mais pas dépensé ainsi : payer avec, c'est diffuser une transaction, donc quelqu'un doit être en ligne, et un portefeuille qui ne l'est jamais ne peut pas payer.</p>
+    <p>Un billet Marigold est la clé elle-même. Il peut passer de main en main hors ligne, exactement comme un billet de banque — imprimé, envoyé par SMS, montré sous forme de QR code — et le réseau n'est touché que lorsque le nouveau détenteur décide de changer la serrure, ce qu'il peut faire dès qu'il a de nouveau une connexion. Rien dans le paiement n'exige que votre portefeuille soit connecté à ce moment-là, ni qu'il soit en ligne en permanence.</p>
+  </details>
+
+  <details id="notes-on-a-phone">
+    <summary>Puis-je garder des billets sur mon téléphone sous forme de QR codes ?</summary>
+    <p>Oui, et il vaut la peine de bien dire ce que c'est. Marigold n'a pas d'application téléphone autonome, et c'est voulu : le portefeuille complet tourne sur un ordinateur ou un serveur que vous contrôlez. Votre téléphone peut quand même servir de deux façons — comme télécommande via Telegram, avec le portefeuille ouvert sur une machine connectée, ou tout simplement comme un endroit où garder des images de QR codes de billets, comme on garde des billets de banque dans un portefeuille.</p>
+    <p>Un billet est une clé, et le QR code de cette clé <em>est</em> l'argent. Quiconque voit, copie ou scanne l'image peut s'approprier le billet en y posant sa propre serrure. Traitez donc ces images exactement comme des espèces : pas dans un album partagé, pas dans une conversation, pas sur un écran que quelqu'un d'autre peut photographier.</p>
+  </details>
+
+  <details id="cost-to-pay">
+    <summary>Combien coûte un paiement ?</summary>
+    <p>0,01 MAGLD — un centième de pièce — pour tout paiement courant, quel que soit le montant envoyé. Les frais sont un unique petit billet remis avec le paiement : payer un café ou payer une voiture coûte donc les mêmes frais. Seules les opérations inhabituellement lourdes, qui regroupent des dizaines de billets d'un coup, montent à deux ou trois centièmes.</p>
+    <p>Et quand un centième de pièce cessera d'être de la petite monnaie ? Le plus petit billet vaut 0,01 MAGLD et les frais sont un billet de cette taille. Si 1 MAGLD venait à valoir plus d'un dollar environ, ce qui est prévu, c'est d'ajouter un billet de 0,001 (ou plus petit) par une mise à niveau du réseau, et que les frais deviennent ce nouveau plus petit billet. Tous les billets existants restent exactement tels quels ; la table des valeurs de billets a une place réservée pour ce nouvel échelon. L'échelle ne descend pas jusqu'au pétale, parce que chaque valeur de billet est une clé distincte à renouveler à chaque paiement — l'argent liquide s'arrête au centime pour la même raison.</p>
+</details>
+
+  <h2>Votre téléphone et votre bot</h2>
+
+  <details id="make-the-bot">
+    <summary>Comment créer le bot Telegram, étape par étape ?</summary>
+    <p>Moins de dix minutes, une seule fois. Vous créez votre propre bot dans Telegram, vous confiez son jeton à votre portefeuille, et vous appariez les deux avec un code. À partir de là, votre téléphone est une télécommande pour le portefeuille resté chez vous, et la conversation du bot garde votre sauvegarde. Rien de chez nous ne se trouve entre les deux.</p>
+    <ol>
+      <li><strong>Ouvrez Telegram</strong> sur votre téléphone (ou l'application de bureau) et cherchez <code>BotFather</code>. Choisissez celui qui porte la coche bleue de compte vérifié, <code>@BotFather</code>. Touchez <em>Démarrer</em>.</li>
+      <li>Envoyez-lui <code>/newbot</code>.</li>
+      <li>Il demande un <strong>nom</strong> : ce que vous voulez, c'est le nom que portera la conversation. Par exemple <code>Dom's Marigold</code>. Envoyez-le.</li>
+      <li>Il demande un <strong>nom d'utilisateur</strong> : des lettres, des chiffres et des tirets bas ; il doit se terminer par <code>bot</code> et ne pas être déjà pris. Par exemple <code>dom_marigold_bot</code>. Si BotFather dit qu'il est pris, essayez-en un autre. Envoyez-le.</li>
+      <li>BotFather répond <em>Done! Congratulations on your new bot</em> et affiche un <strong>jeton</strong>, une ligne comme <code>8012345678:AAHx…</code>. Touchez-le pour le copier. <strong>Traitez le jeton comme un mot de passe :</strong> quiconque l'a peut parler à votre portefeuille par l'intermédiaire du bot. Ne le collez dans aucune conversation.</li>
+      <li><strong>Donnez le jeton à votre portefeuille.</strong> Portefeuille en ligne de commande : portefeuille ouvert, tapez <code>telegram link</code> suivi d'une espace et du jeton. Portefeuille de bureau : onglet Backup, collez le jeton dans <em>Bot token</em>. Dans les deux cas, le portefeuille demande un <strong>code PIN</strong> : quatre chiffres ou plus, que vous taperez sur le téléphone avant que le bot ne paie. Ce n'est pas le mot de passe de votre portefeuille. Tapez-le deux fois.</li>
+      <li>Le portefeuille affiche une ligne comme <code>/start 482913</code>. <strong>De retour dans Telegram</strong>, ouvrez votre nouveau bot : touchez le lien que BotFather a affiché (<code>t.me/dom_marigold_bot</code>) ou cherchez son nom d'utilisateur. Touchez <em>Démarrer</em>, puis envoyez-lui cette ligne, <code>/start 482913</code>, dans les quinze minutes. Le bot répond <em>Paired</em> et affiche son clavier : Balance, Pay, Request et les autres.</li>
+      <li><strong>Activez la validation en deux étapes dans Telegram</strong> : Paramètres → Confidentialité et sécurité → Validation en deux étapes. Ce compte Telegram peut désormais déplacer de l'argent, et sans cela, un compte Telegram se récupère par simple SMS.</li>
+      <li>Le portefeuille vous demande alors, une seule fois, s'il doit <strong>se sauvegarder automatiquement</strong> dans la conversation du bot — dans le terminal au prochain <code>open</code>, dans le portefeuille de bureau sous forme de bandeau. Répondez oui. Il dépose une copie complète chiffrée et la tient à jour de lui-même ; elle s'ouvre avec vos 24 mots et rien d'autre.</li>
+    </ol>
+    <p>Ensuite : <code>telegram</code> dans le terminal montre où en sont les choses — avec qui le bot est apparié, le plafond quotidien (<code>telegram limit &lt;amount&gt;</code> le modifie), et l'état de la sauvegarde. Le bot répond tant que votre portefeuille tourne, dans le terminal, dans l'application de bureau, ou en tant que service. Si le jeton fuit un jour, envoyez <code>/revoke</code> à BotFather, choisissez le bot, et refaites <code>telegram link</code> avec le nouveau jeton ; l'ancien cesse aussitôt de fonctionner.</p>
+  </details>
+
+  <details id="one-bot-several-wallets">
+    <summary>Un seul bot peut-il servir plusieurs portefeuilles ?</summary>
+    <p>Oui, pour des portefeuilles sur le même ordinateur, ouverts l'un après l'autre. Telegram autorise vingt bots par compte, donc un bot par portefeuille ne serait pas tenable ; liez chaque portefeuille au même jeton avec <code>telegram link</code> et le bot suit le portefeuille ouvert, quel qu'il soit. Deux portefeuilles ouverts en même temps avec le même bot en sont avertis et se relaient : un bot n'écoute qu'un seul programme à la fois.</p>
+    <p>Les sauvegardes n'ont besoin de rien de plus : chaque sauvegarde couvre tous les portefeuilles de l'ordinateur (voir plus haut), donc le portefeuille ouvert, quel qu'il soit, tient à jour l'unique conversation pour tous. La seule chose tenue à part, ce sont les réponses, car un code de paiement dans une conversation doit venir d'un seul portefeuille. La conversation privée du bot répond donc pour le portefeuille apparié en premier, et un second portefeuille apprend, au moment de l'appariement, que le bot peut lui répondre dans un groupe à lui si vous le souhaitez : créez un groupe, ajoutez-y le bot, puis tapez <code>telegram home &lt;group id&gt;</code> dans ce portefeuille. Les sauvegardes vont alors aussi dans ce groupe, avec tous les portefeuilles dedans, et la restauration reste « transférez tout ce qui va de la dernière ligne de tirets de cette conversation jusqu'à la fin ». Faites du bot un administrateur du groupe, et il pourra y faire le ménage dans les anciennes copies, quel que soit leur âge.</p>
+  </details>
+
+</main>
+<!-- chrome:footer -->
+<footer class="site-foot">
+  <div class="inner">
+    <p class="lead">
+      <a href="/fr/">marigold.cash</a> &middot; <a href="https://marigoldcash.t.me">marigoldcash.t.me</a><br>
+      <span>Pas de vente de jetons. Pas de prévente. Il n'y a encore rien à acheter.</span><br>
+      <span>Quand il y aura quelque chose de réel, ce sera ici.</span>
+    </p>
+    <hr>
+    <ul class="links">
+      <li><a href="/fr/">Accueil</a></li>
+      <li><a href="/fr/litepaper/">Livre blanc abrégé</a></li>
+      <li><a href="/whitepaper/">Livre blanc (EN)</a></li>
+      <li><a href="/fr/faq/">Questions</a></li>
+      <li><a href="/fr/companies/">Entreprises</a></li>
+      <li><a href="/fr/about/">À propos</a></li>
+    </ul>
+    <ul class="links">
+      <li><a href="https://github.com/marigoldcash">GitHub</a></li>
+      <li><a href="https://x.com/marigoldcash">X</a></li>
+      <li><a href="https://www.youtube.com/@marigoldcash">YouTube</a></li>
+      <li><a href="https://marigoldcash.t.me">Telegram</a></li>
+    </ul>
+  </div>
+</footer>
+<a class="to-top" href="#top" id="toTop" aria-label="Retour en haut" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</a>
+<script>
+  (function () {
+    var b = document.getElementById("toTop"); if (!b) return;
+    var show = function () { b.hidden = (window.scrollY || document.documentElement.scrollTop) < 600; };
+    window.addEventListener("scroll", show, { passive: true }); show();
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
+      var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+    });
+  })();
+</script>
+<!-- /chrome:footer --><!-- i18n:alternates -->
+<link rel="canonical" href="https://marigold.cash/fr/faq/">
+<link rel="alternate" hreflang="en" href="https://marigold.cash/faq/">
+<link rel="alternate" hreflang="es" href="https://marigold.cash/es/faq/">
+<link rel="alternate" hreflang="de" href="https://marigold.cash/de/faq/">
+<link rel="alternate" hreflang="fr" href="https://marigold.cash/fr/faq/">
+<link rel="alternate" hreflang="it" href="https://marigold.cash/it/faq/">
+<link rel="alternate" hreflang="pt" href="https://marigold.cash/pt/faq/">
+<link rel="alternate" hreflang="ru" href="https://marigold.cash/ru/faq/">
+<link rel="alternate" hreflang="zh-Hans" href="https://marigold.cash/zh/faq/">
+<link rel="alternate" hreflang="x-default" href="https://marigold.cash/faq/">
+<meta property="og:locale" content="fr_FR">
+<!-- /i18n:alternates -->
+

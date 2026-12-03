@@ -1,0 +1,383 @@
+<!doctype html>
+<!--
+  FAQ. Structured so entries can be added by copying one <details> block:
+  the anchor id is what the wallet and other pages link to, so ids are
+  permanent once published — change the question text freely, never the id.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marigold — Preguntas</title>
+<meta name="description" content="Preguntas sobre Marigold: tener tu propio nodo, qué puede ver quien gestiona un nodo y qué significan para ti los billetes al portador.">
+<meta property="og:title" content="Marigold — Preguntas">
+<meta property="og:description" content="Respuestas breves, que dicen las contrapartidas en lugar de disimularlas.">
+<meta property="og:url" content="https://marigold.cash/es/faq/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://marigold.cash/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un billete de muestra de Marigold: efectivo digital en billetes fijos de 1, 10, 100 y 1.000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marigoldcash">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/chrome.css?v=746dca38">
+<style>
+  :root{
+    --ink:#141f19; --note:#18291f; --note-edge:#0f1813; --gold:#e4a33d;
+    --amber:#c9761f; --petal:#f3cf82; --cream:#efe7d3; --moss:#9aa894;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--page-bg); color:var(--page-fg);
+    font-family:"Fraunces",serif; font-weight:300; line-height:1.7;
+    padding:0;
+  }
+  main{max-width:62rem; margin:0 auto; padding:3rem 1.2rem 0}
+  .kicker{
+    font-family:"IBM Plex Mono",monospace; font-size:.7rem; font-weight:500;
+    letter-spacing:.22em; text-transform:uppercase; color:var(--amber);
+    margin-bottom:.9rem;
+  }
+  h1{font-size:clamp(2rem,6vw,2.8rem); font-weight:400; line-height:1.15; margin:0 0 .6rem}
+  .lede{color:var(--text-3); margin:0 0 2.5rem}
+  h2{
+    font-family:"IBM Plex Mono",monospace; font-size:.72rem; font-weight:500;
+    letter-spacing:.2em; text-transform:uppercase; color:var(--moss);
+    margin:3rem 0 .8rem; border-top:1px solid var(--hair-2); padding-top:1.4rem;
+  }
+  details{border-bottom:1px solid var(--hair); padding:1.1rem 0}
+  summary{
+    cursor:pointer; font-size:1.12rem; font-weight:400; list-style:none;
+    display:flex; gap:.8rem; align-items:baseline;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"+"; color:var(--amber); font-family:"IBM Plex Mono",monospace; flex:none}
+  details[open] summary::before{content:"\2212"}
+  details > *:not(summary){color:var(--text-3)}
+  details p:first-of-type{margin-top:1rem}
+  code{
+    font-family:"IBM Plex Mono",monospace; font-size:.85em;
+    background:var(--code-bg); padding:.15em .45em; border-radius:4px;
+  }
+  table{border-collapse:collapse; width:100%; margin:1.2rem 0; font-size:.95rem}
+  th,td{text-align:left; padding:.6rem .8rem; border-bottom:1px solid var(--hair); vertical-align:top}
+  th{font-family:"IBM Plex Mono",monospace; font-size:.68rem; letter-spacing:.14em;
+     text-transform:uppercase; color:var(--moss); font-weight:500}
+  a{color:var(--amber)}
+  footer{margin-top:4rem; font-family:"IBM Plex Mono",monospace; font-size:.72rem;
+         letter-spacing:.06em; color:var(--moss)}
+</style>
+<!-- chrome:header -->
+<script>
+  (function () {
+    var root = document.documentElement;
+    var t = null; try { t = localStorage.getItem("marigold-theme"); } catch (e) {}
+    if (t === "dark" || t === "light") root.setAttribute("data-theme", t);
+    var LANGS = ["es", "de", "fr", "it", "pt", "ru", "zh"], all = ["en"].concat(LANGS);
+    if (new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$").test(location.pathname)) return;
+    var pick = function (c) { c = String(c || "").toLowerCase().split(/[-_]/)[0]; return all.indexOf(c) >= 0 ? c : null; };
+    var want = null;
+    try { want = pick(new URLSearchParams(location.search).get("lang")); } catch (e) {}
+    if (!want) { try { want = pick(localStorage.getItem("marigold-lang")); } catch (e) {} }
+    if (!want) { var w = navigator.languages || [navigator.language]; for (var i = 0; i < w.length && !want; i++) want = pick(w[i]); }
+    if (!want || want === "en") return;
+    // the litepaper once kept every language in one page, with anchors like
+    // #phone-de; a link made then still lands on the right section
+    var hash = location.hash.replace(new RegExp("-" + want + "$"), "");
+    location.replace("/" + want + location.pathname + hash);
+  })();
+</script>
+<nav class="topbar">
+  <button class="tgl" id="themeBtn" type="button" aria-pressed="false">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M4.2 12H2M22 12h-2.2M6.5 6.5 4.9 4.9M19.1 19.1l-1.6-1.6M17.5 6.5l1.6-1.6M4.9 19.1l1.6-1.6"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2Z"/></svg>
+    <span class="sr" id="themeLabel">Cambiar entre día y noche</span>
+  </button>
+  <div class="grow"></div>
+  <label class="langpick">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+    <span class="sr" id="langLabel">Idioma</span>
+    <select id="langSel" aria-labelledby="langLabel">
+      <option value="en">English</option>
+      <option value="es" selected>Español</option>
+      <option value="de">Deutsch</option>
+      <option value="fr">Français</option>
+      <option value="it">Italiano</option>
+      <option value="pt">Português</option>
+      <option value="ru">Русский</option>
+      <option value="zh">中文</option>
+    </select>
+  </label>
+</nav>
+<div class="sky">
+  <header class="note compact" aria-label="Billete de muestra de Marigold">
+    <div class="micro top" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+
+    <span class="corner tl" aria-hidden="true">1</span>
+    <span class="corner tr" aria-hidden="true">10</span>
+    <span class="corner bl" aria-hidden="true">100</span>
+    <span class="corner br" aria-hidden="true">1000</span>
+
+    <div class="face">
+      <img class="rosette" src="/rosette.svg" width="118" height="118" alt="Flor de Marigold">
+
+      <p class="wordmark"><a href="/es/">Marigold</a></p>
+
+      <h1 class="title">Preguntas</h1>
+
+      <p class="tag">respuestas breves, que dicen las contrapartidas en lugar de disimularlas</p>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <p class="status">Preguntas · y respuestas claras</p>
+
+      <nav class="ways" aria-label="Páginas">
+        <a href="/es/">Inicio</a>
+        <a href="/es/litepaper/">Litepaper</a>
+        <a href="/whitepaper/">Whitepaper (en inglés)</a>
+        <a aria-current="page" href="/es/faq/">Preguntas</a>
+        <a href="/es/companies/">Empresas</a>
+        <a href="/es/about/">Quiénes somos</a>
+      </nav>
+    </div>
+
+    <div class="serial-row" aria-hidden="true">
+      <span>Nº 000004 — <span>muestra</span></span>
+      <span>marigold.cash</span>
+    </div>
+
+    <div class="micro bottom" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+  </header>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById("themeBtn");
+    var dark = function () {
+      var chosen = root.getAttribute("data-theme");
+      return chosen ? chosen === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    };
+    var apply = function () { btn.setAttribute("aria-pressed", dark() ? "true" : "false"); };
+    apply();
+    btn.addEventListener("click", function () {
+      var next = dark() ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("marigold-theme", next); } catch (e) {}
+      apply();
+    });
+    var sel = document.getElementById("langSel");
+    if (!sel || sel.parentNode.hidden) return;
+    var inline = sel.getAttribute("data-mode") === "inline";
+    var m = location.pathname.match(new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$"));
+    var rest = m ? m[2] : location.pathname;
+    if (inline) { var h = (root.getAttribute("lang") || "en").split("-")[0]; if (h) sel.value = h; }
+    sel.addEventListener("change", function () {
+      var l = sel.value;
+      try { localStorage.setItem("marigold-lang", l); } catch (e) {}
+      if (inline) { var u = new URL(location.href); u.searchParams.set("lang", l); location.href = u.href; return; }
+      location.href = (l === "en" ? "" : "/" + l) + rest + location.hash;
+    });
+  })();
+</script>
+<!-- /chrome:header -->
+<main>
+
+  <h2>Conectarse</h2>
+
+  <details id="public-or-local" open>
+    <summary>¿Uso el nodo público o tengo uno propio?</summary>
+    <p>Tu monedero guarda tus billetes. Aun así, tiene que seguir a la red: si un billete es auténtico, si un pago llegó. Desde la v2.85 lo hace por defecto de forma ligera: se conecta a un ordenador público para la cadena, pero guarda su propia copia del conjunto de billetes —la lista de todos los billetes vivos—, que toma tal como estaba en el ancla más reciente de los garantes, comprueba contra las firmas de los garantes y el compromiso del bloque, y sigue bloque a bloque. Qué billetes son tuyos lo busca en esa copia. Al ordenador público nunca se le pregunta.</p>
+
+    <table>
+      <tr><th></th><th>Ordenador público, monedero ligero</th><th>Tu propio nodo</th></tr>
+      <tr><td>Listo</td><td>En segundos</td><td>Cuando se pone al día, alrededor de una hora en una máquina rápida</td></tr>
+      <tr><td>Disco</td><td>Unos pocos megabytes</td><td>Varios gigabytes, y va creciendo</td></tr>
+      <tr><td>Quién ve tus billetes</td><td>Nadie</td><td>Nadie</td></tr>
+      <tr><td>Quién ve tu dirección</td><td>Quien gestione el ordenador, si tienes una cuenta en el libro mayor</td><td>Nadie</td></tr>
+      <tr><td>Minar</td><td>No</td><td>Sí</td></tr>
+    </table>
+
+    <p><strong>Lo que puede ver un ordenador público.</strong> La cadena registra que un billete se retiró y que se emitió uno nuevo. Nunca registra quién lo hizo, ni que los dos pertenecen a la misma persona: en eso consiste todo el diseño. Un monedero que le preguntara a un ordenador por <em>sus propios</em> billetes le entregaría ese vínculo, porque las preguntas llegan juntas desde una misma dirección; por eso el monedero ligero pide el conjunto entero y busca en local. Lo que el ordenador público sí sigue viendo son las transacciones que envías a través de él, en el momento en que las envías, y tu dirección en el libro mayor si tienes una cuenta en él. A un ordenador público demasiado antiguo para atender al monedero ligero se le pregunta a la manera antigua, y el monedero te lo dice.</p>
+
+    <p><strong>Lo que un nodo no puede hacer.</strong> No puede gastar tus billetes, ni ver tus llaves, ni impedir que pagues a alguien. Tu dinero no corre peligro en ningún caso. Lo único que está en juego es si un desconocido puede distinguir tus billetes de los de todos los demás.</p>
+
+    <p><strong>Una regla razonable.</strong> El monedero ligero es la opción adecuada para casi todo el mundo. Ten tu propio nodo cuando quieras minar, tener una cuenta en el libro mayor que nadie vea o dar servicio a la red. En el monedero:</p>
+
+    <p>Cuando un monedero se abre sin conexión, y cuando escribes <code>connect</code>, el monedero pregunta: <em>1</em>, un ordenador público mientras se descarga tu propia copia, por privacidad —el monedero ligero, la opción recomendada—; o <em>2</em>, tu propia copia sin ordenador público —un nodo completo propio, lento al principio, la forma de minar—. La aplicación de escritorio pregunta lo mismo en su pantalla de inicio. No hay ningún programa aparte que instalar o vigilar; el nodo completo, cuando lo quieras, funciona dentro del monedero. Puedes cambiar cuando quieras; los billetes son tuyos en cualquier caso.</p>
+  </details>
+
+  <details id="who-runs-public">
+    <summary>¿Quién mantiene el nodo público?</summary>
+    <p>Nosotros. Es la misma máquina que mantiene uno de los nodos semilla de la red. Lo que puede ver depende de cómo lo use tu monedero.</p>
+    <p><strong>Un monedero que pregunta.</strong> Un monedero que le pregunta a un nodo público por sus propios billetes le muestra a quien gestiona ese nodo por qué billetes ha preguntado y la dirección desde la que llegaron las preguntas. Eso vale para cualquier nodo público, también para el nuestro. Ningún nodo es neutral, y preferimos decirlo claramente.</p>
+    <p><strong>El monedero ligero no pregunta.</strong> Tiene un pequeño nodo propio, dentro del monedero. Arranca desde el ancla más reciente de los garantes, descarga solo la parte más nueva de la cadena y la lista de billetes vivos tal como estaba en esa ancla, y encuentra tus billetes en su propia copia. Lo único que toma del nodo público son datos de la cadena, los mismos para todo el mundo. Así que el nodo público ve la dirección desde la que te conectas, las transacciones que envías y tu dirección en el libro mayor si tienes una cuenta en él, pero nunca qué billetes son tuyos. Por eso el monedero ligero arranca rápido, ocupa poco disco y es privado.</p>
+    <p><strong>Un nodo completo propio</strong> no le pide nada a nadie, pero primero tiene que descargar y comprobar la cadena entera: una hora o más la primera vez, y gigabytes de disco que no dejan de crecer. Es la forma de minar, o de tener una cuenta en el libro mayor que nadie vea.</p>
+    <p>Si un nodo público es demasiado antiguo para atender al monedero ligero, el monedero le pregunta a la manera antigua y te lo dice. Solo en ese caso puede ver quien lo gestiona por qué billetes preguntaste.</p>
+  </details>
+
+  <details id="node-cost">
+    <summary>¿Cuánto disco y cuánto tiempo hace falta para tener mi propio nodo?</summary>
+    <p>Varios gigabytes, que crecen al ritmo de la cadena, y la primera vez tiene que descargar y verificar la cadena antes de que tu saldo sea exacto. Puedes seguir usando el monedero mientras se pone al día; las cifras estarán incompletas hasta que termine.</p>
+    <p>Vive junto a los archivos de tu monedero, así que borrar tu carpeta de Marigold borra las dos cosas: no te quedarán gigabytes que no sabes de dónde salen.</p>
+  </details>
+
+  <h2>Billetes y dinero</h2>
+
+  <details id="what-is-a-note">
+    <summary>¿Qué es exactamente un billete?</summary>
+    <p>Una llave que vale una cantidad fija. No un saldo en una cuenta, sino un objeto que tienes, como un billete de papel. Tener la llave <em>es</em> ser dueño del dinero, y entregar la llave <em>es</em> pagarle a alguien. No hay remitente, ni destinatario, ni cuenta en ninguna parte.</p>
+    <p>Los billetes vienen en tamaños fijos —0,01, 0,1, 1, 10, 100 y más—, así que un billete de 10 MAGLD es exactamente igual que cualquier otro billete de 10 MAGLD.</p>
+  </details>
+
+  <details id="why-serial-numbers">
+    <summary>¿Por qué tienen número de serie los billetes?</summary>
+    <p>Un billete es un valor, una llave y un número de serie. La llave dice quién puede gastarlo. El número de serie dice <em>qué</em> billete es, y algo tiene que decirlo, porque una llave puede guardar varios billetes del mismo tamaño, como varios billetes de diez dólares en el mismo bolsillo. Sin número de serie, el sistema no podría distinguirlos, no podría demostrar que <em>este</em> billete sigue existiendo cuando alguien te lo entrega, y no podría impedir que un pago ya usado se repitiera contra un billete nuevo de la misma llave.</p>
+    <p>El número de serie no lo reparte nadie. Se calcula a partir de la transacción que creó el billete, igual que el número de un recibo sale de la caja registradora, así que no hay contador ni registro de números de serie en ninguna parte. Y no sigue al dinero: cada pago retira el número de serie viejo y le da uno nuevo al billete nuevo, así que el número de serie de un billete no dice nada de por dónde ha pasado. Es el nombre del billete mientras ese billete existe, y nada más.</p>
+  </details>
+
+  <details id="lost-notes">
+    <summary>¿Qué pasa si pierdo mis billetes?</summary>
+    <p>Se pierden. Esta es la parte del dinero al portador que no tiene red de seguridad: no hay recuperación, ni teléfono de atención, ni forma de revertirlo, exactamente igual que con un billete que se te cae en la calle.</p>
+    <p>Así que ten una copia de seguridad —el monedero puede guardarla por ti, como explican las respuestas que siguen— y, por favor, léelas en lugar de dar por hecho que funciona como otros monederos. No funciona así.</p>
+  </details>
+
+  <details id="words-are-not-a-backup">
+    <summary>¿Las 24 palabras de recuperación son una copia de seguridad de mi dinero?</summary>
+    <p><strong>No, y esto es algo que de verdad tienes que entender sobre Marigold.</strong></p>
+
+    <p>En la mayoría de los monederos de criptomonedas, una frase de recuperación <em>es</em> el dinero: escribes las palabras en un aparato nuevo y reaparecen todas las monedas, porque las monedas son anotaciones en un libro mayor y la frase deriva las llaves que las reclaman.</p>
+
+    <p>Marigold no funciona así. Cada billete es un secreto propio e independiente. Nada los deriva, porque si algo pudiera derivarlos, no serían instrumentos al portador. Los billetes son <strong>archivos</strong> en tu monedero. Las palabras abren esos archivos; no son una copia de ellos.</p>
+
+    <table>
+      <tr><th>Lo que tienes</th><th>Lo que puedes recuperar</th></tr>
+      <tr><td>Una copia de seguridad + las 24 palabras</td><td>Todo</td></tr>
+      <tr><td>Una copia de seguridad + la contraseña de tu monedero</td><td><strong>Nada.</strong> Una copia de seguridad nunca se abre con la contraseña (lo explica la respuesta siguiente)</td></tr>
+      <tr><td>Solo las 24 palabras</td><td><strong>Nada.</strong> Una llave para billetes que no están</td></tr>
+      <tr><td>Solo una copia de seguridad, sin las palabras</td><td><strong>Nada.</strong> Archivos que nada abre</td></tr>
+    </table>
+
+    <p>Así que necesitas <strong>las dos cosas</strong>, y no deben correr la misma suerte. Guarda una copia de los archivos del monedero en algún sitio que no se pierda si falla el disco original, y guarda las palabras en otro lugar distinto: un incendio que alcance una no debería alcanzar la otra.</p>
+
+    <p>En el monedero, <code>backup</code> escribe la copia de seguridad cifrada en un archivo, y <code>telegram backup</code> hace que el monedero mantenga una al día en tu chat de Telegram por su cuenta. Las dos cubren todos los monederos de tu ordenador, cada uno cerrado con sus propias 24 palabras. Para restaurar hacen falta la copia de seguridad y las palabras: <code>wallet restore &lt;file&gt;</code> o <code>telegram restore</code>, y después, cuando te las pida, las 24 palabras de cada monedero que quieras recuperar.</p>
+  </details>
+
+  <details id="backup-words-not-password">
+    <summary>¿Por qué una copia de seguridad se abre con las 24 palabras y no con mi contraseña?</summary>
+    <p>Porque una copia de seguridad vive en servidores que no controlas —Telegram, una nube, una memoria USB en un cajón—, donde quien tenga una copia puede atacarla sin conexión, con calma, todo el tiempo que quiera.</p>
+    <p>La contraseña de tu monedero es algo que escribes todos los días y que elegiste para poder recordarla. Eso hace que, por su propia naturaleza, no sea aleatoria, y un secreto que no es aleatorio es justo lo que un atacante sin prisa puede sacar a fuerza de probar. Las 24 palabras son 256 bits que nadie eligió; no se pueden adivinar. Así que cada copia de seguridad que hace el monedero —el archivo de <code>backup</code> y las copias que publica en Telegram— está cerrada con una llave derivada de las palabras, y la contraseña nunca abre ninguna. Desde octubre de 2026, una copia de seguridad contiene todos los monederos del ordenador, y la parte de cada monedero está cerrada con una llave pública que determinan sus propias palabras, así que cada parte se abre solo con sus propias palabras, nunca con las de otro monedero.</p>
+    <p>Por eso el monedero te muestra las palabras cuando se crea, te las explica y te pide dos de ellas por su número antes de dejarte seguir. Escríbelas en papel y guárdalo en algún sitio adonde no llegue un incendio que alcance tu ordenador, o guárdalas en tu gestor de contraseñas: el monedero las escribe en texto para que se copien sin errores. Nunca como captura de pantalla ni como foto: acaban en la galería de fotos y en su copia en la nube, sin cifrar, a menudo en todos los aparatos de la familia.</p>
+    <p>La copia de seguridad automática, en pocas palabras: después de ejecutar <code>telegram backup</code> una vez, el monedero publica una copia cifrada de todos los monederos del ordenador en el chat de tu bot y la mantiene al día mientras está abierto: una copia completa cada día, los cambios a los pocos minutos de un pago, en silencio, y solo las dos últimas copias completas se quedan en el chat. Para restaurar en una máquina nueva, ejecuta allí <code>telegram restore</code>, reenvía al bot todo lo que hay desde la última línea de guiones del chat hasta el final, y da las palabras del monedero que quieres recuperar; hazlo una vez por monedero.</p>
+  </details>
+
+  <details id="forgot-password">
+    <summary>Olvidé la contraseña de mi monedero. ¿He perdido mi dinero?</summary>
+    <p>No. Tu dinero está cerrado con tus 24 palabras; la contraseña solo protege el monedero en este ordenador. Cierra el monedero y escribe <code>wallet password reset &lt;name&gt;</code> en el monedero de terminal. Te pide las 24 palabras, las comprueba contra el monedero, te pide una contraseña nueva y deja tus billetes exactamente como estaban. El archivo de llaves antiguo se queda junto al monedero por si recuerdas la contraseña antigua.</p>
+    <p>Para cambiar una contraseña que todavía recuerdas, abre el monedero y escribe <code>wallet password</code>. Las copias de seguridad no se ven afectadas en ningún caso: están cerradas con las palabras, no con la contraseña.</p>
+  </details>
+
+  <details id="backup-covers-every-wallet">
+    <summary>¿La copia de seguridad cubre todos mis monederos o solo el que está abierto?</summary>
+    <p>Todos, desde octubre de 2026. Un monedero que dejas aparte y nunca abres es justo el que un disco muerto se llevaría para siempre, así que el monedero que esté abierto hace copia de todos los monederos de la carpeta: de sus propios archivos y de los de los demás.</p>
+    <p>La parte de cada monedero está cerrada con una llave pública que determinan sus propias 24 palabras; la llave privada correspondiente no se escribe en ninguna parte, y la pública está junto al monedero como <code>backup.pub</code>. Eso es lo que permite hacer copia de un monedero cerrado sin que estén a mano sus palabras ni su contraseña, y mantiene la promesa de que las palabras de un monedero abren ese monedero y ningún otro. La copia de seguridad nombra sus monederos a la vista, para que la restauración pueda pedir las palabras correctas; lo que hay dentro sigue cerrado.</p>
+    <p>Un monedero creado antes de este cambio no tiene esa llave hasta que se abre una vez con su contraseña —el monedero te lo avisa— o hasta que escribes una vez sus 24 palabras: al hacer <code>open</code>, el monedero enumera los monederos que siguen esperando, explica por qué y pregunta (Intro se salta uno por ahora, <code>never</code> lo deja fuera; <code>telegram cover</code> vuelve a preguntar). Las palabras se comprueban contra uno de los billetes de ese monedero antes de escribir nada. El monedero de escritorio tiene el mismo recuadro en su pestaña Backup. <code>telegram</code> muestra qué monederos están cubiertos y cuáles esperan.</p>
+  </details>
+
+  <details id="offline-payments">
+    <summary>¿Necesito estar conectado para pagar? ¿Necesito un monedero siempre encendido?</summary>
+    <p>No, y no. Bitcoin se puede guardar sin conexión como un código QR, pero no se puede gastar así: pagar con él significa emitir una transacción, así que alguien tiene que estar en línea, y un monedero que nunca está en línea no puede pagar.</p>
+    <p>Un billete Marigold es la llave misma. Puede pasar de mano en mano sin conexión, exactamente como un billete de papel —impreso, enviado por mensaje, mostrado como código QR—, y la red solo se toca cuando el nuevo dueño decide cambiar la cerradura, cosa que puede hacer la próxima vez que tenga conexión. Nada en el pago exige que tu monedero esté conectado en ese momento, ni que esté permanentemente en línea.</p>
+  </details>
+
+  <details id="notes-on-a-phone">
+    <summary>¿Puedo guardar billetes en el teléfono como códigos QR?</summary>
+    <p>Sí, y conviene tener claro qué significa eso. Marigold no tiene una app de teléfono independiente, y es a propósito: el monedero completo corre en un ordenador o un servidor que tú controlas. Aun así, puedes usar el teléfono de dos maneras: como control remoto a través de Telegram, con el monedero abierto en una máquina conectada, o simplemente como un sitio donde guardar imágenes de los códigos QR de tus billetes, igual que guardas billetes en la cartera.</p>
+    <p>Un billete es una llave, y un código QR de esa llave <em>es</em> el dinero. Cualquiera que vea, copie o escanee la imagen puede quedarse con el billete poniéndole su propia cerradura. Así que trata esas imágenes exactamente como efectivo: ni en un álbum compartido, ni en un chat, ni en una pantalla que otra persona pueda fotografiar.</p>
+  </details>
+
+  <details id="cost-to-pay">
+    <summary>¿Cuánto cuesta pagar a alguien?</summary>
+    <p>0,01 MAGLD —una centésima de moneda— por cualquier pago cotidiano, envíes lo que envíes. La comisión es un único billete pequeño que se entrega junto con el pago, así que pagar un café o pagar un coche cuesta la misma comisión. Solo las operaciones inusualmente grandes, que agrupan docenas de billetes a la vez, suben a dos o tres centésimas.</p>
+    <p>¿Y cuando una centésima de moneda deje de ser poco dinero? El billete más pequeño es de 0,01 MAGLD y la comisión es uno de esos billetes. Si 1 MAGLD llegara a valer más de un dólar aproximadamente, lo previsto es añadir un billete de 0,001 (o menor) mediante una actualización de la red y hacer que la comisión sea ese nuevo billete más pequeño. Todos los billetes existentes quedan exactamente como están; la tabla de tamaños de billete tiene sitio reservado para el nuevo escalón. La escalera no empieza en un pétalo porque cada tamaño de billete es una llave aparte que hay que renovar en cada pago; el efectivo se detiene en el céntimo por la misma razón.</p>
+</details>
+
+  <h2>Tu teléfono y tu bot</h2>
+
+  <details id="make-the-bot">
+    <summary>¿Cómo creo el bot de Telegram, paso a paso?</summary>
+    <p>Menos de diez minutos, una sola vez. Creas un bot propio en Telegram, le das su token a tu monedero y emparejas los dos con un código. A partir de ahí tu teléfono es un control remoto del monedero que tienes en casa, y el chat del bot guarda tu copia de seguridad. No hay nada nuestro en medio.</p>
+    <ol>
+      <li><strong>Abre Telegram</strong> en tu teléfono (o en la aplicación de escritorio) y busca <code>BotFather</code>. Elige el que tiene la marca azul de verificado, <code>@BotFather</code>. Toca <em>Iniciar</em>.</li>
+      <li>Envíale <code>/newbot</code>.</li>
+      <li>Te pide un <strong>nombre</strong>: el que quieras; es como se llamará el chat. Por ejemplo, <code>Dom's Marigold</code>. Envíalo.</li>
+      <li>Te pide un <strong>nombre de usuario</strong>: letras, números y guiones bajos; tiene que terminar en <code>bot</code> y no puede estar ya en uso. Por ejemplo, <code>dom_marigold_bot</code>. Si BotFather dice que ya está en uso, prueba otro. Envíalo.</li>
+      <li>BotFather responde <em>Done! Congratulations on your new bot</em> y muestra un <strong>token</strong>, una línea como <code>8012345678:AAHx…</code>. Tócalo para copiarlo. <strong>Trata el token como una contraseña:</strong> quien lo tenga puede hablar con tu monedero a través del bot. No lo pegues en ningún chat.</li>
+      <li><strong>Dale el token a tu monedero.</strong> Monedero de terminal: con el monedero abierto, escribe <code>telegram link</code> seguido de un espacio y el token. Monedero de escritorio: pestaña Backup, pega el token en <em>Bot token</em>. En los dos casos, el monedero te pide un <strong>PIN</strong>: cuatro cifras o más, algo que escribirás en el teléfono antes de que el bot pague. No es la contraseña de tu monedero. Escríbelo dos veces.</li>
+      <li>El monedero muestra una línea como <code>/start 482913</code>. <strong>De vuelta en Telegram</strong>, abre tu bot nuevo: toca el enlace que te mostró BotFather (<code>t.me/dom_marigold_bot</code>) o busca su nombre de usuario. Toca <em>Iniciar</em> y después envíale esa línea, <code>/start 482913</code>, antes de que pasen quince minutos. El bot responde <em>Paired</em> (emparejado) y muestra su teclado: Balance, Pay, Request y los demás.</li>
+      <li><strong>Activa la verificación en dos pasos en Telegram</strong>: Ajustes → Privacidad y seguridad → Verificación en dos pasos. Esa cuenta de Telegram ahora puede mover dinero, y sin eso las cuentas de Telegram se recuperan por SMS.</li>
+      <li>Ahora el monedero te pregunta, una sola vez, si quieres que <strong>haga copia de seguridad automática</strong> en el chat del bot: en la terminal, la próxima vez que hagas <code>open</code>; en el monedero de escritorio, con un aviso. Di que sí. Publica una copia completa cifrada y la mantiene al día por su cuenta; se abre con tus 24 palabras y con nada más.</li>
+    </ol>
+    <p>Después: <code>telegram</code> en la terminal muestra cómo están las cosas: con quién está emparejado el bot, el límite diario (<code>telegram limit &lt;amount&gt;</code> lo cambia) y el estado de la copia de seguridad. El bot responde mientras tu monedero esté en marcha, en la terminal, en la aplicación de escritorio o como servicio. Si alguna vez se filtra el token, envía <code>/revoke</code> a BotFather, elige el bot y vuelve a hacer <code>telegram link</code> con el token nuevo; el antiguo deja de funcionar al instante.</p>
+  </details>
+
+  <details id="one-bot-several-wallets">
+    <summary>¿Un solo bot puede servir a varios monederos?</summary>
+    <p>Sí, para monederos del mismo ordenador, abiertos de uno en uno. Telegram permite veinte bots por cuenta, así que un bot por monedero no daría para mucho; vincula cada monedero al mismo token con <code>telegram link</code> y el bot sigue al monedero que esté abierto. Si dos monederos están abiertos a la vez con el mismo bot, se les avisa y se turnan: un bot solo tiene un oyente.</p>
+    <p>Las copias de seguridad no necesitan nada más: cada copia de seguridad cubre todos los monederos del ordenador (lo explicamos más arriba), así que el monedero que esté abierto mantiene al día ese único chat para todos. Lo único que se mantiene separado es responder —un código de pago en un chat debería venir de un solo monedero—, así que el chat privado del bot responde por el monedero que se emparejó primero, y a un segundo monedero se le avisa, al emparejarse, de que el bot puede responderle en un grupo propio si lo quieres: crea un grupo, añade el bot y después escribe <code>telegram home &lt;group id&gt;</code> en ese monedero. Entonces las copias de seguridad van también a ese grupo, con todos los monederos dentro, y la restauración sigue siendo «reenvía todo desde la última línea de guiones de este chat». Haz al bot administrador del grupo y podrá borrar allí las copias antiguas, por viejas que sean.</p>
+  </details>
+
+</main>
+<!-- chrome:footer -->
+<footer class="site-foot">
+  <div class="inner">
+    <p class="lead">
+      <a href="/es/">marigold.cash</a> &middot; <a href="https://marigoldcash.t.me">marigoldcash.t.me</a><br>
+      <span>Sin venta de tokens. Sin preventa. Todavía no hay nada que comprar.</span><br>
+      <span>Cuando haya algo real, estará aquí.</span>
+    </p>
+    <hr>
+    <ul class="links">
+      <li><a href="/es/">Inicio</a></li>
+      <li><a href="/es/litepaper/">Litepaper</a></li>
+      <li><a href="/whitepaper/">Whitepaper (en inglés)</a></li>
+      <li><a href="/es/faq/">Preguntas</a></li>
+      <li><a href="/es/companies/">Empresas</a></li>
+      <li><a href="/es/about/">Quiénes somos</a></li>
+    </ul>
+    <ul class="links">
+      <li><a href="https://github.com/marigoldcash">GitHub</a></li>
+      <li><a href="https://x.com/marigoldcash">X</a></li>
+      <li><a href="https://www.youtube.com/@marigoldcash">YouTube</a></li>
+      <li><a href="https://marigoldcash.t.me">Telegram</a></li>
+    </ul>
+  </div>
+</footer>
+<a class="to-top" href="#top" id="toTop" aria-label="Volver arriba" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</a>
+<script>
+  (function () {
+    var b = document.getElementById("toTop"); if (!b) return;
+    var show = function () { b.hidden = (window.scrollY || document.documentElement.scrollTop) < 600; };
+    window.addEventListener("scroll", show, { passive: true }); show();
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
+      var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+    });
+  })();
+</script>
+<!-- /chrome:footer --><!-- i18n:alternates -->
+<link rel="canonical" href="https://marigold.cash/es/faq/">
+<link rel="alternate" hreflang="en" href="https://marigold.cash/faq/">
+<link rel="alternate" hreflang="es" href="https://marigold.cash/es/faq/">
+<link rel="alternate" hreflang="de" href="https://marigold.cash/de/faq/">
+<link rel="alternate" hreflang="fr" href="https://marigold.cash/fr/faq/">
+<link rel="alternate" hreflang="it" href="https://marigold.cash/it/faq/">
+<link rel="alternate" hreflang="pt" href="https://marigold.cash/pt/faq/">
+<link rel="alternate" hreflang="ru" href="https://marigold.cash/ru/faq/">
+<link rel="alternate" hreflang="zh-Hans" href="https://marigold.cash/zh/faq/">
+<link rel="alternate" hreflang="x-default" href="https://marigold.cash/faq/">
+<meta property="og:locale" content="es_ES">
+<!-- /i18n:alternates -->
+

@@ -1,0 +1,188 @@
+{
+ "page": "companies",
+ "lang": "zh",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold for companies — prove your records were there",
+   "t": "Marigold 面向企业 — 证明你的记录确实存在过"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "A lane of your own on the Marigold chain: anchor your records' fingerprints in one transaction a batch, and let anyone verify them years later without asking you, us, or anyone.",
+   "t": "在 Marigold 链上拥有一条属于你自己的通道：每批记录只用一笔交易锚定它们的指纹，多年以后，任何人都能自行核验，不必问你、问我们，也不必问任何人。"
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "一张 Marigold 样钞：面额固定为 1、10、100 和 1,000 的数字现金"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold for companies — prove your records were there",
+   "t": "Marigold 面向企业 — 证明你的记录确实存在过"
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "A lane of your own on the Marigold chain: anchor your records' fingerprints in one transaction a batch, and let anyone verify them years later without asking you, us, or anyone.",
+   "t": "在 Marigold 链上拥有一条属于你自己的通道：每批记录只用一笔交易锚定它们的指纹，多年以后，任何人都能自行核验，不必问你、问我们，也不必问任何人。"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "If your business signs contracts, attendance sheets, invoices or reports, you will one day have to prove that a particular record existed on a particular day and has not been altered since. Marigold gives you a place on the chain to make that proof, and a way to check it that depends on nobody, us included.",
+   "t": "如果你的企业要签合同、考勤表、发票或报告，总有一天你得证明某一条记录在某一天就已存在，而且此后没有被改动过。Marigold 在链上给你一个地方来留下这个证明，还提供一种不依赖任何人——包括我们——的核验方式。"
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "That place is a <strong>lane</strong>: your company's own corner of the chain, a four-letter tag, like a ticker symbol, that every entry you make carries. Anyone looking for your records finds them by that tag, and nobody else can make entries under it. You claim a lane once, with a single transaction from the Marigold wallet — <code>lane claim ACME &lt;your company's key&gt; \"Acme Ltd\"</code> — for 100 MAGLD paid to the registry. The first valid claim of a tag holds it. The claim is recorded on the chain itself, so there is no form to fill, no account with us, and no one who can take it away; keep the transaction number the wallet gives you, it is your proof of ownership. <em>On the testnet today</em> you can claim a lane right away with test coins from the faucet, to learn the procedure and build your integration; testnet money is worth nothing and the testnet may be reset before launch, so you claim your real lane again at launch, on the main network.",
+   "t": "这个地方就是一条<strong>通道</strong>：你的公司在链上的专属角落，一个四个字母的标签，就像股票代码，你写入的每一条记录都带着它。任何想找你的记录的人，都能凭这个标签找到它们，而别人无法以这个标签写入任何记录。通道只需认领一次，用 Marigold 钱包发一笔交易——<code>lane claim ACME &lt;your company's key&gt; \"Acme Ltd\"</code>——向登记簿支付 100 MAGLD。一个标签归第一个有效认领它的人。认领记录在链上，所以不用填表，不用在我们这里开户，也没有人能把它收回；保存好钱包给你的交易编号，那就是你的所有权证明。<em>今天在测试网上</em>，你就可以用水龙头领来的测试币马上认领一条通道，熟悉流程、搭建你的集成；测试网的钱一文不值，测试网也可能在上线前重置，所以上线时，你要在主网上重新认领你真正的通道。"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "h3 in #anchoring",
+   "en": "What it does for you",
+   "t": "它能为你做什么"
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Every digital file has a fingerprint: a short string of letters and numbers (a <em>hash</em>) that a computer works out from the file's contents. Change one character in the file and the fingerprint changes completely. It cannot be turned back into the file, so it gives nothing away.",
+   "t": "每个数字文件都有一个指纹：一串由字母和数字组成的短字符串（即<em>哈希值</em>），由计算机根据文件内容算出来。文件里改动一个字符，指纹就会完全改变。指纹无法还原成文件，所以不会泄露任何内容。"
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Anchoring a record means putting its fingerprint on the chain, in your lane, in one small transaction. From that moment the chain holds a timestamped statement that a file with exactly that fingerprint existed. To anchor many records at once, a standard technique (a <em>Merkle tree</em>) combines all their fingerprints into one, so a whole month of signed documents costs one transaction. Each customer receives their record, a short <em>inclusion proof</em> that ties it to that combined fingerprint, and the transaction number.",
+   "t": "锚定一条记录，就是用一笔小交易把它的指纹放到链上、放进你的通道。从那一刻起，链上就有了一份带时间戳的声明：一个指纹恰好如此的文件，当时已经存在。要一次锚定许多条记录，可以用一种标准技术（<em>默克尔树</em>）把所有指纹合并成一个，这样整整一个月签好的文件只需一笔交易。每位客户会收到自己的记录、一份把它和那个合并指纹关联起来的简短<em>包含证明</em>，以及交易编号。"
+  },
+  {
+   "id": 11,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "That is the whole integration: one transaction per batch, nothing of the records themselves on the chain, and no coins in your customers' hands. The only thing your system needs is a small amount of MAGLD to pay the transaction fees.",
+   "t": "整个集成就是这些：每批一笔交易，记录本身的任何内容都不上链，你的客户手里也不需要任何币。你的系统唯一需要的，是少量用来支付交易手续费的 MAGLD。"
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "h3 in #anchoring",
+   "en": "What verification takes",
+   "t": "核验需要什么"
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Years later, anyone holding a record and its proof can check it without asking you, us, or anyone:",
+   "t": "多年以后，任何手里有一条记录及其证明的人，都可以自行核验，不必问你、问我们，也不必问任何人："
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "li in #anchoring",
+   "en": "Work out the record's fingerprint again. If it was part of a set of records, you need to walk back the Merkle tree; our software takes care of that.",
+   "t": "重新算出这条记录的指纹。如果它属于一组记录，就需要沿着默克尔树往回走一遍；我们的软件会替你处理。"
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "li in #anchoring",
+   "en": "Look up the transaction, by its number or by searching your lane, on an <em>archival node</em>: a copy of the chain that keeps the full history instead of pruning old entries.",
+   "t": "在一个<em>归档节点</em>上，按交易编号或在你的通道里搜索，找到这笔交易。归档节点是保留完整历史、不删减旧记录的链副本。"
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "li in #anchoring",
+   "en": "Check the transaction carries that combined fingerprint, and read the time of the block that holds it. That time is the attestation.",
+   "t": "确认这笔交易包含那个合并指纹，并读出包含它的那个区块的时间。这个时间就是存证。"
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "The encoding is published in full, so a developer can write both the anchoring and the checking side in an afternoon, in any language.",
+   "t": "编码格式完整公开，开发者用任何编程语言，一个下午就能写好锚定和核验两端。"
+  },
+  {
+   "id": 18,
+   "kind": "block",
+   "where": "div.cta in #anchoring",
+   "en": "<a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/LANE-REGISTRY.md\">The registry, in full</a><a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/ANCHORING-GATEWAY.md\">The encoding</a>",
+   "t": "<a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/LANE-REGISTRY.md\">登记簿详解</a><a class=\"btn quiet\" href=\"https://github.com/marigoldcash/marigold/blob/main/docs/marigold/ANCHORING-GATEWAY.md\">编码格式</a>"
+  },
+  {
+   "id": 19,
+   "kind": "block",
+   "where": "h3 in #anchoring",
+   "en": "Verification as a service",
+   "t": "核验即服务"
+  },
+  {
+   "id": 20,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "Checking against an archival node is free, and you may run your own. If you would rather not, marigold.cash runs one and answers verification calls over a simple web interface: is this fingerprint anchored, in which block, at what time.",
+   "t": "对照归档节点核验是免费的，你也可以自己运行一个。如果你不想自己运行，marigold.cash 运行着一个，并通过一个简单的网页接口回答核验请求：这个指纹有没有被锚定，在哪个区块，在什么时间。"
+  },
+  {
+   "id": 21,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "10 MAGLD a month per lane, which keeps the archive running whether or not anyone verifies. 0.01 MAGLD per verification call. Both are drawn from a balance you top up in marigold, and shown on your lane's page.",
+   "t": "每条通道每月 10 MAGLD，无论有没有人核验，这笔钱都用来维持归档节点运行。每次核验请求 0.01 MAGLD。两者都从你在 marigold 里充值的余额中扣除，并显示在你的通道页面上。"
+  },
+  {
+   "id": 22,
+   "kind": "block",
+   "where": "p in #anchoring",
+   "en": "<strong>The chain takes nothing.</strong> Every fee paid on the chain goes to the miners who secure it. What the verification service charges is what marigold.cash charges for a service it runs, the way any host charges for hosting, and it pays for the archive and for the people who build the software. Your records, your lane and your proofs never depend on that service: if it vanished tomorrow, every check above still works against any archival node.",
+   "t": "<strong>链本身分文不取。</strong>链上支付的每一笔手续费都归保护它的矿工。核验服务收的费用，是 marigold.cash 为它运营的一项服务收取的费用，就像任何托管商收取托管费一样，这笔钱用来维持归档节点，并支付构建这套软件的人。你的记录、你的通道和你的证明从不依赖这项服务：哪怕它明天就消失了，上面每一项核验照样能对照任何归档节点完成。"
+  },
+  {
+   "id": 23,
+   "kind": "block",
+   "where": "p.note-of-caution in #anchoring",
+   "en": "The verification service opens with the anchoring gateway. Until then, verify against any archival node, ours included, for nothing.",
+   "t": "核验服务将与锚定网关一同上线。在那之前，请对照任何归档节点核验，包括我们的，分文不取。"
+  },
+  {
+   "id": 24,
+   "kind": "block",
+   "where": "p.kicker in #who",
+   "en": "Who runs this",
+   "t": "由谁运营"
+  },
+  {
+   "id": 25,
+   "kind": "block",
+   "where": "h2 in #who",
+   "en": "The archive, the service and the chain are three different things",
+   "t": "归档节点、服务和链，是三样不同的东西"
+  },
+  {
+   "id": 26,
+   "kind": "block",
+   "where": "p in #who",
+   "en": "The chain is public and belongs to nobody; your lane, your proofs and anyone's ability to verify them live there and depend on no company. The archival node and the verification service are run by the non-profit marigold.cash Ltd, the company that builds the Marigold software, and they are a convenience, not a dependency. <a href=\"/about/\">Who we are</a> says what the company is and what it does.",
+   "t": "链是公开的，不属于任何人；你的通道、你的证明，以及任何人核验它们的能力，都存在于链上，不依赖任何公司。归档节点和核验服务由非营利机构 marigold.cash Ltd 运营，也就是构建 Marigold 软件的那家公司；它们是一种便利，而不是依赖。<a href=\"/about/\">关于我们</a>介绍了这家公司是什么、做什么。"
+  }
+ ]
+}

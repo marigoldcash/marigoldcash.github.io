@@ -1,0 +1,90 @@
+{
+ "page": "scan",
+ "lang": "de",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold — scan",
+   "t": "Marigold — scannen"
+  },
+  {
+   "id": 2,
+   "kind": "block",
+   "where": "div.kicker",
+   "en": "Marigold",
+   "t": "Marigold"
+  },
+  {
+   "id": 3,
+   "kind": "block",
+   "where": "h1",
+   "en": "Scan a code",
+   "t": "Code scannen"
+  },
+  {
+   "id": 4,
+   "kind": "block",
+   "where": "p",
+   "en": "Point the camera at a Marigold code. It goes straight to your wallet.",
+   "t": "Halte die Kamera auf einen Marigold-Code. Er geht direkt an deine Wallet."
+  },
+  {
+   "id": 5,
+   "kind": "block",
+   "where": "button",
+   "en": "Open the camera",
+   "t": "Kamera öffnen"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p",
+   "en": "Or paste it:",
+   "t": "Oder füg ihn ein:"
+  },
+  {
+   "id": 7,
+   "kind": "attr:placeholder",
+   "where": "placeholder on textarea",
+   "en": "marigoldpay:… / marigoldnote:… / marigoldreq:…",
+   "t": "marigoldpay:… / marigoldnote:… / marigoldreq:…"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "button.quiet",
+   "en": "Send to my wallet",
+   "t": "An meine Wallet senden"
+  },
+  {
+   "id": 9,
+   "kind": "string:not_a_code",
+   "where": "script message not_a_code",
+   "en": "That is not a Marigold code.",
+   "t": "Das ist kein Marigold-Code."
+  },
+  {
+   "id": 10,
+   "kind": "string:open_from_bot",
+   "where": "script message open_from_bot",
+   "en": "Open this from your wallet bot in Telegram; that is where the code goes.",
+   "t": "Öffne diese Seite über deinen Wallet-Bot in Telegram; dorthin geht der Code."
+  },
+  {
+   "id": 11,
+   "kind": "string:no_camera",
+   "where": "script message no_camera",
+   "en": "No camera here. Paste the code instead.",
+   "t": "Hier gibt es keine Kamera. Füg den Code stattdessen ein."
+  },
+  {
+   "id": 12,
+   "kind": "string:scan_prompt",
+   "where": "script message scan_prompt",
+   "en": "A Marigold code",
+   "t": "Ein Marigold-Code"
+  }
+ ]
+}

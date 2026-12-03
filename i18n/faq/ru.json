@@ -1,0 +1,713 @@
+{
+ "page": "faq",
+ "lang": "ru",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold — Questions",
+   "t": "Marigold — вопросы"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "Questions about Marigold: running your own node, what a node operator can see, and what bearer notes mean for you.",
+   "t": "Вопросы о Marigold: свой узел или публичный, что видит тот, кто держит узел, и что для вас значат купюры на предъявителя."
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold — Questions",
+   "t": "Marigold — вопросы"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Short answers, with the trade-offs stated rather than smoothed over.",
+   "t": "Короткие ответы, где компромиссы названы прямо, а не сглажены."
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "Образец купюры Marigold: цифровые наличные в купюрах по 1, 10, 100 и 1000"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "h2",
+   "en": "Connecting",
+   "t": "Подключение"
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "summary in #public-or-local",
+   "en": "Should I use the public node or run my own?",
+   "t": "Пользоваться публичным узлом или держать свой?"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "Your wallet holds your notes. It still has to follow the network — whether a note is real, whether a payment landed. Since v2.85 it does that in a light way by default: it connects to a public computer for the chain, but keeps its own copy of the pool, the list of every live note, which it takes as of the trustees' latest anchor, checks against the trustees' signatures and the block's commitment, and follows block by block. Which notes are yours it looks up in that copy. The public computer is never asked.",
+   "t": "Ваш кошелёк хранит ваши купюры. Но ему всё равно нужно следить за сетью — настоящая ли купюра, дошёл ли платёж. Начиная с v2.85 он по умолчанию делает это облегчённо: за цепочкой он обращается к публичному компьютеру, но держит собственную копию пула — списка всех действующих купюр. Эту копию он берёт по состоянию на последний якорь доверенных лиц, сверяет с их подписями и с фиксацией пула в блоке и дальше обновляет блок за блоком. Какие купюры ваши, он ищет в этой копии. Публичный компьютер об этом никогда не спрашивают."
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "th in #public-or-local",
+   "en": "Public computer, light wallet",
+   "t": "Публичный компьютер, лёгкий кошелёк"
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "th in #public-or-local",
+   "en": "Your own node",
+   "t": "Собственный узел"
+  },
+  {
+   "id": 11,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Ready",
+   "t": "Готов к работе"
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "In seconds",
+   "t": "Через несколько секунд"
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "After it catches up, about an hour on a fast machine",
+   "t": "Когда догонит сеть — около часа на быстрой машине"
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Disk",
+   "t": "Место на диске"
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "A few megabytes",
+   "t": "Несколько мегабайт"
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Several gigabytes, and it grows",
+   "t": "Несколько гигабайт, и растёт"
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Who sees your notes",
+   "t": "Кто видит ваши купюры"
+  },
+  {
+   "id": 18,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Nobody",
+   "t": "Никто"
+  },
+  {
+   "id": 19,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Nobody",
+   "t": "Никто"
+  },
+  {
+   "id": 20,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Who sees your address",
+   "t": "Кто видит ваш адрес"
+  },
+  {
+   "id": 21,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Whoever runs the computer, if you keep a ledger account",
+   "t": "Тот, кто держит этот компьютер, — если у вас есть обычный счёт в блокчейне"
+  },
+  {
+   "id": 22,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Nobody",
+   "t": "Никто"
+  },
+  {
+   "id": 23,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Mining",
+   "t": "Майнинг"
+  },
+  {
+   "id": 24,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "No",
+   "t": "Нет"
+  },
+  {
+   "id": 25,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Yes",
+   "t": "Да"
+  },
+  {
+   "id": 26,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "<strong>What a public computer can see.</strong> The chain records that a note was retired and a new one issued. It never records who did it, or that the two belong to the same person — that is the whole design. A wallet that asked a computer about <em>its own</em> notes would hand it that linkage, because the questions arrive together from one address; that is why the light wallet asks for the whole pool and looks locally. What the public computer still sees is the transactions you send through it, at the moment you send them, and your ledger address if you keep a ledger account. A public computer too old to serve the light wallet is asked the old way, and the wallet says so.",
+   "t": "<strong>Что может видеть публичный компьютер.</strong> Цепочка записывает, что одна купюра погашена, а другая выпущена. Она никогда не записывает, кто это сделал и что обе принадлежат одному человеку, — в этом весь замысел. Кошелёк, который спрашивал бы компьютер о <em>своих</em> купюрах, выдал бы ему эту связь, потому что вопросы приходят вместе, с одного адреса; поэтому лёгкий кошелёк запрашивает весь пул и ищет у себя. Публичный компьютер по-прежнему видит транзакции, которые вы через него отправляете, в момент отправки, а также ваш адрес в блокчейне, если у вас есть обычный счёт. Если публичный компьютер слишком старый и не умеет обслуживать лёгкий кошелёк, кошелёк спрашивает его по-старому и сообщает вам об этом."
+  },
+  {
+   "id": 27,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "<strong>What a node cannot do.</strong> It cannot spend your notes, see your keys, or stop you paying someone. Your money is not at risk either way. What is at stake is only whether a stranger can tell your notes apart from everyone else's.",
+   "t": "<strong>Чего узел сделать не может.</strong> Он не может потратить ваши купюры, увидеть ваши ключи или помешать вам заплатить кому-то. Ваши деньги в безопасности в любом случае. На кону только одно: сможет ли посторонний отличить ваши купюры от чужих."
+  },
+  {
+   "id": 28,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "<strong>A reasonable rule.</strong> The light wallet is the right choice for almost everyone. Run your own node when you want to mine, keep a ledger account nobody sees, or serve the network. In the wallet:",
+   "t": "<strong>Разумное правило.</strong> Лёгкий кошелёк — правильный выбор почти для всех. Держите собственный узел, если хотите майнить, иметь обычный счёт, которого никто не видит, или помогать сети. В кошельке:"
+  },
+  {
+   "id": 29,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "When a wallet opens without a connection, and when you type <code>connect</code>, the wallet asks: <em>1</em>, a public computer while your own copy downloads, for privacy — the light wallet, the recommended choice; or <em>2</em>, your own copy without a public computer — a full node of your own, slow at first, the way to mine. The desktop app asks the same on its open screen. No separate program to install or supervise; the full node, when you want one, runs inside the wallet. You can switch whenever you like; the notes are yours either way.",
+   "t": "Когда кошелёк открывается без подключения, а также когда вы вводите <code>connect</code>, кошелёк спрашивает: <em>1</em> — публичный компьютер, пока ради приватности скачивается ваша собственная копия (это лёгкий кошелёк, рекомендуемый вариант), или <em>2</em> — собственная копия без публичного компьютера (собственный полный узел: поначалу медленно, зато так можно майнить). Приложение для компьютера спрашивает то же самое на первом экране. Никакой отдельной программы, которую надо устанавливать или за которой надо следить: полный узел, если он вам нужен, работает внутри кошелька. Переключаться можно когда угодно; купюры ваши в любом случае."
+  },
+  {
+   "id": 30,
+   "kind": "block",
+   "where": "summary in #who-runs-public",
+   "en": "Who runs the public node?",
+   "t": "Кто держит публичный узел?"
+  },
+  {
+   "id": 31,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "We do. It is the same machine that runs one of the network's seed nodes. What it can see depends on how your wallet uses it.",
+   "t": "Мы. Это та же машина, на которой работает один из опорных узлов сети. Что она может видеть, зависит от того, как ваш кошелёк ею пользуется."
+  },
+  {
+   "id": 32,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "<strong>A wallet that asks.</strong> A wallet that asks a public node about its own notes shows whoever runs that node which notes it asked about, and the address the questions came from. That is true of any public node, ours included. No node is neutral, and we would rather say so plainly.",
+   "t": "<strong>Кошелёк, который спрашивает.</strong> Кошелёк, который спрашивает публичный узел о своих купюрах, показывает тому, кто держит этот узел, о каких купюрах он спрашивал и с какого адреса пришли вопросы. Это верно для любого публичного узла, в том числе нашего. Нейтральных узлов не бывает, и мы предпочитаем сказать это прямо."
+  },
+  {
+   "id": 33,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "<strong>The light wallet does not ask.</strong> It runs a small node of its own, inside the wallet. It starts from the trustees' latest anchor, downloads only the newest part of the chain and the list of live notes as of that anchor, and finds your notes in its own copy. All it takes from the public node is chain data, the same for everyone. So the public node sees the address you connect from, the transactions you send, and your ledger address if you keep a ledger account, but never which notes are yours. That makes the light wallet quick to start, small on disk, and private.",
+   "t": "<strong>Лёгкий кошелёк не спрашивает.</strong> Он держит небольшой собственный узел внутри кошелька. Этот узел начинает с последнего якоря доверенных лиц, скачивает только самую свежую часть цепочки и список действующих купюр по состоянию на этот якорь и находит ваши купюры в собственной копии. От публичного узла он берёт только данные цепочки, одинаковые для всех. Поэтому публичный узел видит адрес, с которого вы подключаетесь, транзакции, которые вы отправляете, и ваш адрес в блокчейне, если у вас есть обычный счёт, но никогда не видит, какие купюры ваши. Благодаря этому лёгкий кошелёк быстро запускается, занимает мало места на диске и бережёт вашу приватность."
+  },
+  {
+   "id": 34,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "<strong>A full node of your own</strong> asks nobody for anything, but it has to download and check the whole chain first: an hour or more on a first run, and gigabytes of disk that keep growing. It is the way to mine, or to keep a ledger account nobody sees.",
+   "t": "<strong>Собственный полный узел</strong> ни у кого ничего не спрашивает, но сначала должен скачать и проверить всю цепочку: при первом запуске это час и больше, а на диске — гигабайты, и их становится всё больше. Это способ майнить или иметь обычный счёт, которого никто не видит."
+  },
+  {
+   "id": 35,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "If a public node is too old to serve the light wallet, the wallet asks it the old way and tells you so. Only then can the operator see which notes you asked about.",
+   "t": "Если публичный узел слишком старый и не умеет обслуживать лёгкий кошелёк, кошелёк спрашивает его по-старому и сообщает вам об этом. Только в этом случае тот, кто держит узел, может увидеть, о каких купюрах вы спрашивали."
+  },
+  {
+   "id": 36,
+   "kind": "block",
+   "where": "summary in #node-cost",
+   "en": "How much disk and time does running my own node take?",
+   "t": "Сколько места на диске и времени нужно собственному узлу?"
+  },
+  {
+   "id": 37,
+   "kind": "block",
+   "where": "p in #node-cost",
+   "en": "Several gigabytes, growing as the chain does, and the first run has to download and verify the chain before your balance is accurate. You can keep using the wallet while it catches up; figures will be incomplete until it has.",
+   "t": "Несколько гигабайт, и объём растёт вместе с цепочкой; при первом запуске узел должен скачать и проверить цепочку, прежде чем баланс станет точным. Пока узел догоняет сеть, кошельком можно пользоваться, но цифры будут неполными, пока он не закончит."
+  },
+  {
+   "id": 38,
+   "kind": "block",
+   "where": "p in #node-cost",
+   "en": "It lives beside your wallet files, so deleting your Marigold directory removes both — you will not be left with gigabytes you cannot account for.",
+   "t": "Узел хранится рядом с файлами кошелька, поэтому, удалив папку Marigold, вы удалите и то и другое — у вас не останется гигабайтов непонятно чего."
+  },
+  {
+   "id": 39,
+   "kind": "block",
+   "where": "h2",
+   "en": "Notes and money",
+   "t": "Купюры и деньги"
+  },
+  {
+   "id": 40,
+   "kind": "block",
+   "where": "summary in #what-is-a-note",
+   "en": "What is a note, exactly?",
+   "t": "Что такое купюра, если точно?"
+  },
+  {
+   "id": 41,
+   "kind": "block",
+   "where": "p in #what-is-a-note",
+   "en": "A key that is worth a fixed amount. Not a balance in an account — an object you hold, like a banknote. Holding the key <em>is</em> owning the money, and handing the key over <em>is</em> paying someone. There is no sender, no receiver and no account anywhere in it.",
+   "t": "Ключ, который стоит фиксированную сумму. Не баланс на счёте, а предмет, который вы держите, как банкноту. Держать ключ <em>и есть</em> владеть деньгами, а передать ключ <em>и есть</em> заплатить. Ни отправителя, ни получателя, ни счёта в этом нет."
+  },
+  {
+   "id": 42,
+   "kind": "block",
+   "where": "p in #what-is-a-note",
+   "en": "Notes come in fixed sizes — 0.01, 0.1, 1, 10, 100 and up — so one 10 MAGLD note looks exactly like every other 10 MAGLD note.",
+   "t": "Купюры бывают фиксированных номиналов — 0,01, 0,1, 1, 10, 100 и выше, — поэтому одна купюра в 10 MAGLD выглядит точно так же, как любая другая купюра в 10 MAGLD."
+  },
+  {
+   "id": 43,
+   "kind": "block",
+   "where": "summary in #why-serial-numbers",
+   "en": "Why do notes have serial numbers?",
+   "t": "Зачем у купюр серийные номера?"
+  },
+  {
+   "id": 44,
+   "kind": "block",
+   "where": "p in #why-serial-numbers",
+   "en": "A note is a value, a key, and a serial number. The key says who may spend it. The serial says <em>which</em> note it is — and something has to, because one key can hold several notes of the same size, like several ten-dollar bills in the same pocket. Without a serial the system could not tell them apart, could not prove that <em>this</em> note still exists when someone hands it to you, and could not stop a used payment from being replayed against a new note on the same key.",
+   "t": "Купюра — это номинал, ключ и серийный номер. Ключ говорит, кто может её потратить. Серийный номер говорит, <em>какая</em> это купюра, — и без этого никак, потому что под одним ключом может лежать несколько купюр одного номинала, как несколько десятидолларовых банкнот в одном кармане. Без серийного номера система не могла бы их различить, не могла бы доказать, что <em>эта</em> купюра всё ещё существует, когда вам её передают, и не могла бы помешать повторно применить уже использованный платёж к новой купюре под тем же ключом."
+  },
+  {
+   "id": 45,
+   "kind": "block",
+   "where": "p in #why-serial-numbers",
+   "en": "The serial is not a number anyone hands out. It is computed from the transaction that created the note, the way a receipt number comes from the till, so there is no counter and no register of serials anywhere. And it does not follow the money: every payment retires the old serial and gives the new note a fresh one, so a note's serial says nothing about where it has been. It is the name of the note for as long as that note exists, and nothing more.",
+   "t": "Серийный номер никто не выдаёт. Он вычисляется из транзакции, которая создала купюру, — так номер чека берётся из кассы, — поэтому нигде нет ни счётчика, ни списка серийных номеров. И он не следует за деньгами: каждый платёж гасит старый номер и даёт новой купюре свежий, так что номер купюры ничего не говорит о том, где она побывала. Это имя купюры, пока купюра существует, и не более того."
+  },
+  {
+   "id": 46,
+   "kind": "block",
+   "where": "summary in #lost-notes",
+   "en": "What happens if I lose my notes?",
+   "t": "Что будет, если я потеряю купюры?"
+  },
+  {
+   "id": 47,
+   "kind": "block",
+   "where": "p in #lost-notes",
+   "en": "They are gone. This is the part of bearer money that has no soft edge: there is no recovery, no support line, no way to reverse it, exactly as with a banknote you drop in the street.",
+   "t": "Они пропадут. Это та сторона денег на предъявителя, где не подстелешь соломки: ни восстановления, ни службы поддержки, ни возможности что-то отменить — ровно как с банкнотой, которую вы обронили на улице."
+  },
+  {
+   "id": 48,
+   "kind": "block",
+   "where": "p in #lost-notes",
+   "en": "So keep a backup — the wallet can keep one for you, see the answers below — and please read them rather than assuming it works the way other wallets do. It does not.",
+   "t": "Поэтому держите резервную копию — кошелёк может делать её за вас, об этом ответы ниже, — и, пожалуйста, прочитайте их, а не думайте, что всё устроено как в других кошельках. Это не так."
+  },
+  {
+   "id": 49,
+   "kind": "block",
+   "where": "summary in #words-are-not-a-backup",
+   "en": "Are the 24 recovery words a backup of my money?",
+   "t": "24 слова для восстановления — это резервная копия моих денег?"
+  },
+  {
+   "id": 50,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "<strong>No — and this is something you really must understand about Marigold.</strong>",
+   "t": "<strong>Нет — и это то, что про Marigold действительно нужно понять.</strong>"
+  },
+  {
+   "id": 51,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "In most crypto wallets a recovery phrase <em>is</em> the money: type the words into a new device and every coin reappears, because the coins are entries on a ledger and the phrase derives the keys that claim them.",
+   "t": "В большинстве криптокошельков фраза для восстановления <em>и есть</em> деньги: введите слова на новом устройстве — и все монеты появятся снова, потому что монеты — это записи в реестре, а из фразы выводятся ключи, которыми их забирают."
+  },
+  {
+   "id": 52,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "Marigold does not work like that. Every note is its own independent secret. Nothing derives them, because if anything could, they would not be bearer instruments. The notes are <strong>files</strong> in your wallet. The words unlock those files — they are not a copy of them.",
+   "t": "Marigold так не работает. Каждая купюра — отдельный, независимый секрет. Ничто их не выводит, потому что, если бы что-то могло, они не были бы инструментами на предъявителя. Купюры — это <strong>файлы</strong> в вашем кошельке. Слова открывают эти файлы, но не являются их копией."
+  },
+  {
+   "id": 53,
+   "kind": "block",
+   "where": "th in #words-are-not-a-backup",
+   "en": "What you have",
+   "t": "Что у вас есть"
+  },
+  {
+   "id": 54,
+   "kind": "block",
+   "where": "th in #words-are-not-a-backup",
+   "en": "What you can recover",
+   "t": "Что можно восстановить"
+  },
+  {
+   "id": 55,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "A backup + the 24 words",
+   "t": "Резервная копия + 24 слова"
+  },
+  {
+   "id": 56,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "Everything",
+   "t": "Всё"
+  },
+  {
+   "id": 57,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "A backup + your wallet password",
+   "t": "Резервная копия + пароль кошелька"
+  },
+  {
+   "id": 58,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "<strong>Nothing.</strong> A backup never opens with the password (see the next answer)",
+   "t": "<strong>Ничего.</strong> Паролем резервная копия не открывается никогда (см. следующий ответ)"
+  },
+  {
+   "id": 59,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "The 24 words alone",
+   "t": "Только 24 слова"
+  },
+  {
+   "id": 60,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "<strong>Nothing.</strong> A key to notes that are not there",
+   "t": "<strong>Ничего.</strong> Ключ к купюрам, которых нет"
+  },
+  {
+   "id": 61,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "A backup alone, no words",
+   "t": "Только резервная копия, без слов"
+  },
+  {
+   "id": 62,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "<strong>Nothing.</strong> Files nothing opens",
+   "t": "<strong>Ничего.</strong> Файлы, которые нечем открыть"
+  },
+  {
+   "id": 63,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "So you need <strong>both</strong>, and they should not share a fate. Keep a copy of the wallet's files somewhere the original disk failing will not take with it, and keep the words somewhere separate — a fire that reaches one should not reach the other.",
+   "t": "Так что нужно <strong>и то и другое</strong>, и у них не должно быть общей судьбы. Храните копию файлов кошелька там, куда не дотянется поломка основного диска, а слова — отдельно: пожар, добравшийся до одного, не должен добраться до другого."
+  },
+  {
+   "id": 64,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "In the wallet, <code>backup</code> writes the encrypted backup to a file and <code>telegram backup</code> has the wallet keep one current in your Telegram chat by itself. Both cover every wallet on your computer, each sealed with its own 24 words. Restoring takes the backup and the words: <code>wallet restore &lt;file&gt;</code> or <code>telegram restore</code>, then the 24 words of each wallet you want back at the prompt.",
+   "t": "В кошельке команда <code>backup</code> записывает зашифрованную резервную копию в файл, а <code>telegram backup</code> поручает кошельку самому поддерживать свежую копию в вашем чате Telegram. Обе охватывают все кошельки на вашем компьютере, каждый запечатан своими 24 словами. Для восстановления нужны копия и слова: <code>wallet restore &lt;file&gt;</code> или <code>telegram restore</code>, а затем, когда кошелёк спросит, — 24 слова каждого кошелька, который вы хотите вернуть."
+  },
+  {
+   "id": 65,
+   "kind": "block",
+   "where": "summary in #backup-words-not-password",
+   "en": "Why does a backup open with the 24 words and not with my password?",
+   "t": "Почему резервная копия открывается 24 словами, а не моим паролем?"
+  },
+  {
+   "id": 66,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "Because a backup lives on servers you do not control — Telegram, a cloud drive, a USB stick in a drawer — where whoever holds a copy can attack it offline, at leisure, for as long as they like.",
+   "t": "Потому что резервная копия лежит там, где вы ничего не контролируете, — в Telegram, на облачном диске, на флешке в ящике стола, — и любой, у кого есть копия, может атаковать её офлайн, не спеша, сколько угодно."
+  },
+  {
+   "id": 67,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "Your wallet password is something you type every day and chose to be able to remember. That makes it, by construction, not random, and a not-random secret is what an unhurried attacker brute-forces. The 24 words are 256 bits that nobody chose; they cannot be guessed. So every backup the wallet makes — the file from <code>backup</code> and the copies it posts to Telegram — is sealed to a key derived from the words, and the password never opens one. Since October 2026 a backup holds every wallet on the computer, and each wallet's part is sealed to a public key its own words name, so each part opens with its own words alone — never with another wallet's.",
+   "t": "Пароль кошелька вы вводите каждый день и выбирали так, чтобы его помнить. А значит, он по определению не случаен, а неслучайный секрет — именно то, что неторопливый злоумышленник подбирает перебором. 24 слова — это 256 бит, которые никто не выбирал; угадать их нельзя. Поэтому каждая резервная копия, которую делает кошелёк, — и файл от <code>backup</code>, и копии, которые он выкладывает в Telegram, — запечатана ключом, выведенным из слов, и пароль ни одну из них не открывает. С октября 2026 года резервная копия содержит все кошельки на компьютере, и часть каждого кошелька запечатана открытым ключом, который задают его собственные слова, так что каждая часть открывается только своими словами — и никогда словами другого кошелька."
+  },
+  {
+   "id": 68,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "That is why the wallet shows you the words when it is created, explains them, and asks you for two of them by number before it lets you go on. Write them on paper and keep it somewhere a fire that reaches your computer will not reach, or keep them in your password manager — the wallet prints them so they copy clean. Never as a screenshot or a photo: those end up in a photo library and its cloud backup, unencrypted, often on every device in the family.",
+   "t": "Поэтому кошелёк показывает вам слова при создании, объясняет их и, прежде чем пустить дальше, просит назвать два из них по номерам. Запишите их на бумаге и храните там, куда не доберётся пожар, добравшийся до компьютера, или сохраните в менеджере паролей — кошелёк выводит их так, чтобы они копировались без мусора. Только не скриншотом и не фотографией: они попадают в фотоальбом и в его облачную копию, без шифрования, часто на все устройства в семье."
+  },
+  {
+   "id": 69,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "The automatic backup, plainly: after you run <code>telegram backup</code> once, the wallet posts an encrypted copy of every wallet on the computer into your bot's chat and keeps it current while it is open — a full copy every day, the changes within minutes of a payment, silently, only the last two full copies kept in the chat. To restore on a new machine, run <code>telegram restore</code> there, forward the bot everything from the last dashed line in the chat to the end, and give the words of the wallet you want back; do it once per wallet.",
+   "t": "Автоматическая резервная копия, коротко: после того как вы один раз выполните <code>telegram backup</code>, кошелёк выкладывает зашифрованную копию всех кошельков на компьютере в чат вашего бота и, пока открыт, поддерживает её свежей — полная копия раз в день, изменения — через несколько минут после платежа, без уведомлений, а в чате остаются только две последние полные копии. Чтобы восстановить всё на новой машине, выполните там <code>telegram restore</code>, перешлите боту всё от последней пунктирной линии в чате до конца и введите слова кошелька, который хотите вернуть; повторите для каждого кошелька."
+  },
+  {
+   "id": 70,
+   "kind": "block",
+   "where": "summary in #forgot-password",
+   "en": "I forgot my wallet password. Is my money gone?",
+   "t": "Я забыл пароль от кошелька. Мои деньги пропали?"
+  },
+  {
+   "id": 71,
+   "kind": "block",
+   "where": "p in #forgot-password",
+   "en": "No. Your money is sealed with your 24 words; the password only guards the wallet on this computer. Close the wallet and type <code>wallet password reset &lt;name&gt;</code> in the terminal wallet. It asks for the 24 words, checks them against the wallet, asks for a new password, and leaves your notes exactly as they were. The old keys file stays beside the wallet in case the old password comes back to you.",
+   "t": "Нет. Ваши деньги запечатаны вашими 24 словами; пароль лишь охраняет кошелёк на этом компьютере. Закройте кошелёк и введите <code>wallet password reset &lt;name&gt;</code> в кошельке для терминала. Он спросит 24 слова, сверит их с кошельком, попросит новый пароль и оставит ваши купюры ровно такими, какими они были. Старый файл ключей останется рядом с кошельком — на случай, если вы вспомните старый пароль."
+  },
+  {
+   "id": 72,
+   "kind": "block",
+   "where": "p in #forgot-password",
+   "en": "To change a password you still know, open the wallet and type <code>wallet password</code>. Backups are never affected either way: they are sealed with the words, not the password.",
+   "t": "Чтобы сменить пароль, который вы помните, откройте кошелёк и введите <code>wallet password</code>. Резервных копий это в любом случае не касается: они запечатаны словами, а не паролем."
+  },
+  {
+   "id": 73,
+   "kind": "block",
+   "where": "summary in #backup-covers-every-wallet",
+   "en": "Does the backup cover all my wallets, or only the one that is open?",
+   "t": "Резервная копия охватывает все мои кошельки или только открытый?"
+  },
+  {
+   "id": 74,
+   "kind": "block",
+   "where": "p in #backup-covers-every-wallet",
+   "en": "All of them, since October 2026. A wallet you put aside and never open is exactly the one a dead disk would take for good, so whichever wallet is open backs up every wallet in the folder: its own files and the others'.",
+   "t": "Все, с октября 2026 года. Кошелёк, который вы отложили и никогда не открываете, — как раз тот, который умерший диск унёс бы навсегда, поэтому любой открытый кошелёк сохраняет в резервной копии все кошельки в папке: и свои файлы, и файлы остальных кошельков."
+  },
+  {
+   "id": 75,
+   "kind": "block",
+   "where": "p in #backup-covers-every-wallet",
+   "en": "Each wallet's part is sealed to a public key that its own 24 words name; the matching private key is never written anywhere, and the public one sits beside the wallet as <code>backup.pub</code>. That is what lets a closed wallet be backed up without its words or its password being around, and it keeps the promise that a wallet's words open that wallet and no other. The backup names its wallets in the clear, so the restore can ask for the right words; what is inside stays sealed.",
+   "t": "Часть каждого кошелька запечатана открытым ключом, который задают его собственные 24 слова; парный закрытый ключ нигде не записывается, а открытый лежит рядом с кошельком в файле <code>backup.pub</code>. Именно это позволяет сохранять кошелёк, который сейчас не открыт, когда рядом нет ни его слов, ни пароля, и держит обещание: слова кошелька открывают этот кошелёк и никакой другой. Названия кошельков в резервной копии видны открыто, чтобы при восстановлении спросить нужные слова; содержимое остаётся запечатанным."
+  },
+  {
+   "id": 76,
+   "kind": "block",
+   "where": "p in #backup-covers-every-wallet",
+   "en": "A wallet made before this change has no such key until it is opened once with its password — the wallet says so — or until you type its 24 words once: at <code>open</code> the wallet lists the wallets still waiting, explains why, and asks (Enter skips one for now, <code>never</code> leaves it out; <code>telegram cover</code> asks again). The words are checked against one of that wallet's notes before anything is written. The desktop wallet has the same box on its Backup tab. <code>telegram</code> shows which wallets are covered and which are waiting.",
+   "t": "У кошелька, созданного до этого изменения, такого ключа нет, пока его один раз не откроют с паролем — кошелёк об этом скажет — или пока вы один раз не введёте его 24 слова: при <code>open</code> кошелёк перечисляет кошельки, которые ещё ждут, объясняет почему и спрашивает (Enter пока пропускает кошелёк, <code>never</code> исключает его; <code>telegram cover</code> спросит снова). Прежде чем что-либо записать, кошелёк сверяет слова с одной из купюр этого кошелька. В приложении для компьютера то же поле есть на вкладке Backup. <code>telegram</code> показывает, какие кошельки уже охвачены, а какие ждут."
+  },
+  {
+   "id": 77,
+   "kind": "block",
+   "where": "summary in #offline-payments",
+   "en": "Do I need to be online to pay? Do I need a wallet that is always on?",
+   "t": "Нужно ли быть в сети, чтобы платить? Нужен ли кошелёк, который всегда включён?"
+  },
+  {
+   "id": 78,
+   "kind": "block",
+   "where": "p in #offline-payments",
+   "en": "No, and no. Bitcoin can be kept offline as a QR code, but it cannot be spent that way: paying with it means broadcasting a transaction, so somebody has to be online, and a wallet that is never online cannot pay.",
+   "t": "Нет и нет. Биткойн можно хранить офлайн в виде QR-кода, но потратить его так нельзя: заплатить им — значит отправить транзакцию, то есть кто-то должен быть в сети, а кошелёк, который никогда не бывает в сети, платить не может."
+  },
+  {
+   "id": 79,
+   "kind": "block",
+   "where": "p in #offline-payments",
+   "en": "A Marigold note is the key itself. It can pass from hand to hand offline, exactly like a banknote — printed, texted, shown as a QR code — and the network is touched only when the new holder decides to swap the lock, which they can do whenever they next have a connection. Nothing about paying requires your wallet to be connected at that moment, or to be permanently online at all.",
+   "t": "Купюра Marigold — это сам ключ. Она может переходить из рук в руки офлайн, ровно как банкнота, — распечатанной, в сообщении, в виде QR-кода на экране, — а сеть нужна лишь тогда, когда новый владелец решит сменить замок, и сделать это он может, как только у него снова появится связь. Ничто в оплате не требует, чтобы ваш кошелёк был подключён в этот момент или вообще постоянно был в сети."
+  },
+  {
+   "id": 80,
+   "kind": "block",
+   "where": "summary in #notes-on-a-phone",
+   "en": "Can I keep notes on my phone as QR codes?",
+   "t": "Можно ли хранить купюры в телефоне в виде QR-кодов?"
+  },
+  {
+   "id": 81,
+   "kind": "block",
+   "where": "p in #notes-on-a-phone",
+   "en": "Yes, and it is worth being clear about what that is. Marigold has no standalone phone app on purpose: the full wallet runs on a computer or a server you control. Your phone can still be used in two ways — as a remote control through Telegram, with the wallet open on a connected machine, or simply as a place to keep pictures of note QR codes, the way you keep banknotes in a wallet.",
+   "t": "Да, и стоит ясно понимать, что это такое. У Marigold нет отдельного приложения для телефона, и это намеренно: полный кошелёк работает на компьютере или сервере, который контролируете вы. Но телефоном всё равно можно пользоваться двумя способами — как пультом через Telegram, когда кошелёк открыт на подключённой машине, или просто как местом для картинок с QR-кодами купюр, как банкноты лежат в бумажнике."
+  },
+  {
+   "id": 82,
+   "kind": "block",
+   "where": "p in #notes-on-a-phone",
+   "en": "A note is a key, and a QR code of that key <em>is</em> the money. Anyone who sees, copies or scans the picture can claim the note by putting their own lock on it. So treat those pictures exactly like cash: not in a shared album, not in a chat, not on a screen someone else can photograph.",
+   "t": "Купюра — это ключ, а QR-код этого ключа <em>и есть</em> деньги. Любой, кто увидит, скопирует или отсканирует картинку, может забрать купюру, повесив на неё свой замок. Поэтому обращайтесь с такими картинками ровно как с наличными: не в общем альбоме, не в чате, не на экране, который кто-то другой может сфотографировать."
+  },
+  {
+   "id": 83,
+   "kind": "block",
+   "where": "summary in #cost-to-pay",
+   "en": "What does it cost to pay someone?",
+   "t": "Сколько стоит заплатить кому-нибудь?"
+  },
+  {
+   "id": 84,
+   "kind": "block",
+   "where": "p in #cost-to-pay",
+   "en": "0.01 MAGLD — one hundredth of a coin — for any everyday payment, however much you are sending. The fee is a single small note handed over with the payment, so a coffee and a car cost the same to move. Only unusually large operations, bundling dozens of notes at once, step up to two or three hundredths.",
+   "t": "0,01 MAGLD — одна сотая монеты — за любой обычный платёж, сколько бы вы ни отправляли. Комиссия — это одна маленькая купюра, которая передаётся вместе с платежом, поэтому перевести стоимость кофе и стоимость автомобиля стоит одинаково. Только необычно крупные операции, в которых разом участвуют десятки купюр, поднимаются до двух-трёх сотых."
+  },
+  {
+   "id": 85,
+   "kind": "block",
+   "where": "p in #cost-to-pay",
+   "en": "And when a hundredth of a coin stops being small change? The smallest note is 0.01 MAGLD and the fee is one such note. Should 1 MAGLD come to be worth more than about a dollar, the plan on record is to add a 0.001 note (or smaller) by a network upgrade and make the fee that new smallest note. Every existing note stays exactly as it is; the table of note sizes has room reserved for the new rung. The ladder does not start at a petal because every note size is a separate key to rotate on every payment — cash stops at the cent for the same reason.",
+   "t": "А если сотая монеты перестанет быть мелочью? Самая мелкая купюра — 0,01 MAGLD, и комиссия — одна такая купюра. Если 1 MAGLD станет стоить больше примерно доллара, по уже записанному плану обновлением сети добавится купюра 0,001 (или мельче), и комиссией станет эта новая самая мелкая купюра. Все существующие купюры останутся ровно такими, как есть; в таблице номиналов для новой ступеньки уже зарезервировано место. Лесенка номиналов не начинается с лепестка, потому что каждый номинал — это отдельный ключ, который надо менять при каждом платеже, — наличные заканчиваются на центе по той же причине."
+  },
+  {
+   "id": 86,
+   "kind": "block",
+   "where": "h2",
+   "en": "Your phone and your bot",
+   "t": "Ваш телефон и ваш бот"
+  },
+  {
+   "id": 87,
+   "kind": "block",
+   "where": "summary in #make-the-bot",
+   "en": "How do I make the Telegram bot, step by step?",
+   "t": "Как создать бота в Telegram, шаг за шагом?"
+  },
+  {
+   "id": 88,
+   "kind": "block",
+   "where": "p in #make-the-bot",
+   "en": "Under ten minutes, once. You make a bot of your own in Telegram, hand its token to your wallet, and pair the two with a code. From then on your phone is a remote control for the wallet at home, and the bot's chat holds your backup. Nothing of ours is in between.",
+   "t": "Меньше десяти минут, один раз. Вы создаёте собственного бота в Telegram, передаёте его токен кошельку и связываете их кодом. С этого момента телефон — пульт для кошелька дома, а чат с ботом хранит вашу резервную копию. Ничего нашего посередине нет."
+  },
+  {
+   "id": 89,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "<strong>Open Telegram</strong> on your phone (or the desktop app) and search for <code>BotFather</code>. Pick the one with the blue verified tick, <code>@BotFather</code>. Tap <em>Start</em>.",
+   "t": "<strong>Откройте Telegram</strong> на телефоне (или в приложении для компьютера) и найдите <code>BotFather</code>. Выберите того, у кого синяя галочка подтверждения, — <code>@BotFather</code>. Нажмите <em>Запустить</em>."
+  },
+  {
+   "id": 90,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "Send it <code>/newbot</code>.",
+   "t": "Отправьте ему <code>/newbot</code>."
+  },
+  {
+   "id": 91,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "It asks for a <strong>name</strong>: anything you like, this is what the chat is called. For example <code>Dom's Marigold</code>. Send it.",
+   "t": "Он спросит <strong>имя</strong> (name): любое, какое хотите, так будет называться чат. Например, <code>Dom's Marigold</code>. Отправьте его."
+  },
+  {
+   "id": 92,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "It asks for a <strong>username</strong>: letters, digits and underscores, it must end in <code>bot</code>, and it has to be one nobody has taken. For example <code>dom_marigold_bot</code>. If BotFather says it is taken, try another. Send it.",
+   "t": "Он спросит <strong>имя пользователя</strong> (username): латинские буквы, цифры и подчёркивания, в конце обязательно <code>bot</code>, и оно не должно быть никем занято. Например, <code>dom_marigold_bot</code>. Если BotFather ответит, что оно занято, попробуйте другое. Отправьте его."
+  },
+  {
+   "id": 93,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "BotFather answers <em>Done! Congratulations on your new bot</em> and shows a <strong>token</strong>, a line like <code>8012345678:AAHx…</code>. Tap it to copy it. <strong>Treat the token like a password:</strong> whoever has it can talk to your wallet through the bot. Do not paste it in any chat.",
+   "t": "BotFather ответит <em>Done! Congratulations on your new bot</em> и покажет <strong>токен</strong> — строку вроде <code>8012345678:AAHx…</code>. Нажмите на неё, чтобы скопировать. <strong>Обращайтесь с токеном как с паролем:</strong> у кого он есть, тот может говорить с вашим кошельком через бота. Не вставляйте его ни в какой чат."
+  },
+  {
+   "id": 94,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "<strong>Give the token to your wallet.</strong> Terminal wallet: with the wallet open, type <code>telegram link</code> followed by a space and the token. Desktop wallet: Backup tab, paste the token into <em>Bot token</em>. Either way the wallet asks for a <strong>PIN</strong>: four digits or more, something you will type on the phone before the bot pays. It is not your wallet password. Type it twice.",
+   "t": "<strong>Передайте токен кошельку.</strong> Кошелёк для терминала: когда кошелёк открыт, введите <code>telegram link</code>, пробел и токен. Приложение для компьютера: вкладка Backup, вставьте токен в поле <em>Bot token</em>. В обоих случаях кошелёк попросит <strong>PIN-код</strong>: четыре цифры или больше — его вы будете вводить на телефоне, прежде чем бот заплатит. Это не пароль кошелька. Введите его дважды."
+  },
+  {
+   "id": 95,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "The wallet shows a line like <code>/start 482913</code>. <strong>Back in Telegram</strong>, open your new bot: tap the link BotFather showed (<code>t.me/dom_marigold_bot</code>) or search for its username. Tap <em>Start</em>, then send it that line, <code>/start 482913</code>, within fifteen minutes. The bot replies <em>Paired</em> and shows its keyboard: Balance, Pay, Request and the rest.",
+   "t": "Кошелёк покажет строку вроде <code>/start 482913</code>. <strong>Вернитесь в Telegram</strong> и откройте нового бота: нажмите ссылку, которую показал BotFather (<code>t.me/dom_marigold_bot</code>), или найдите его по имени пользователя. Нажмите <em>Запустить</em>, затем в течение пятнадцати минут отправьте ему ту самую строку, <code>/start 482913</code>. Бот ответит <em>Paired</em> и покажет свою клавиатуру: Balance, Pay, Request и остальное."
+  },
+  {
+   "id": 96,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "<strong>Turn on two-step verification in Telegram</strong>: Settings → Privacy and Security → Two-Step Verification. That Telegram account can move money now, and Telegram accounts recover by SMS otherwise.",
+   "t": "<strong>Включите в Telegram двухфакторную аутентификацию</strong>: Настройки → Конфиденциальность → Облачный пароль. Этот аккаунт Telegram теперь может двигать деньги, а без этого аккаунты Telegram восстанавливаются по SMS."
+  },
+  {
+   "id": 97,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "The wallet now asks, once, whether to <strong>back itself up automatically</strong> to the bot's chat — in the terminal at the next <code>open</code>, in the desktop wallet as a banner. Say yes. It posts an encrypted full copy and keeps it current by itself; it opens with your 24 words and nothing else.",
+   "t": "Теперь кошелёк один раз спросит, <strong>делать ли резервную копию автоматически</strong> в чат бота — в терминале при следующем <code>open</code>, в приложении для компьютера баннером. Ответьте «да». Он выложит зашифрованную полную копию и сам будет поддерживать её свежей; открывается она вашими 24 словами и ничем больше."
+  },
+  {
+   "id": 98,
+   "kind": "block",
+   "where": "p in #make-the-bot",
+   "en": "Afterwards: <code>telegram</code> in the terminal shows where things stand — who the bot is paired with, the daily limit (<code>telegram limit &lt;amount&gt;</code> changes it), and the state of the backup. The bot answers as long as your wallet is running, in the terminal, in the desktop app, or as a service. If the token ever leaks, send BotFather <code>/revoke</code>, pick the bot, and <code>telegram link</code> again with the new token; the old one stops working at once.",
+   "t": "Дальше: команда <code>telegram</code> в терминале показывает, как обстоят дела, — с кем связан бот, дневной лимит (его меняет <code>telegram limit &lt;amount&gt;</code>) и состояние резервной копии. Бот отвечает, пока ваш кошелёк работает — в терминале, в приложении для компьютера или как служба. Если токен когда-нибудь утечёт, отправьте BotFather <code>/revoke</code>, выберите бота и снова выполните <code>telegram link</code> с новым токеном; старый сразу перестанет работать."
+  },
+  {
+   "id": 99,
+   "kind": "block",
+   "where": "summary in #one-bot-several-wallets",
+   "en": "Can one bot serve several wallets?",
+   "t": "Может ли один бот обслуживать несколько кошельков?"
+  },
+  {
+   "id": 100,
+   "kind": "block",
+   "where": "p in #one-bot-several-wallets",
+   "en": "Yes, for wallets on the same computer, opened one at a time. Telegram allows twenty bots per account, so a bot per wallet would not scale; link each wallet to the same token with <code>telegram link</code> and the bot follows whichever wallet is open. Two wallets open at once with the same bot are told so and take turns: a bot has one listener.",
+   "t": "Да, для кошельков на одном компьютере, открытых по одному. Telegram разрешает двадцать ботов на аккаунт, так что заводить по боту на каждый кошелёк — не выход; свяжите каждый кошелёк с одним и тем же токеном через <code>telegram link</code>, и бот будет следовать за тем кошельком, который открыт. Если два кошелька с одним ботом открыты одновременно, им об этом сообщат, и они будут работать по очереди: у бота только один слушатель."
+  },
+  {
+   "id": 101,
+   "kind": "block",
+   "where": "p in #one-bot-several-wallets",
+   "en": "The backups need nothing more: every backup covers every wallet on the computer (see above), so whichever wallet is open keeps the one chat current for all of them. Answering is the one thing kept apart — a payment code in a chat should come from one wallet — so the bot's private chat answers for the wallet that paired first, and a second wallet is told, when it pairs, that the bot can answer it in a group of its own if you want that: make a group, add the bot, then <code>telegram home &lt;group id&gt;</code> in that wallet. The backups then go to that group too, with every wallet in them, and the restore stays \"forward everything from the last dashed line in this chat\". Make the bot an admin of the group and it can tidy old copies there at any age.",
+   "t": "Для резервных копий больше ничего не нужно: каждая копия охватывает все кошельки на компьютере (см. выше), поэтому любой открытый кошелёк поддерживает один общий чат свежим для всех. Раздельно держится только одно — ответы: платёжный код в чате должен приходить от одного кошелька. Поэтому личный чат бота отвечает за кошелёк, который связался с ним первым, а второму кошельку при связывании сообщают, что бот может отвечать ему в отдельной группе, если вы этого хотите: создайте группу, добавьте в неё бота, затем выполните <code>telegram home &lt;group id&gt;</code> в этом кошельке. Тогда резервные копии тоже пойдут в эту группу, со всеми кошельками внутри, а восстановление по-прежнему сводится к тому, чтобы «переслать всё от последней пунктирной линии в этом чате». Сделайте бота администратором группы, и он сможет убирать там старые копии любой давности."
+  }
+ ]
+}

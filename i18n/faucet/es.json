@@ -1,0 +1,202 @@
+{
+ "page": "faucet",
+ "lang": "es",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold — the testnet faucet",
+   "t": "Marigold — el grifo de la red de pruebas"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "The Marigold testnet faucet hands out real bearer notes: 10, 1 and 0.1 MAGLD a claim, once an hour. Testnet money, worthless by design, real in every other way.",
+   "t": "El grifo de la red de pruebas de Marigold reparte billetes al portador de verdad: 10, 1 y 0,1 MAGLD por petición, una vez por hora. Dinero de la red de pruebas, sin valor a propósito, real en todo lo demás."
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold — the testnet faucet",
+   "t": "Marigold — el grifo de la red de pruebas"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Real bearer notes for the testnet: 10, 1 and 0.1 MAGLD a claim, once an hour.",
+   "t": "Billetes al portador de verdad para la red de pruebas: 10, 1 y 0,1 MAGLD por petición, una vez por hora."
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "Un billete de muestra de Marigold: efectivo digital en billetes fijos de 1, 10, 100 y 1.000"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p.lede",
+   "en": "<strong>This faucet hands out real Marigold bearer notes</strong>, digital cash and not an account credit. One claim gives you three notes, 10, 1 and 0.1&nbsp;MAGLD, 11.10 in all. Testnet money: worthless by design, real in every other way.",
+   "t": "<strong>Este grifo reparte billetes al portador de Marigold de verdad</strong>: efectivo digital, no un saldo en una cuenta. Una petición te da tres billetes, de 10, 1 y 0,1&nbsp;MAGLD, 11,10 en total. Dinero de la red de pruebas: sin valor a propósito, real en todo lo demás."
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "button.btn",
+   "en": "Claim a note bundle",
+   "t": "Pedir un lote de billetes"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "div.warn",
+   "en": "<strong>These are bearer notes.</strong> Whoever holds these codes owns the money. Import them into your wallet now, then treat this page as spent paper.",
+   "t": "<strong>Son billetes al portador.</strong> Quien tenga estos códigos es el dueño del dinero. Impórtalos a tu monedero ahora y, a partir de ahí, trata esta página como papel ya gastado."
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "p.kicker in #how",
+   "en": "Then",
+   "t": "Después"
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "h2 in #how",
+   "en": "Put them in your wallet",
+   "t": "Ponlos en tu monedero"
+  },
+  {
+   "id": 11,
+   "kind": "block",
+   "where": "h3 in #how",
+   "en": "Open the wallet",
+   "t": "Abre el monedero"
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "p in #how",
+   "en": "Open your Marigold wallet on the testnet. New here? <a href=\"https://marigold.cash/#start\">The three steps on marigold.cash</a> get you from nothing to a wallet in a few minutes.",
+   "t": "Abre tu monedero Marigold en la red de pruebas. ¿Primera vez aquí? <a href=\"https://marigold.cash/#start\">Los tres pasos de marigold.cash</a> te llevan de cero a un monedero en pocos minutos."
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "h3 in #how",
+   "en": "Take each note, big one first",
+   "t": "Toma cada billete, el grande primero"
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "p in #how",
+   "en": "In the desktop app, open the <em>Pay</em> tab, paste a code under \"A code you were given\" and press <em>Take it</em>. In the terminal wallet, <code>receive &lt;code&gt;</code> does the same. Go top to bottom: the 10 first, then the 1, then the 0.1.",
+   "t": "En la aplicación de escritorio, abre la pestaña <em>Pay</em> (pagar), pega un código en «A code you were given» (un código que te dieron) y pulsa <em>Take it</em> (tomar). En el monedero de terminal, <code>receive &lt;code&gt;</code> hace lo mismo. Ve de arriba abajo: primero el de 10, luego el de 1 y después el de 0,1."
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "h3 in #how",
+   "en": "It is yours from that moment",
+   "t": "Es tuyo desde ese momento"
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "p in #how",
+   "en": "Your wallet checks each note on the chain and at once turns its lock, so the code on this page can never be used again. Into a brand-new wallet, the first turn pays its fee out of the big note itself, so you receive the value as a spread of smaller notes, which is what you want for paying and being paid.",
+   "t": "Tu monedero comprueba cada billete en la cadena y enseguida le cambia la cerradura, así que el código de esta página ya no se podrá volver a usar. En un monedero recién creado, el primer cambio paga su comisión con el propio billete grande, así que recibes el valor repartido en billetes más pequeños, que es justo lo que quieres para pagar y que te paguen."
+  },
+  {
+   "id": 17,
+   "kind": "string:copy_code",
+   "where": "script message copy_code",
+   "en": "Copy code",
+   "t": "Copiar código"
+  },
+  {
+   "id": 18,
+   "kind": "string:copied",
+   "where": "script message copied",
+   "en": "Copied ✓",
+   "t": "Copiado ✓"
+  },
+  {
+   "id": 19,
+   "kind": "string:selected",
+   "where": "script message selected",
+   "en": "Selected — press Ctrl+C",
+   "t": "Seleccionado: pulsa Ctrl+C"
+  },
+  {
+   "id": 20,
+   "kind": "string:minting",
+   "where": "script message minting",
+   "en": "Minting…",
+   "t": "Acuñando…"
+  },
+  {
+   "id": 21,
+   "kind": "string:a_note_of",
+   "where": "script message a_note_of",
+   "en": "a note of",
+   "t": "un billete de"
+  },
+  {
+   "id": 22,
+   "kind": "string:claimed",
+   "where": "script message claimed",
+   "en": "Claimed — import your notes",
+   "t": "Hecho: importa tus billetes"
+  },
+  {
+   "id": 23,
+   "kind": "string:claim",
+   "where": "script message claim",
+   "en": "Claim a note bundle",
+   "t": "Pedir un lote de billetes"
+  },
+  {
+   "id": 24,
+   "kind": "string:status",
+   "where": "script message status",
+   "en": "{ready} bundles ready · {served} claims served since restart",
+   "t": "{ready} lotes listos · {served} peticiones atendidas desde el reinicio"
+  },
+  {
+   "id": 25,
+   "kind": "string:err_daily_limit",
+   "where": "script message err_daily_limit",
+   "en": "The faucet reached its daily limit — try again tomorrow.",
+   "t": "El grifo llegó a su límite diario: vuelve a intentarlo mañana."
+  },
+  {
+   "id": 26,
+   "kind": "string:err_cooldown",
+   "where": "script message err_cooldown",
+   "en": "Easy there — one claim per hour per address. Try again in {minutes} minutes.",
+   "t": "Con calma: una petición por hora y por dirección. Vuelve a intentarlo dentro de {minutes} minutos."
+  },
+  {
+   "id": 27,
+   "kind": "string:err_empty",
+   "where": "script message err_empty",
+   "en": "The faucet is out of ready notes right now — more are being minted, try again in a minute.",
+   "t": "Ahora mismo al grifo no le quedan billetes listos: se están acuñando más, vuelve a intentarlo en un minuto."
+  },
+  {
+   "id": 28,
+   "kind": "string:err_internal",
+   "where": "script message err_internal",
+   "en": "Internal faucet error — please report this.",
+   "t": "Error interno del grifo: por favor, avísanos."
+  }
+ ]
+}

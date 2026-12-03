@@ -1,0 +1,713 @@
+{
+ "page": "faq",
+ "lang": "de",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold — Questions",
+   "t": "Marigold — Fragen"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "Questions about Marigold: running your own node, what a node operator can see, and what bearer notes mean for you.",
+   "t": "Fragen zu Marigold: einen eigenen Knoten betreiben, was der Betreiber eines Knotens sehen kann, und was Scheine als Inhaberpapier für dich bedeuten."
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold — Questions",
+   "t": "Marigold — Fragen"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Short answers, with the trade-offs stated rather than smoothed over.",
+   "t": "Kurze Antworten, die Nachteile offen benannt statt geglättet."
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "Ein Marigold-Musterschein: digitales Bargeld in festen Scheinen zu 1, 10, 100 und 1.000"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "h2",
+   "en": "Connecting",
+   "t": "Verbinden"
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "summary in #public-or-local",
+   "en": "Should I use the public node or run my own?",
+   "t": "Soll ich den öffentlichen Knoten nutzen oder einen eigenen betreiben?"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "Your wallet holds your notes. It still has to follow the network — whether a note is real, whether a payment landed. Since v2.85 it does that in a light way by default: it connects to a public computer for the chain, but keeps its own copy of the pool, the list of every live note, which it takes as of the trustees' latest anchor, checks against the trustees' signatures and the block's commitment, and follows block by block. Which notes are yours it looks up in that copy. The public computer is never asked.",
+   "t": "Deine Wallet verwahrt deine Scheine. Sie muss trotzdem dem Netzwerk folgen — ob ein Schein echt ist, ob eine Zahlung angekommen ist. Seit v2.85 tut sie das standardmäßig auf leichte Art: Für die Chain verbindet sie sich mit einem öffentlichen Rechner, hält aber ihre eigene Kopie des Scheinbestands, also der Liste aller gültigen Scheine. Diese übernimmt sie zum Stand des jüngsten Ankers der Treuhänder, prüft sie gegen die Unterschriften der Treuhänder und die Prüfsumme im Block und folgt ihr dann Block für Block. Welche Scheine dir gehören, schlägt sie in dieser Kopie nach. Der öffentliche Rechner wird nie gefragt."
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "th in #public-or-local",
+   "en": "Public computer, light wallet",
+   "t": "Öffentlicher Rechner, leichte Wallet"
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "th in #public-or-local",
+   "en": "Your own node",
+   "t": "Dein eigener Knoten"
+  },
+  {
+   "id": 11,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Ready",
+   "t": "Bereit"
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "In seconds",
+   "t": "In Sekunden"
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "After it catches up, about an hour on a fast machine",
+   "t": "Wenn er aufgeholt hat, auf einem schnellen Rechner etwa nach einer Stunde"
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Disk",
+   "t": "Speicherplatz"
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "A few megabytes",
+   "t": "Ein paar Megabyte"
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Several gigabytes, and it grows",
+   "t": "Mehrere Gigabyte, und es werden mehr"
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Who sees your notes",
+   "t": "Wer deine Scheine sieht"
+  },
+  {
+   "id": 18,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Nobody",
+   "t": "Niemand"
+  },
+  {
+   "id": 19,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Nobody",
+   "t": "Niemand"
+  },
+  {
+   "id": 20,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Who sees your address",
+   "t": "Wer deine Adresse sieht"
+  },
+  {
+   "id": 21,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Whoever runs the computer, if you keep a ledger account",
+   "t": "Wer den Rechner betreibt, falls du ein Hauptbuch-Konto führst"
+  },
+  {
+   "id": 22,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Nobody",
+   "t": "Niemand"
+  },
+  {
+   "id": 23,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Mining",
+   "t": "Schürfen"
+  },
+  {
+   "id": 24,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "No",
+   "t": "Nein"
+  },
+  {
+   "id": 25,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Yes",
+   "t": "Ja"
+  },
+  {
+   "id": 26,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "<strong>What a public computer can see.</strong> The chain records that a note was retired and a new one issued. It never records who did it, or that the two belong to the same person — that is the whole design. A wallet that asked a computer about <em>its own</em> notes would hand it that linkage, because the questions arrive together from one address; that is why the light wallet asks for the whole pool and looks locally. What the public computer still sees is the transactions you send through it, at the moment you send them, and your ledger address if you keep a ledger account. A public computer too old to serve the light wallet is asked the old way, and the wallet says so.",
+   "t": "<strong>Was ein öffentlicher Rechner sehen kann.</strong> Die Chain hält fest, dass ein Schein aus dem Verkehr gezogen und ein neuer ausgegeben wurde. Sie hält nie fest, wer das getan hat oder dass beide derselben Person gehören — genau darum geht es beim ganzen Design. Eine Wallet, die einen Rechner nach <em>ihren eigenen</em> Scheinen fragte, würde ihm genau diese Verbindung liefern, weil die Fragen gemeinsam von einer Adresse kommen; deshalb fragt die leichte Wallet nach dem ganzen Bestand und sucht bei sich selbst. Was der öffentliche Rechner weiterhin sieht, sind die Transaktionen, die du über ihn sendest, im Moment des Sendens, und deine Hauptbuch-Adresse, falls du ein Hauptbuch-Konto führst. Ein öffentlicher Rechner, der zu alt für die leichte Wallet ist, wird auf die alte Art gefragt, und die Wallet sagt dir das."
+  },
+  {
+   "id": 27,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "<strong>What a node cannot do.</strong> It cannot spend your notes, see your keys, or stop you paying someone. Your money is not at risk either way. What is at stake is only whether a stranger can tell your notes apart from everyone else's.",
+   "t": "<strong>Was ein Knoten nicht kann.</strong> Er kann deine Scheine nicht ausgeben, deine Schlüssel nicht sehen und dich nicht daran hindern, jemanden zu bezahlen. Dein Geld ist so oder so nicht in Gefahr. Es geht einzig darum, ob ein Fremder deine Scheine von denen aller anderen unterscheiden kann."
+  },
+  {
+   "id": 28,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "<strong>A reasonable rule.</strong> The light wallet is the right choice for almost everyone. Run your own node when you want to mine, keep a ledger account nobody sees, or serve the network. In the wallet:",
+   "t": "<strong>Eine vernünftige Faustregel.</strong> Die leichte Wallet ist für fast alle die richtige Wahl. Betreib einen eigenen Knoten, wenn du schürfen willst, ein Hauptbuch-Konto führen willst, das niemand sieht, oder dem Netzwerk dienen willst. In der Wallet:"
+  },
+  {
+   "id": 29,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "When a wallet opens without a connection, and when you type <code>connect</code>, the wallet asks: <em>1</em>, a public computer while your own copy downloads, for privacy — the light wallet, the recommended choice; or <em>2</em>, your own copy without a public computer — a full node of your own, slow at first, the way to mine. The desktop app asks the same on its open screen. No separate program to install or supervise; the full node, when you want one, runs inside the wallet. You can switch whenever you like; the notes are yours either way.",
+   "t": "Wenn eine Wallet ohne Verbindung startet, und wenn du <code>connect</code> tippst, fragt die Wallet: <em>1</em>, ein öffentlicher Rechner, während deine eigene Kopie heruntergeladen wird, für die Privatsphäre — die leichte Wallet, die empfohlene Wahl; oder <em>2</em>, deine eigene Kopie ohne öffentlichen Rechner — ein eigener vollständiger Knoten, anfangs langsam, der Weg zum Schürfen. Die Desktop-App fragt dasselbe auf ihrem Startbildschirm. Kein separates Programm zum Installieren oder Überwachen; der vollständige Knoten, wenn du einen willst, läuft in der Wallet. Du kannst jederzeit wechseln; die Scheine gehören dir so oder so."
+  },
+  {
+   "id": 30,
+   "kind": "block",
+   "where": "summary in #who-runs-public",
+   "en": "Who runs the public node?",
+   "t": "Wer betreibt den öffentlichen Knoten?"
+  },
+  {
+   "id": 31,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "We do. It is the same machine that runs one of the network's seed nodes. What it can see depends on how your wallet uses it.",
+   "t": "Wir. Es ist derselbe Rechner, auf dem einer der Seed-Knoten des Netzwerks läuft. Was er sehen kann, hängt davon ab, wie deine Wallet ihn nutzt."
+  },
+  {
+   "id": 32,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "<strong>A wallet that asks.</strong> A wallet that asks a public node about its own notes shows whoever runs that node which notes it asked about, and the address the questions came from. That is true of any public node, ours included. No node is neutral, and we would rather say so plainly.",
+   "t": "<strong>Eine Wallet, die fragt.</strong> Eine Wallet, die einen öffentlichen Knoten nach ihren eigenen Scheinen fragt, zeigt dem Betreiber dieses Knotens, nach welchen Scheinen sie gefragt hat, und die Adresse, von der die Fragen kamen. Das gilt für jeden öffentlichen Knoten, unseren eingeschlossen. Kein Knoten ist neutral, und wir sagen das lieber offen."
+  },
+  {
+   "id": 33,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "<strong>The light wallet does not ask.</strong> It runs a small node of its own, inside the wallet. It starts from the trustees' latest anchor, downloads only the newest part of the chain and the list of live notes as of that anchor, and finds your notes in its own copy. All it takes from the public node is chain data, the same for everyone. So the public node sees the address you connect from, the transactions you send, and your ledger address if you keep a ledger account, but never which notes are yours. That makes the light wallet quick to start, small on disk, and private.",
+   "t": "<strong>Die leichte Wallet fragt nicht.</strong> Sie betreibt einen kleinen eigenen Knoten, in der Wallet selbst. Sie startet beim jüngsten Anker der Treuhänder, lädt nur den neuesten Teil der Chain herunter und die Liste aller gültigen Scheine zum Stand dieses Ankers, und findet deine Scheine in ihrer eigenen Kopie. Vom öffentlichen Knoten nimmt sie nur Daten der Chain, für alle dieselben. Der öffentliche Knoten sieht also die Adresse, von der aus du dich verbindest, die Transaktionen, die du sendest, und deine Hauptbuch-Adresse, falls du ein Hauptbuch-Konto führst, aber nie, welche Scheine dir gehören. Deshalb startet die leichte Wallet schnell, braucht wenig Speicherplatz und schützt deine Privatsphäre."
+  },
+  {
+   "id": 34,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "<strong>A full node of your own</strong> asks nobody for anything, but it has to download and check the whole chain first: an hour or more on a first run, and gigabytes of disk that keep growing. It is the way to mine, or to keep a ledger account nobody sees.",
+   "t": "<strong>Ein eigener vollständiger Knoten</strong> fragt niemanden nach irgendetwas, muss aber zuerst die ganze Chain herunterladen und prüfen: beim ersten Start eine Stunde oder länger, und Gigabytes an Speicherplatz, die immer mehr werden. Er ist der Weg zum Schürfen, oder um ein Hauptbuch-Konto zu führen, das niemand sieht."
+  },
+  {
+   "id": 35,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "If a public node is too old to serve the light wallet, the wallet asks it the old way and tells you so. Only then can the operator see which notes you asked about.",
+   "t": "Ist ein öffentlicher Knoten zu alt für die leichte Wallet, fragt die Wallet ihn auf die alte Art und sagt dir das. Nur dann kann der Betreiber sehen, nach welchen Scheinen du gefragt hast."
+  },
+  {
+   "id": 36,
+   "kind": "block",
+   "where": "summary in #node-cost",
+   "en": "How much disk and time does running my own node take?",
+   "t": "Wie viel Speicherplatz und Zeit braucht ein eigener Knoten?"
+  },
+  {
+   "id": 37,
+   "kind": "block",
+   "where": "p in #node-cost",
+   "en": "Several gigabytes, growing as the chain does, and the first run has to download and verify the chain before your balance is accurate. You can keep using the wallet while it catches up; figures will be incomplete until it has.",
+   "t": "Mehrere Gigabyte, die mit der Chain wachsen, und beim ersten Start muss er die Chain herunterladen und prüfen, bevor dein Guthaben stimmt. Du kannst die Wallet weiter benutzen, während er aufholt; die Zahlen bleiben unvollständig, bis er so weit ist."
+  },
+  {
+   "id": 38,
+   "kind": "block",
+   "where": "p in #node-cost",
+   "en": "It lives beside your wallet files, so deleting your Marigold directory removes both — you will not be left with gigabytes you cannot account for.",
+   "t": "Er liegt neben deinen Wallet-Dateien, also entfernt das Löschen deines Marigold-Ordners beides — es bleiben keine Gigabytes zurück, von denen du nicht weißt, woher sie kommen."
+  },
+  {
+   "id": 39,
+   "kind": "block",
+   "where": "h2",
+   "en": "Notes and money",
+   "t": "Scheine und Geld"
+  },
+  {
+   "id": 40,
+   "kind": "block",
+   "where": "summary in #what-is-a-note",
+   "en": "What is a note, exactly?",
+   "t": "Was genau ist ein Schein?"
+  },
+  {
+   "id": 41,
+   "kind": "block",
+   "where": "p in #what-is-a-note",
+   "en": "A key that is worth a fixed amount. Not a balance in an account — an object you hold, like a banknote. Holding the key <em>is</em> owning the money, and handing the key over <em>is</em> paying someone. There is no sender, no receiver and no account anywhere in it.",
+   "t": "Ein Schlüssel, der einen festen Betrag wert ist. Kein Guthaben auf einem Konto — ein Gegenstand, den du hast, wie ein Geldschein. Den Schlüssel zu haben <em>heißt</em>, das Geld zu besitzen, und den Schlüssel weiterzugeben <em>heißt</em>, jemanden zu bezahlen. Darin gibt es keinen Absender, keinen Empfänger und nirgends ein Konto."
+  },
+  {
+   "id": 42,
+   "kind": "block",
+   "where": "p in #what-is-a-note",
+   "en": "Notes come in fixed sizes — 0.01, 0.1, 1, 10, 100 and up — so one 10 MAGLD note looks exactly like every other 10 MAGLD note.",
+   "t": "Scheine gibt es in festen Größen — 0,01, 0,1, 1, 10, 100 und mehr —, deshalb sieht ein 10-MAGLD-Schein genauso aus wie jeder andere 10-MAGLD-Schein."
+  },
+  {
+   "id": 43,
+   "kind": "block",
+   "where": "summary in #why-serial-numbers",
+   "en": "Why do notes have serial numbers?",
+   "t": "Warum haben Scheine Seriennummern?"
+  },
+  {
+   "id": 44,
+   "kind": "block",
+   "where": "p in #why-serial-numbers",
+   "en": "A note is a value, a key, and a serial number. The key says who may spend it. The serial says <em>which</em> note it is — and something has to, because one key can hold several notes of the same size, like several ten-dollar bills in the same pocket. Without a serial the system could not tell them apart, could not prove that <em>this</em> note still exists when someone hands it to you, and could not stop a used payment from being replayed against a new note on the same key.",
+   "t": "Ein Schein ist ein Wert, ein Schlüssel und eine Seriennummer. Der Schlüssel sagt, wer ihn ausgeben darf. Die Seriennummer sagt, <em>welcher</em> Schein es ist — und irgendetwas muss das sagen, denn unter einem Schlüssel können mehrere Scheine derselben Größe liegen, wie mehrere Zehn-Euro-Scheine in derselben Tasche. Ohne Seriennummer könnte das System sie nicht auseinanderhalten, nicht beweisen, dass <em>dieser</em> Schein noch existiert, wenn ihn dir jemand gibt, und nicht verhindern, dass eine schon benutzte Zahlung gegen einen neuen Schein unter demselben Schlüssel noch einmal eingespielt wird."
+  },
+  {
+   "id": 45,
+   "kind": "block",
+   "where": "p in #why-serial-numbers",
+   "en": "The serial is not a number anyone hands out. It is computed from the transaction that created the note, the way a receipt number comes from the till, so there is no counter and no register of serials anywhere. And it does not follow the money: every payment retires the old serial and gives the new note a fresh one, so a note's serial says nothing about where it has been. It is the name of the note for as long as that note exists, and nothing more.",
+   "t": "Die Seriennummer vergibt niemand. Sie wird aus der Transaktion berechnet, die den Schein erzeugt hat, so wie eine Bonnummer aus der Kasse kommt; es gibt also keinen Zähler und nirgends ein Verzeichnis der Seriennummern. Und sie folgt nicht dem Geld: Jede Zahlung zieht die alte Seriennummer aus dem Verkehr und gibt dem neuen Schein eine frische, sodass die Seriennummer eines Scheins nichts darüber verrät, wo er schon war. Sie ist der Name des Scheins, solange es ihn gibt, und mehr nicht."
+  },
+  {
+   "id": 46,
+   "kind": "block",
+   "where": "summary in #lost-notes",
+   "en": "What happens if I lose my notes?",
+   "t": "Was passiert, wenn ich meine Scheine verliere?"
+  },
+  {
+   "id": 47,
+   "kind": "block",
+   "where": "p in #lost-notes",
+   "en": "They are gone. This is the part of bearer money that has no soft edge: there is no recovery, no support line, no way to reverse it, exactly as with a banknote you drop in the street.",
+   "t": "Dann sind sie weg. Das ist die Seite von Geld als Inhaberpapier, die nicht abgefedert ist: keine Wiederherstellung, keine Hotline, kein Rückgängigmachen — genau wie bei einem Geldschein, der dir auf der Straße aus der Tasche fällt."
+  },
+  {
+   "id": 48,
+   "kind": "block",
+   "where": "p in #lost-notes",
+   "en": "So keep a backup — the wallet can keep one for you, see the answers below — and please read them rather than assuming it works the way other wallets do. It does not.",
+   "t": "Mach also ein Backup — die Wallet kann eins für dich führen, siehe die Antworten weiter unten — und lies sie bitte, statt anzunehmen, es funktioniere wie bei anderen Wallets. Das tut es nicht."
+  },
+  {
+   "id": 49,
+   "kind": "block",
+   "where": "summary in #words-are-not-a-backup",
+   "en": "Are the 24 recovery words a backup of my money?",
+   "t": "Sind die 24 Wiederherstellungswörter ein Backup meines Geldes?"
+  },
+  {
+   "id": 50,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "<strong>No — and this is something you really must understand about Marigold.</strong>",
+   "t": "<strong>Nein — und das musst du über Marigold wirklich verstehen.</strong>"
+  },
+  {
+   "id": 51,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "In most crypto wallets a recovery phrase <em>is</em> the money: type the words into a new device and every coin reappears, because the coins are entries on a ledger and the phrase derives the keys that claim them.",
+   "t": "In den meisten Krypto-Wallets <em>ist</em> eine Wiederherstellungsphrase das Geld: Tipp die Wörter in ein neues Gerät, und jeder Coin ist wieder da, weil die Coins Einträge in einem Hauptbuch sind und aus der Phrase die Schlüssel abgeleitet werden, mit denen man sie beansprucht."
+  },
+  {
+   "id": 52,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "Marigold does not work like that. Every note is its own independent secret. Nothing derives them, because if anything could, they would not be bearer instruments. The notes are <strong>files</strong> in your wallet. The words unlock those files — they are not a copy of them.",
+   "t": "Marigold funktioniert nicht so. Jeder Schein ist sein eigenes, unabhängiges Geheimnis. Nichts leitet sie ab, denn könnte irgendetwas das, wären sie keine Inhaberpapiere. Die Scheine sind <strong>Dateien</strong> in deiner Wallet. Die Wörter schließen diese Dateien auf — sie sind keine Kopie davon."
+  },
+  {
+   "id": 53,
+   "kind": "block",
+   "where": "th in #words-are-not-a-backup",
+   "en": "What you have",
+   "t": "Was du hast"
+  },
+  {
+   "id": 54,
+   "kind": "block",
+   "where": "th in #words-are-not-a-backup",
+   "en": "What you can recover",
+   "t": "Was du wiederherstellen kannst"
+  },
+  {
+   "id": 55,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "A backup + the 24 words",
+   "t": "Ein Backup + die 24 Wörter"
+  },
+  {
+   "id": 56,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "Everything",
+   "t": "Alles"
+  },
+  {
+   "id": 57,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "A backup + your wallet password",
+   "t": "Ein Backup + dein Wallet-Passwort"
+  },
+  {
+   "id": 58,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "<strong>Nothing.</strong> A backup never opens with the password (see the next answer)",
+   "t": "<strong>Nichts.</strong> Ein Backup lässt sich nie mit dem Passwort öffnen (siehe die nächste Antwort)"
+  },
+  {
+   "id": 59,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "The 24 words alone",
+   "t": "Nur die 24 Wörter"
+  },
+  {
+   "id": 60,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "<strong>Nothing.</strong> A key to notes that are not there",
+   "t": "<strong>Nichts.</strong> Ein Schlüssel zu Scheinen, die nicht da sind"
+  },
+  {
+   "id": 61,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "A backup alone, no words",
+   "t": "Nur ein Backup, keine Wörter"
+  },
+  {
+   "id": 62,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "<strong>Nothing.</strong> Files nothing opens",
+   "t": "<strong>Nichts.</strong> Dateien, die nichts öffnet"
+  },
+  {
+   "id": 63,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "So you need <strong>both</strong>, and they should not share a fate. Keep a copy of the wallet's files somewhere the original disk failing will not take with it, and keep the words somewhere separate — a fire that reaches one should not reach the other.",
+   "t": "Du brauchst also <strong>beides</strong>, und beides sollte nicht dasselbe Schicksal teilen. Bewahr eine Kopie der Wallet-Dateien dort auf, wo sie nicht mit verloren geht, wenn die ursprüngliche Festplatte ausfällt, und die Wörter an einem getrennten Ort — ein Feuer, das das eine erreicht, sollte das andere nicht erreichen."
+  },
+  {
+   "id": 64,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "In the wallet, <code>backup</code> writes the encrypted backup to a file and <code>telegram backup</code> has the wallet keep one current in your Telegram chat by itself. Both cover every wallet on your computer, each sealed with its own 24 words. Restoring takes the backup and the words: <code>wallet restore &lt;file&gt;</code> or <code>telegram restore</code>, then the 24 words of each wallet you want back at the prompt.",
+   "t": "In der Wallet schreibt <code>backup</code> das verschlüsselte Backup in eine Datei, und mit <code>telegram backup</code> hält die Wallet von selbst eines in deinem Telegram-Chat aktuell. Beide umfassen jede Wallet auf deinem Rechner, jede mit ihren eigenen 24 Wörtern verschlossen. Zum Wiederherstellen brauchst du das Backup und die Wörter: <code>wallet restore &lt;file&gt;</code> oder <code>telegram restore</code>, dann bei der Abfrage die 24 Wörter jeder Wallet, die du zurückhaben willst."
+  },
+  {
+   "id": 65,
+   "kind": "block",
+   "where": "summary in #backup-words-not-password",
+   "en": "Why does a backup open with the 24 words and not with my password?",
+   "t": "Warum öffnet sich ein Backup mit den 24 Wörtern und nicht mit meinem Passwort?"
+  },
+  {
+   "id": 66,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "Because a backup lives on servers you do not control — Telegram, a cloud drive, a USB stick in a drawer — where whoever holds a copy can attack it offline, at leisure, for as long as they like.",
+   "t": "Weil ein Backup auf Servern liegt, die du nicht kontrollierst — Telegram, ein Cloud-Speicher, ein USB-Stick in einer Schublade —, wo jeder, der eine Kopie hat, sie offline angreifen kann, in aller Ruhe, so lange er will."
+  },
+  {
+   "id": 67,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "Your wallet password is something you type every day and chose to be able to remember. That makes it, by construction, not random, and a not-random secret is what an unhurried attacker brute-forces. The 24 words are 256 bits that nobody chose; they cannot be guessed. So every backup the wallet makes — the file from <code>backup</code> and the copies it posts to Telegram — is sealed to a key derived from the words, and the password never opens one. Since October 2026 a backup holds every wallet on the computer, and each wallet's part is sealed to a public key its own words name, so each part opens with its own words alone — never with another wallet's.",
+   "t": "Dein Wallet-Passwort tippst du jeden Tag, und du hast es so gewählt, dass du es dir merken kannst. Damit ist es von vornherein nicht zufällig, und ein nicht zufälliges Geheimnis ist genau das, was ein Angreifer ohne Zeitdruck durch Ausprobieren knackt. Die 24 Wörter sind 256 Bit, die niemand gewählt hat; sie lassen sich nicht erraten. Deshalb ist jedes Backup, das die Wallet anlegt — die Datei von <code>backup</code> und die Kopien, die sie an Telegram schickt —, mit einem Schlüssel verschlossen, der aus den Wörtern abgeleitet ist, und das Passwort öffnet nie eines. Seit Oktober 2026 enthält ein Backup jede Wallet auf dem Rechner, und der Teil jeder Wallet ist mit einem öffentlichen Schlüssel verschlossen, den ihre eigenen Wörter bestimmen, sodass sich jeder Teil allein mit seinen eigenen Wörtern öffnet — nie mit denen einer anderen Wallet."
+  },
+  {
+   "id": 68,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "That is why the wallet shows you the words when it is created, explains them, and asks you for two of them by number before it lets you go on. Write them on paper and keep it somewhere a fire that reaches your computer will not reach, or keep them in your password manager — the wallet prints them so they copy clean. Never as a screenshot or a photo: those end up in a photo library and its cloud backup, unencrypted, often on every device in the family.",
+   "t": "Deshalb zeigt dir die Wallet die Wörter, wenn sie angelegt wird, erklärt sie und fragt dich nach zweien davon, mit ihrer Nummer, bevor sie dich weitermachen lässt. Schreib sie auf Papier und bewahr es dort auf, wohin ein Feuer, das deinen Rechner erreicht, nicht kommt, oder leg sie in deinem Passwort-Manager ab — die Wallet gibt sie so aus, dass sie sich sauber kopieren lassen. Niemals als Screenshot oder Foto: Die landen in einer Fotomediathek und deren Cloud-Backup, unverschlüsselt, oft auf jedem Gerät der Familie."
+  },
+  {
+   "id": 69,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "The automatic backup, plainly: after you run <code>telegram backup</code> once, the wallet posts an encrypted copy of every wallet on the computer into your bot's chat and keeps it current while it is open — a full copy every day, the changes within minutes of a payment, silently, only the last two full copies kept in the chat. To restore on a new machine, run <code>telegram restore</code> there, forward the bot everything from the last dashed line in the chat to the end, and give the words of the wallet you want back; do it once per wallet.",
+   "t": "Das automatische Backup, ganz einfach erklärt: Nachdem du einmal <code>telegram backup</code> ausgeführt hast, schickt die Wallet eine verschlüsselte Kopie jeder Wallet auf dem Rechner in den Chat deines Bots und hält sie aktuell, solange sie geöffnet ist — jeden Tag eine vollständige Kopie, die Änderungen wenige Minuten nach einer Zahlung, still, nur die letzten beiden vollständigen Kopien bleiben im Chat. Zum Wiederherstellen auf einem neuen Rechner führst du dort <code>telegram restore</code> aus, leitest dem Bot alles ab der letzten gestrichelten Linie im Chat bis zum Ende weiter und gibst die Wörter der Wallet ein, die du zurückhaben willst; einmal pro Wallet."
+  },
+  {
+   "id": 70,
+   "kind": "block",
+   "where": "summary in #forgot-password",
+   "en": "I forgot my wallet password. Is my money gone?",
+   "t": "Ich habe mein Wallet-Passwort vergessen. Ist mein Geld weg?"
+  },
+  {
+   "id": 71,
+   "kind": "block",
+   "where": "p in #forgot-password",
+   "en": "No. Your money is sealed with your 24 words; the password only guards the wallet on this computer. Close the wallet and type <code>wallet password reset &lt;name&gt;</code> in the terminal wallet. It asks for the 24 words, checks them against the wallet, asks for a new password, and leaves your notes exactly as they were. The old keys file stays beside the wallet in case the old password comes back to you.",
+   "t": "Nein. Dein Geld ist mit deinen 24 Wörtern verschlossen; das Passwort schützt nur die Wallet auf diesem Rechner. Schließ die Wallet und tippe <code>wallet password reset &lt;name&gt;</code> in der Terminal-Wallet. Sie fragt nach den 24 Wörtern, prüft sie gegen die Wallet, fragt nach einem neuen Passwort und lässt deine Scheine genau so, wie sie waren. Die alte Schlüsseldatei bleibt neben der Wallet liegen, falls dir das alte Passwort wieder einfällt."
+  },
+  {
+   "id": 72,
+   "kind": "block",
+   "where": "p in #forgot-password",
+   "en": "To change a password you still know, open the wallet and type <code>wallet password</code>. Backups are never affected either way: they are sealed with the words, not the password.",
+   "t": "Um ein Passwort zu ändern, das du noch weißt, öffne die Wallet und tippe <code>wallet password</code>. Backups sind so oder so nie betroffen: Sie sind mit den Wörtern verschlossen, nicht mit dem Passwort."
+  },
+  {
+   "id": 73,
+   "kind": "block",
+   "where": "summary in #backup-covers-every-wallet",
+   "en": "Does the backup cover all my wallets, or only the one that is open?",
+   "t": "Umfasst das Backup alle meine Wallets oder nur die geöffnete?"
+  },
+  {
+   "id": 74,
+   "kind": "block",
+   "where": "p in #backup-covers-every-wallet",
+   "en": "All of them, since October 2026. A wallet you put aside and never open is exactly the one a dead disk would take for good, so whichever wallet is open backs up every wallet in the folder: its own files and the others'.",
+   "t": "Alle, seit Oktober 2026. Eine Wallet, die du beiseitegelegt hast und nie öffnest, ist genau die, die eine kaputte Festplatte für immer mitnehmen würde. Deshalb sichert jede geöffnete Wallet alle Wallets im Ordner: ihre eigenen Dateien und die der anderen."
+  },
+  {
+   "id": 75,
+   "kind": "block",
+   "where": "p in #backup-covers-every-wallet",
+   "en": "Each wallet's part is sealed to a public key that its own 24 words name; the matching private key is never written anywhere, and the public one sits beside the wallet as <code>backup.pub</code>. That is what lets a closed wallet be backed up without its words or its password being around, and it keeps the promise that a wallet's words open that wallet and no other. The backup names its wallets in the clear, so the restore can ask for the right words; what is inside stays sealed.",
+   "t": "Der Teil jeder Wallet ist mit einem öffentlichen Schlüssel verschlossen, den ihre eigenen 24 Wörter bestimmen; der passende private Schlüssel wird nirgends gespeichert, und der öffentliche liegt als <code>backup.pub</code> neben der Wallet. Dadurch lässt sich eine geschlossene Wallet sichern, ohne dass ihre Wörter oder ihr Passwort zur Hand sind, und das Versprechen bleibt gültig, dass die Wörter einer Wallet genau diese Wallet öffnen und keine andere. Das Backup nennt die Namen seiner Wallets offen, damit die Wiederherstellung nach den richtigen Wörtern fragen kann; was darin steckt, bleibt verschlossen."
+  },
+  {
+   "id": 76,
+   "kind": "block",
+   "where": "p in #backup-covers-every-wallet",
+   "en": "A wallet made before this change has no such key until it is opened once with its password — the wallet says so — or until you type its 24 words once: at <code>open</code> the wallet lists the wallets still waiting, explains why, and asks (Enter skips one for now, <code>never</code> leaves it out; <code>telegram cover</code> asks again). The words are checked against one of that wallet's notes before anything is written. The desktop wallet has the same box on its Backup tab. <code>telegram</code> shows which wallets are covered and which are waiting.",
+   "t": "Eine Wallet, die vor dieser Änderung angelegt wurde, hat einen solchen Schlüssel erst, wenn sie einmal mit ihrem Passwort geöffnet wird — die Wallet sagt dir das — oder wenn du einmal ihre 24 Wörter eingibst: Bei <code>open</code> listet die Wallet die Wallets auf, die noch warten, erklärt, warum, und fragt (die Eingabetaste überspringt eine vorerst, <code>never</code> lässt sie weg; <code>telegram cover</code> fragt noch einmal). Die Wörter werden gegen einen Schein dieser Wallet geprüft, bevor irgendetwas geschrieben wird. Die Desktop-Wallet hat dasselbe Feld in ihrem Tab Backup. <code>telegram</code> zeigt, welche Wallets abgedeckt sind und welche noch warten."
+  },
+  {
+   "id": 77,
+   "kind": "block",
+   "where": "summary in #offline-payments",
+   "en": "Do I need to be online to pay? Do I need a wallet that is always on?",
+   "t": "Muss ich zum Bezahlen online sein? Brauche ich eine Wallet, die ständig online ist?"
+  },
+  {
+   "id": 78,
+   "kind": "block",
+   "where": "p in #offline-payments",
+   "en": "No, and no. Bitcoin can be kept offline as a QR code, but it cannot be spent that way: paying with it means broadcasting a transaction, so somebody has to be online, and a wallet that is never online cannot pay.",
+   "t": "Nein und nein. Bitcoin lässt sich offline als QR-Code aufbewahren, aber nicht so ausgeben: Damit zu bezahlen heißt, eine Transaktion zu senden, also muss jemand online sein, und eine Wallet, die nie online ist, kann nicht bezahlen."
+  },
+  {
+   "id": 79,
+   "kind": "block",
+   "where": "p in #offline-payments",
+   "en": "A Marigold note is the key itself. It can pass from hand to hand offline, exactly like a banknote — printed, texted, shown as a QR code — and the network is touched only when the new holder decides to swap the lock, which they can do whenever they next have a connection. Nothing about paying requires your wallet to be connected at that moment, or to be permanently online at all.",
+   "t": "Ein Marigold-Schein ist der Schlüssel selbst. Er kann offline von Hand zu Hand gehen, genau wie ein Geldschein — gedruckt, per Nachricht geschickt, als QR-Code gezeigt —, und das Netzwerk wird erst berührt, wenn der neue Besitzer beschließt, das Schloss auszutauschen, was er tun kann, sobald er das nächste Mal eine Verbindung hat. Nichts am Bezahlen verlangt, dass deine Wallet in diesem Moment verbunden ist oder überhaupt ständig online."
+  },
+  {
+   "id": 80,
+   "kind": "block",
+   "where": "summary in #notes-on-a-phone",
+   "en": "Can I keep notes on my phone as QR codes?",
+   "t": "Kann ich Scheine als QR-Codes auf meinem Handy aufbewahren?"
+  },
+  {
+   "id": 81,
+   "kind": "block",
+   "where": "p in #notes-on-a-phone",
+   "en": "Yes, and it is worth being clear about what that is. Marigold has no standalone phone app on purpose: the full wallet runs on a computer or a server you control. Your phone can still be used in two ways — as a remote control through Telegram, with the wallet open on a connected machine, or simply as a place to keep pictures of note QR codes, the way you keep banknotes in a wallet.",
+   "t": "Ja, und es lohnt sich, klar zu sagen, was das ist. Marigold hat mit Absicht keine eigene Handy-App: Die vollständige Wallet läuft auf einem Rechner oder Server, den du kontrollierst. Dein Handy lässt sich trotzdem auf zwei Arten nutzen — als Fernbedienung über Telegram, während die Wallet auf einem verbundenen Rechner geöffnet ist, oder einfach als Ort für Bilder von Schein-QR-Codes, so wie du Geldscheine in der Brieftasche aufbewahrst."
+  },
+  {
+   "id": 82,
+   "kind": "block",
+   "where": "p in #notes-on-a-phone",
+   "en": "A note is a key, and a QR code of that key <em>is</em> the money. Anyone who sees, copies or scans the picture can claim the note by putting their own lock on it. So treat those pictures exactly like cash: not in a shared album, not in a chat, not on a screen someone else can photograph.",
+   "t": "Ein Schein ist ein Schlüssel, und ein QR-Code dieses Schlüssels <em>ist</em> das Geld. Wer das Bild sieht, kopiert oder scannt, kann den Schein an sich nehmen, indem er sein eigenes Schloss davorhängt. Behandle solche Bilder also genau wie Bargeld: nicht in einem geteilten Album, nicht in einem Chat, nicht auf einem Bildschirm, den jemand anderes fotografieren kann."
+  },
+  {
+   "id": 83,
+   "kind": "block",
+   "where": "summary in #cost-to-pay",
+   "en": "What does it cost to pay someone?",
+   "t": "Was kostet es, jemanden zu bezahlen?"
+  },
+  {
+   "id": 84,
+   "kind": "block",
+   "where": "p in #cost-to-pay",
+   "en": "0.01 MAGLD — one hundredth of a coin — for any everyday payment, however much you are sending. The fee is a single small note handed over with the payment, so a coffee and a car cost the same to move. Only unusually large operations, bundling dozens of notes at once, step up to two or three hundredths.",
+   "t": "0,01 MAGLD — ein Hundertstel Coin — für jede alltägliche Zahlung, egal wie viel du schickst. Die Gebühr ist ein einzelner kleiner Schein, den du mit der Zahlung übergibst, deshalb kostet es dieselbe Gebühr, einen Kaffee oder ein Auto zu bezahlen. Nur ungewöhnlich große Operationen, die Dutzende Scheine auf einmal bündeln, steigen auf zwei oder drei Hundertstel."
+  },
+  {
+   "id": 85,
+   "kind": "block",
+   "where": "p in #cost-to-pay",
+   "en": "And when a hundredth of a coin stops being small change? The smallest note is 0.01 MAGLD and the fee is one such note. Should 1 MAGLD come to be worth more than about a dollar, the plan on record is to add a 0.001 note (or smaller) by a network upgrade and make the fee that new smallest note. Every existing note stays exactly as it is; the table of note sizes has room reserved for the new rung. The ladder does not start at a petal because every note size is a separate key to rotate on every payment — cash stops at the cent for the same reason.",
+   "t": "Und wenn ein Hundertstel Coin kein Kleingeld mehr ist? Der kleinste Schein ist 0,01 MAGLD, und die Gebühr ist ein solcher Schein. Sollte 1 MAGLD einmal mehr als etwa einen Dollar wert sein, sieht der festgehaltene Plan vor, per Netzwerk-Upgrade einen 0,001-Schein (oder einen kleineren) hinzuzufügen und die Gebühr zu diesem neuen kleinsten Schein zu machen. Jeder bestehende Schein bleibt genau, wie er ist; in der Tabelle der Scheingrößen ist Platz für die neue Stufe reserviert. Die Leiter beginnt nicht bei einem Blütenblatt, weil jede Scheingröße ein eigener Schlüssel ist, der bei jeder Zahlung ausgetauscht werden muss — beim Bargeld ist aus demselben Grund beim Cent Schluss."
+  },
+  {
+   "id": 86,
+   "kind": "block",
+   "where": "h2",
+   "en": "Your phone and your bot",
+   "t": "Dein Handy und dein Bot"
+  },
+  {
+   "id": 87,
+   "kind": "block",
+   "where": "summary in #make-the-bot",
+   "en": "How do I make the Telegram bot, step by step?",
+   "t": "Wie lege ich den Telegram-Bot an, Schritt für Schritt?"
+  },
+  {
+   "id": 88,
+   "kind": "block",
+   "where": "p in #make-the-bot",
+   "en": "Under ten minutes, once. You make a bot of your own in Telegram, hand its token to your wallet, and pair the two with a code. From then on your phone is a remote control for the wallet at home, and the bot's chat holds your backup. Nothing of ours is in between.",
+   "t": "Weniger als zehn Minuten, einmalig. Du legst in Telegram einen eigenen Bot an, gibst sein Token deiner Wallet und verbindest beide mit einem Code. Von da an ist dein Handy eine Fernbedienung für die Wallet zu Hause, und der Chat des Bots bewahrt dein Backup auf. Nichts von uns ist dazwischen."
+  },
+  {
+   "id": 89,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "<strong>Open Telegram</strong> on your phone (or the desktop app) and search for <code>BotFather</code>. Pick the one with the blue verified tick, <code>@BotFather</code>. Tap <em>Start</em>.",
+   "t": "<strong>Öffne Telegram</strong> auf deinem Handy (oder die Desktop-App) und suche nach <code>BotFather</code>. Nimm den mit dem blauen Verifizierungshaken, <code>@BotFather</code>. Tippe auf <em>Starten</em>."
+  },
+  {
+   "id": 90,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "Send it <code>/newbot</code>.",
+   "t": "Schick ihm <code>/newbot</code>."
+  },
+  {
+   "id": 91,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "It asks for a <strong>name</strong>: anything you like, this is what the chat is called. For example <code>Dom's Marigold</code>. Send it.",
+   "t": "Er fragt nach einem <strong>Namen</strong>: was du willst, so heißt dann der Chat. Zum Beispiel <code>Dom's Marigold</code>. Schick ihn ab."
+  },
+  {
+   "id": 92,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "It asks for a <strong>username</strong>: letters, digits and underscores, it must end in <code>bot</code>, and it has to be one nobody has taken. For example <code>dom_marigold_bot</code>. If BotFather says it is taken, try another. Send it.",
+   "t": "Er fragt nach einem <strong>Benutzernamen</strong>: Buchstaben, Ziffern und Unterstriche, er muss auf <code>bot</code> enden, und niemand darf ihn schon haben. Zum Beispiel <code>dom_marigold_bot</code>. Sagt BotFather, er sei vergeben, probier einen anderen. Schick ihn ab."
+  },
+  {
+   "id": 93,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "BotFather answers <em>Done! Congratulations on your new bot</em> and shows a <strong>token</strong>, a line like <code>8012345678:AAHx…</code>. Tap it to copy it. <strong>Treat the token like a password:</strong> whoever has it can talk to your wallet through the bot. Do not paste it in any chat.",
+   "t": "BotFather antwortet <em>Done! Congratulations on your new bot</em> und zeigt ein <strong>Token</strong>, eine Zeile wie <code>8012345678:AAHx…</code>. Tippe darauf, um es zu kopieren. <strong>Behandle das Token wie ein Passwort:</strong> Wer es hat, kann über den Bot mit deiner Wallet sprechen. Füg es in keinen Chat ein."
+  },
+  {
+   "id": 94,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "<strong>Give the token to your wallet.</strong> Terminal wallet: with the wallet open, type <code>telegram link</code> followed by a space and the token. Desktop wallet: Backup tab, paste the token into <em>Bot token</em>. Either way the wallet asks for a <strong>PIN</strong>: four digits or more, something you will type on the phone before the bot pays. It is not your wallet password. Type it twice.",
+   "t": "<strong>Gib das Token deiner Wallet.</strong> Terminal-Wallet: Tippe bei geöffneter Wallet <code>telegram link</code>, ein Leerzeichen und das Token. Desktop-Wallet: Füge im Tab Backup das Token in <em>Bot token</em> ein. In beiden Fällen fragt die Wallet nach einer <strong>PIN</strong>: vier oder mehr Ziffern, die du am Handy eintippst, bevor der Bot bezahlt. Sie ist nicht dein Wallet-Passwort. Tippe sie zweimal ein."
+  },
+  {
+   "id": 95,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "The wallet shows a line like <code>/start 482913</code>. <strong>Back in Telegram</strong>, open your new bot: tap the link BotFather showed (<code>t.me/dom_marigold_bot</code>) or search for its username. Tap <em>Start</em>, then send it that line, <code>/start 482913</code>, within fifteen minutes. The bot replies <em>Paired</em> and shows its keyboard: Balance, Pay, Request and the rest.",
+   "t": "Die Wallet zeigt eine Zeile wie <code>/start 482913</code>. <strong>Zurück in Telegram</strong> öffnest du deinen neuen Bot: Tippe auf den Link, den BotFather gezeigt hat (<code>t.me/dom_marigold_bot</code>), oder suche nach seinem Benutzernamen. Tippe auf <em>Starten</em> und schick ihm dann innerhalb von fünfzehn Minuten diese Zeile, <code>/start 482913</code>. Der Bot antwortet mit <em>Paired</em> (verbunden) und zeigt seine Tastatur: Balance, Pay, Request und den Rest."
+  },
+  {
+   "id": 96,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "<strong>Turn on two-step verification in Telegram</strong>: Settings → Privacy and Security → Two-Step Verification. That Telegram account can move money now, and Telegram accounts recover by SMS otherwise.",
+   "t": "<strong>Schalte in Telegram die zweistufige Bestätigung ein</strong>: Einstellungen → Privatsphäre und Sicherheit → Zweistufige Bestätigung. Dieses Telegram-Konto kann jetzt Geld bewegen, und sonst lassen sich Telegram-Konten per SMS wiederherstellen."
+  },
+  {
+   "id": 97,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "The wallet now asks, once, whether to <strong>back itself up automatically</strong> to the bot's chat — in the terminal at the next <code>open</code>, in the desktop wallet as a banner. Say yes. It posts an encrypted full copy and keeps it current by itself; it opens with your 24 words and nothing else.",
+   "t": "Die Wallet fragt jetzt einmalig, ob sie <strong>sich automatisch sichern</strong> soll, im Chat des Bots — im Terminal beim nächsten <code>open</code>, in der Desktop-Wallet als Banner. Sag ja. Sie schickt eine verschlüsselte vollständige Kopie und hält sie von selbst aktuell; sie öffnet sich mit deinen 24 Wörtern und mit nichts sonst."
+  },
+  {
+   "id": 98,
+   "kind": "block",
+   "where": "p in #make-the-bot",
+   "en": "Afterwards: <code>telegram</code> in the terminal shows where things stand — who the bot is paired with, the daily limit (<code>telegram limit &lt;amount&gt;</code> changes it), and the state of the backup. The bot answers as long as your wallet is running, in the terminal, in the desktop app, or as a service. If the token ever leaks, send BotFather <code>/revoke</code>, pick the bot, and <code>telegram link</code> again with the new token; the old one stops working at once.",
+   "t": "Danach: <code>telegram</code> im Terminal zeigt, wie die Dinge stehen — mit wem der Bot verbunden ist, das Tageslimit (<code>telegram limit &lt;amount&gt;</code> ändert es) und den Stand des Backups. Der Bot antwortet, solange deine Wallet läuft, im Terminal, in der Desktop-App oder als Dienst. Gerät das Token je in fremde Hände, schick BotFather <code>/revoke</code>, wähl den Bot und mach erneut <code>telegram link</code> mit dem neuen Token; das alte funktioniert sofort nicht mehr."
+  },
+  {
+   "id": 99,
+   "kind": "block",
+   "where": "summary in #one-bot-several-wallets",
+   "en": "Can one bot serve several wallets?",
+   "t": "Kann ein Bot mehrere Wallets bedienen?"
+  },
+  {
+   "id": 100,
+   "kind": "block",
+   "where": "p in #one-bot-several-wallets",
+   "en": "Yes, for wallets on the same computer, opened one at a time. Telegram allows twenty bots per account, so a bot per wallet would not scale; link each wallet to the same token with <code>telegram link</code> and the bot follows whichever wallet is open. Two wallets open at once with the same bot are told so and take turns: a bot has one listener.",
+   "t": "Ja, für Wallets auf demselben Rechner, die nacheinander geöffnet werden. Telegram erlaubt zwanzig Bots pro Konto, ein Bot pro Wallet würde also nicht weit reichen; verbinde jede Wallet mit <code>telegram link</code> mit demselben Token, und der Bot folgt der Wallet, die gerade geöffnet ist. Zwei gleichzeitig geöffnete Wallets mit demselben Bot bekommen das gesagt und wechseln sich ab: Ein Bot hat nur einen Zuhörer."
+  },
+  {
+   "id": 101,
+   "kind": "block",
+   "where": "p in #one-bot-several-wallets",
+   "en": "The backups need nothing more: every backup covers every wallet on the computer (see above), so whichever wallet is open keeps the one chat current for all of them. Answering is the one thing kept apart — a payment code in a chat should come from one wallet — so the bot's private chat answers for the wallet that paired first, and a second wallet is told, when it pairs, that the bot can answer it in a group of its own if you want that: make a group, add the bot, then <code>telegram home &lt;group id&gt;</code> in that wallet. The backups then go to that group too, with every wallet in them, and the restore stays \"forward everything from the last dashed line in this chat\". Make the bot an admin of the group and it can tidy old copies there at any age.",
+   "t": "Die Backups brauchen nichts weiter: Jedes Backup umfasst jede Wallet auf dem Rechner (siehe oben), also hält die gerade geöffnete Wallet den einen Chat für alle aktuell. Nur das Antworten bleibt getrennt — ein Zahlungscode in einem Chat sollte von einer einzigen Wallet kommen —, deshalb antwortet der private Chat des Bots für die Wallet, die sich zuerst verbunden hat, und einer zweiten Wallet wird beim Verbinden gesagt, dass der Bot ihr in einer eigenen Gruppe antworten kann, wenn du das willst: Leg eine Gruppe an, füg den Bot hinzu, dann <code>telegram home &lt;group id&gt;</code> in dieser Wallet. Die Backups gehen dann auch in diese Gruppe, mit jeder Wallet darin, und die Wiederherstellung bleibt „alles ab der letzten gestrichelten Linie in diesem Chat weiterleiten“. Mach den Bot zum Admin der Gruppe, dann kann er dort alte Kopien jeden Alters aufräumen."
+  }
+ ]
+}

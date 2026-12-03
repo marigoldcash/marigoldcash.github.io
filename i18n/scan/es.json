@@ -1,0 +1,90 @@
+{
+ "page": "scan",
+ "lang": "es",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold — scan",
+   "t": "Marigold — escanear"
+  },
+  {
+   "id": 2,
+   "kind": "block",
+   "where": "div.kicker",
+   "en": "Marigold",
+   "t": "Marigold"
+  },
+  {
+   "id": 3,
+   "kind": "block",
+   "where": "h1",
+   "en": "Scan a code",
+   "t": "Escanea un código"
+  },
+  {
+   "id": 4,
+   "kind": "block",
+   "where": "p",
+   "en": "Point the camera at a Marigold code. It goes straight to your wallet.",
+   "t": "Apunta la cámara a un código de Marigold. Va directo a tu monedero."
+  },
+  {
+   "id": 5,
+   "kind": "block",
+   "where": "button",
+   "en": "Open the camera",
+   "t": "Abrir la cámara"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p",
+   "en": "Or paste it:",
+   "t": "O pégalo:"
+  },
+  {
+   "id": 7,
+   "kind": "attr:placeholder",
+   "where": "placeholder on textarea",
+   "en": "marigoldpay:… / marigoldnote:… / marigoldreq:…",
+   "t": "marigoldpay:… / marigoldnote:… / marigoldreq:…"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "button.quiet",
+   "en": "Send to my wallet",
+   "t": "Enviar a mi monedero"
+  },
+  {
+   "id": 9,
+   "kind": "string:not_a_code",
+   "where": "script message not_a_code",
+   "en": "That is not a Marigold code.",
+   "t": "Eso no es un código de Marigold."
+  },
+  {
+   "id": 10,
+   "kind": "string:open_from_bot",
+   "where": "script message open_from_bot",
+   "en": "Open this from your wallet bot in Telegram; that is where the code goes.",
+   "t": "Abre esta página desde el bot de tu monedero en Telegram; es allí adonde va el código."
+  },
+  {
+   "id": 11,
+   "kind": "string:no_camera",
+   "where": "script message no_camera",
+   "en": "No camera here. Paste the code instead.",
+   "t": "Aquí no hay cámara. Pega el código."
+  },
+  {
+   "id": 12,
+   "kind": "string:scan_prompt",
+   "where": "script message scan_prompt",
+   "en": "A Marigold code",
+   "t": "Un código de Marigold"
+  }
+ ]
+}

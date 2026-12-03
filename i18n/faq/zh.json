@@ -1,0 +1,713 @@
+{
+ "page": "faq",
+ "lang": "zh",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold — Questions",
+   "t": "Marigold — 常见问题"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "Questions about Marigold: running your own node, what a node operator can see, and what bearer notes mean for you.",
+   "t": "关于 Marigold 的常见问题：运行你自己的节点、节点运营者能看到什么，以及不记名纸币对你意味着什么。"
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold — Questions",
+   "t": "Marigold — 常见问题"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Short answers, with the trade-offs stated rather than smoothed over.",
+   "t": "简短的回答，权衡取舍直说，不加粉饰。"
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "一张 Marigold 样钞：面额固定为 1、10、100 和 1,000 的数字现金"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "h2",
+   "en": "Connecting",
+   "t": "连接"
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "summary in #public-or-local",
+   "en": "Should I use the public node or run my own?",
+   "t": "我该用公共节点，还是自己运行一个？"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "Your wallet holds your notes. It still has to follow the network — whether a note is real, whether a payment landed. Since v2.85 it does that in a light way by default: it connects to a public computer for the chain, but keeps its own copy of the pool, the list of every live note, which it takes as of the trustees' latest anchor, checks against the trustees' signatures and the block's commitment, and follows block by block. Which notes are yours it looks up in that copy. The public computer is never asked.",
+   "t": "你的钱包保管着你的纸币。但它仍然得跟着网络走——一张纸币是不是真的，一笔付款到没到。从 v2.85 起，它默认用一种轻量的方式做到这一点：它连接一台公共计算机来获取链上数据，但自己保存一份纸币池的副本，也就是所有现存纸币的清单。这份清单以受托人最新的锚点为起点，用受托人的签名和该区块的承诺加以核对，然后逐个区块地跟进。哪些纸币是你的，它在这份副本里查找。公共计算机从来不会被问到。"
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "th in #public-or-local",
+   "en": "Public computer, light wallet",
+   "t": "公共计算机，轻钱包"
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "th in #public-or-local",
+   "en": "Your own node",
+   "t": "你自己的节点"
+  },
+  {
+   "id": 11,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Ready",
+   "t": "就绪"
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "In seconds",
+   "t": "几秒钟"
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "After it catches up, about an hour on a fast machine",
+   "t": "追上进度之后；在快的机器上大约一小时"
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Disk",
+   "t": "磁盘"
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "A few megabytes",
+   "t": "几 MB"
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Several gigabytes, and it grows",
+   "t": "几 GB，而且还会增长"
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Who sees your notes",
+   "t": "谁能看到你的纸币"
+  },
+  {
+   "id": 18,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Nobody",
+   "t": "没有人"
+  },
+  {
+   "id": 19,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Nobody",
+   "t": "没有人"
+  },
+  {
+   "id": 20,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Who sees your address",
+   "t": "谁能看到你的地址"
+  },
+  {
+   "id": 21,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Whoever runs the computer, if you keep a ledger account",
+   "t": "运营那台计算机的人，如果你有账本账户的话"
+  },
+  {
+   "id": 22,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Nobody",
+   "t": "没有人"
+  },
+  {
+   "id": 23,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Mining",
+   "t": "挖矿"
+  },
+  {
+   "id": 24,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "No",
+   "t": "不能"
+  },
+  {
+   "id": 25,
+   "kind": "block",
+   "where": "td in #public-or-local",
+   "en": "Yes",
+   "t": "能"
+  },
+  {
+   "id": 26,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "<strong>What a public computer can see.</strong> The chain records that a note was retired and a new one issued. It never records who did it, or that the two belong to the same person — that is the whole design. A wallet that asked a computer about <em>its own</em> notes would hand it that linkage, because the questions arrive together from one address; that is why the light wallet asks for the whole pool and looks locally. What the public computer still sees is the transactions you send through it, at the moment you send them, and your ledger address if you keep a ledger account. A public computer too old to serve the light wallet is asked the old way, and the wallet says so.",
+   "t": "<strong>公共计算机能看到什么。</strong>链上记录的是一张纸币被注销、一张新纸币被发行。它从不记录这是谁做的，也不记录这两张纸币属于同一个人——整个设计就在于此。一个向计算机询问<em>自己</em>纸币的钱包，会把这种关联交到对方手上，因为这些问题都从同一个地址一起到达；所以轻钱包要的是整个纸币池，然后在本地查找。公共计算机仍然能看到的，是你通过它发出的交易（在你发出的那一刻），以及你的账本地址（如果你有账本账户的话）。如果一台公共计算机太旧，无法为轻钱包服务，钱包会改用旧的方式询问它，并且会告诉你。"
+  },
+  {
+   "id": 27,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "<strong>What a node cannot do.</strong> It cannot spend your notes, see your keys, or stop you paying someone. Your money is not at risk either way. What is at stake is only whether a stranger can tell your notes apart from everyone else's.",
+   "t": "<strong>节点做不到什么。</strong>它花不了你的纸币，看不到你的钥匙，也拦不住你付钱给别人。不管哪种方式，你的钱都没有风险。真正关系到的，只是陌生人能不能把你的纸币和其他所有人的区分开来。"
+  },
+  {
+   "id": 28,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "<strong>A reasonable rule.</strong> The light wallet is the right choice for almost everyone. Run your own node when you want to mine, keep a ledger account nobody sees, or serve the network. In the wallet:",
+   "t": "<strong>一条合理的规则。</strong>轻钱包对几乎所有人都是正确的选择。当你想挖矿、想拥有一个谁也看不到的账本账户，或者想为网络出力时，就运行你自己的节点。在钱包里："
+  },
+  {
+   "id": 29,
+   "kind": "block",
+   "where": "p in #public-or-local",
+   "en": "When a wallet opens without a connection, and when you type <code>connect</code>, the wallet asks: <em>1</em>, a public computer while your own copy downloads, for privacy — the light wallet, the recommended choice; or <em>2</em>, your own copy without a public computer — a full node of your own, slow at first, the way to mine. The desktop app asks the same on its open screen. No separate program to install or supervise; the full node, when you want one, runs inside the wallet. You can switch whenever you like; the notes are yours either way.",
+   "t": "当钱包在没有连接的情况下打开，或者你输入 <code>connect</code> 时，钱包会问你：<em>1</em>，在你自己的副本下载期间使用一台公共计算机，以保护隐私——这就是轻钱包，推荐的选择；或者 <em>2</em>，只用你自己的副本，不用公共计算机——一个属于你自己的全节点，起初较慢，想挖矿就选它。桌面应用在打开时的界面上问的也是同样的问题。没有需要另外安装或照看的程序；需要全节点时，它就在钱包内部运行。你随时可以切换；不管哪种方式，纸币都是你的。"
+  },
+  {
+   "id": 30,
+   "kind": "block",
+   "where": "summary in #who-runs-public",
+   "en": "Who runs the public node?",
+   "t": "公共节点由谁运行？"
+  },
+  {
+   "id": 31,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "We do. It is the same machine that runs one of the network's seed nodes. What it can see depends on how your wallet uses it.",
+   "t": "我们。它和网络的一个种子节点在同一台机器上运行。它能看到什么，取决于你的钱包怎样使用它。"
+  },
+  {
+   "id": 32,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "<strong>A wallet that asks.</strong> A wallet that asks a public node about its own notes shows whoever runs that node which notes it asked about, and the address the questions came from. That is true of any public node, ours included. No node is neutral, and we would rather say so plainly.",
+   "t": "<strong>会询问的钱包。</strong>一个向公共节点询问自己纸币的钱包，会让运行那个节点的人看到它问了哪些纸币，以及这些问题是从哪个地址发来的。任何公共节点都是如此，我们的也不例外。没有哪个节点是中立的，我们宁愿把这一点直说。"
+  },
+  {
+   "id": 33,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "<strong>The light wallet does not ask.</strong> It runs a small node of its own, inside the wallet. It starts from the trustees' latest anchor, downloads only the newest part of the chain and the list of live notes as of that anchor, and finds your notes in its own copy. All it takes from the public node is chain data, the same for everyone. So the public node sees the address you connect from, the transactions you send, and your ledger address if you keep a ledger account, but never which notes are yours. That makes the light wallet quick to start, small on disk, and private.",
+   "t": "<strong>轻钱包不会询问。</strong>它在钱包内部运行一个属于自己的小节点。它以受托人最新的锚点为起点，只下载链上最新的一段，以及截至那个锚点的所有现存纸币的清单，然后在自己的副本里找出你的纸币。它从公共节点拿的只有链上数据，对每个人都一样。所以公共节点能看到的，是你连接时用的地址、你发出的交易，以及你的账本地址（如果你有账本账户的话），但永远看不到哪些纸币是你的。正因如此，轻钱包启动快、占用磁盘少，而且保护隐私。"
+  },
+  {
+   "id": 34,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "<strong>A full node of your own</strong> asks nobody for anything, but it has to download and check the whole chain first: an hour or more on a first run, and gigabytes of disk that keep growing. It is the way to mine, or to keep a ledger account nobody sees.",
+   "t": "<strong>你自己的全节点</strong>不向任何人询问任何东西，但它得先下载并核验整条链：第一次运行要一个小时甚至更久，还要占用几 GB 并且不断增长的磁盘空间。想挖矿，或者想拥有一个谁也看不到的账本账户，就用它。"
+  },
+  {
+   "id": 35,
+   "kind": "block",
+   "where": "p in #who-runs-public",
+   "en": "If a public node is too old to serve the light wallet, the wallet asks it the old way and tells you so. Only then can the operator see which notes you asked about.",
+   "t": "如果一个公共节点太旧，无法为轻钱包服务，钱包就会改用旧的方式询问它，并且会告诉你。只有在这种情况下，运营者才能看到你问了哪些纸币。"
+  },
+  {
+   "id": 36,
+   "kind": "block",
+   "where": "summary in #node-cost",
+   "en": "How much disk and time does running my own node take?",
+   "t": "运行自己的节点要占多少磁盘、花多少时间？"
+  },
+  {
+   "id": 37,
+   "kind": "block",
+   "where": "p in #node-cost",
+   "en": "Several gigabytes, growing as the chain does, and the first run has to download and verify the chain before your balance is accurate. You can keep using the wallet while it catches up; figures will be incomplete until it has.",
+   "t": "几 GB，并随着链的增长而增长；第一次运行时，它得先下载并验证整条链，你的余额才会准确。在它追赶进度期间，你可以照常使用钱包；在追上之前，显示的数字会不完整。"
+  },
+  {
+   "id": 38,
+   "kind": "block",
+   "where": "p in #node-cost",
+   "en": "It lives beside your wallet files, so deleting your Marigold directory removes both — you will not be left with gigabytes you cannot account for.",
+   "t": "它就放在你的钱包文件旁边，所以删掉 Marigold 目录会把两者一起删掉——不会给你留下几个 GB 来路不明的东西。"
+  },
+  {
+   "id": 39,
+   "kind": "block",
+   "where": "h2",
+   "en": "Notes and money",
+   "t": "纸币与钱"
+  },
+  {
+   "id": 40,
+   "kind": "block",
+   "where": "summary in #what-is-a-note",
+   "en": "What is a note, exactly?",
+   "t": "纸币到底是什么？"
+  },
+  {
+   "id": 41,
+   "kind": "block",
+   "where": "p in #what-is-a-note",
+   "en": "A key that is worth a fixed amount. Not a balance in an account — an object you hold, like a banknote. Holding the key <em>is</em> owning the money, and handing the key over <em>is</em> paying someone. There is no sender, no receiver and no account anywhere in it.",
+   "t": "一把值固定金额的钥匙。不是账户里的余额——而是一件你持有的东西，就像一张钞票。持有钥匙<em>就是</em>拥有这笔钱，把钥匙交出去<em>就是</em>付款。这里面没有付款方，没有收款方，也没有任何账户。"
+  },
+  {
+   "id": 42,
+   "kind": "block",
+   "where": "p in #what-is-a-note",
+   "en": "Notes come in fixed sizes — 0.01, 0.1, 1, 10, 100 and up — so one 10 MAGLD note looks exactly like every other 10 MAGLD note.",
+   "t": "纸币有固定的几种面额——0.01、0.1、1、10、100，以及更大的——所以一张 10 MAGLD 的纸币，看上去和其他每一张 10 MAGLD 的纸币完全一样。"
+  },
+  {
+   "id": 43,
+   "kind": "block",
+   "where": "summary in #why-serial-numbers",
+   "en": "Why do notes have serial numbers?",
+   "t": "纸币为什么有编号？"
+  },
+  {
+   "id": 44,
+   "kind": "block",
+   "where": "p in #why-serial-numbers",
+   "en": "A note is a value, a key, and a serial number. The key says who may spend it. The serial says <em>which</em> note it is — and something has to, because one key can hold several notes of the same size, like several ten-dollar bills in the same pocket. Without a serial the system could not tell them apart, could not prove that <em>this</em> note still exists when someone hands it to you, and could not stop a used payment from being replayed against a new note on the same key.",
+   "t": "一张纸币由一个面额、一把钥匙和一个编号组成。钥匙说明谁可以花它。编号说明它是<em>哪一张</em>纸币——这一点必须有东西来说明，因为一把钥匙可以持有好几张同样面额的纸币，就像同一个口袋里装着好几张十元钞票。没有编号，系统就分不清它们，就无法在有人把<em>这张</em>纸币交给你时证明它仍然存在，也就无法阻止一笔用过的付款被拿到同一把钥匙下的新纸币上重放。"
+  },
+  {
+   "id": 45,
+   "kind": "block",
+   "where": "p in #why-serial-numbers",
+   "en": "The serial is not a number anyone hands out. It is computed from the transaction that created the note, the way a receipt number comes from the till, so there is no counter and no register of serials anywhere. And it does not follow the money: every payment retires the old serial and gives the new note a fresh one, so a note's serial says nothing about where it has been. It is the name of the note for as long as that note exists, and nothing more.",
+   "t": "编号不是任何人发放的号码。它是由创建这张纸币的那笔交易计算出来的，就像收据号码来自收银机一样，所以任何地方都没有计数器，也没有编号登记册。而且它不跟着钱走：每一次付款都会注销旧编号，并给新纸币一个全新的编号，所以一张纸币的编号说明不了它去过哪里。它是这张纸币存在期间的名字，仅此而已。"
+  },
+  {
+   "id": 46,
+   "kind": "block",
+   "where": "summary in #lost-notes",
+   "en": "What happens if I lose my notes?",
+   "t": "如果我弄丢了纸币，会怎样？"
+  },
+  {
+   "id": 47,
+   "kind": "block",
+   "where": "p in #lost-notes",
+   "en": "They are gone. This is the part of bearer money that has no soft edge: there is no recovery, no support line, no way to reverse it, exactly as with a banknote you drop in the street.",
+   "t": "它们就没了。这是不记名货币里没有任何缓冲的那一面：没有找回的办法，没有客服热线，没法撤销，和你掉在街上的一张钞票一模一样。"
+  },
+  {
+   "id": 48,
+   "kind": "block",
+   "where": "p in #lost-notes",
+   "en": "So keep a backup — the wallet can keep one for you, see the answers below — and please read them rather than assuming it works the way other wallets do. It does not.",
+   "t": "所以要留一份备份——钱包可以替你保管一份，见后面的回答——并且请把那些回答读一读，而不是以为它和其他钱包的做法一样。它不一样。"
+  },
+  {
+   "id": 49,
+   "kind": "block",
+   "where": "summary in #words-are-not-a-backup",
+   "en": "Are the 24 recovery words a backup of my money?",
+   "t": "那 24 个恢复单词，是我的钱的备份吗？"
+  },
+  {
+   "id": 50,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "<strong>No — and this is something you really must understand about Marigold.</strong>",
+   "t": "<strong>不是——这是关于 Marigold 你真的必须弄明白的一件事。</strong>"
+  },
+  {
+   "id": 51,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "In most crypto wallets a recovery phrase <em>is</em> the money: type the words into a new device and every coin reappears, because the coins are entries on a ledger and the phrase derives the keys that claim them.",
+   "t": "在大多数加密钱包里，助记词<em>就是</em>钱：把这些单词输进一台新设备，每一枚币都会重新出现，因为币是账本上的条目，而助记词能推导出认领这些币的钥匙。"
+  },
+  {
+   "id": 52,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "Marigold does not work like that. Every note is its own independent secret. Nothing derives them, because if anything could, they would not be bearer instruments. The notes are <strong>files</strong> in your wallet. The words unlock those files — they are not a copy of them.",
+   "t": "Marigold 不是这样运作的。每一张纸币都是它自己独立的秘密。没有任何东西能推导出它们，因为如果能推导出来，它们就不是不记名票据了。纸币是你钱包里的<strong>文件</strong>。这些单词用来解锁那些文件——它们不是那些文件的副本。"
+  },
+  {
+   "id": 53,
+   "kind": "block",
+   "where": "th in #words-are-not-a-backup",
+   "en": "What you have",
+   "t": "你手上有什么"
+  },
+  {
+   "id": 54,
+   "kind": "block",
+   "where": "th in #words-are-not-a-backup",
+   "en": "What you can recover",
+   "t": "你能找回什么"
+  },
+  {
+   "id": 55,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "A backup + the 24 words",
+   "t": "一份备份 + 24 个单词"
+  },
+  {
+   "id": 56,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "Everything",
+   "t": "全部"
+  },
+  {
+   "id": 57,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "A backup + your wallet password",
+   "t": "一份备份 + 你的钱包密码"
+  },
+  {
+   "id": 58,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "<strong>Nothing.</strong> A backup never opens with the password (see the next answer)",
+   "t": "<strong>什么也找不回。</strong>备份从来不能用密码打开（见下一个回答）"
+  },
+  {
+   "id": 59,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "The 24 words alone",
+   "t": "只有 24 个单词"
+  },
+  {
+   "id": 60,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "<strong>Nothing.</strong> A key to notes that are not there",
+   "t": "<strong>什么也找不回。</strong>一把钥匙，对应的纸币却不在"
+  },
+  {
+   "id": 61,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "A backup alone, no words",
+   "t": "只有一份备份，没有单词"
+  },
+  {
+   "id": 62,
+   "kind": "block",
+   "where": "td in #words-are-not-a-backup",
+   "en": "<strong>Nothing.</strong> Files nothing opens",
+   "t": "<strong>什么也找不回。</strong>一堆什么都打不开的文件"
+  },
+  {
+   "id": 63,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "So you need <strong>both</strong>, and they should not share a fate. Keep a copy of the wallet's files somewhere the original disk failing will not take with it, and keep the words somewhere separate — a fire that reaches one should not reach the other.",
+   "t": "所以你需要<strong>两样都有</strong>，而且它们不应该同生共死。把钱包文件的副本放在一个即使原来的硬盘坏了也不会受牵连的地方，再把单词另外放一个地方——烧到其中一处的火，不该烧到另一处。"
+  },
+  {
+   "id": 64,
+   "kind": "block",
+   "where": "p in #words-are-not-a-backup",
+   "en": "In the wallet, <code>backup</code> writes the encrypted backup to a file and <code>telegram backup</code> has the wallet keep one current in your Telegram chat by itself. Both cover every wallet on your computer, each sealed with its own 24 words. Restoring takes the backup and the words: <code>wallet restore &lt;file&gt;</code> or <code>telegram restore</code>, then the 24 words of each wallet you want back at the prompt.",
+   "t": "在钱包里，<code>backup</code> 会把加密备份写成一个文件，<code>telegram backup</code> 则让钱包自己在你的 Telegram 聊天里保持一份最新的备份。两者都涵盖你电脑上的每一个钱包，每个钱包都用它自己的 24 个单词封存。恢复时需要备份和单词：<code>wallet restore &lt;file&gt;</code> 或 <code>telegram restore</code>，然后在提示处输入你想找回的每个钱包的 24 个单词。"
+  },
+  {
+   "id": 65,
+   "kind": "block",
+   "where": "summary in #backup-words-not-password",
+   "en": "Why does a backup open with the 24 words and not with my password?",
+   "t": "为什么备份要用 24 个单词打开，而不是用我的密码？"
+  },
+  {
+   "id": 66,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "Because a backup lives on servers you do not control — Telegram, a cloud drive, a USB stick in a drawer — where whoever holds a copy can attack it offline, at leisure, for as long as they like.",
+   "t": "因为备份放在你控制不了的地方——Telegram、云盘、抽屉里的一个 U 盘——任何拿到副本的人都可以离线地、慢条斯理地、想试多久就试多久地破解它。"
+  },
+  {
+   "id": 67,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "Your wallet password is something you type every day and chose to be able to remember. That makes it, by construction, not random, and a not-random secret is what an unhurried attacker brute-forces. The 24 words are 256 bits that nobody chose; they cannot be guessed. So every backup the wallet makes — the file from <code>backup</code> and the copies it posts to Telegram — is sealed to a key derived from the words, and the password never opens one. Since October 2026 a backup holds every wallet on the computer, and each wallet's part is sealed to a public key its own words name, so each part opens with its own words alone — never with another wallet's.",
+   "t": "你的钱包密码是你每天都在敲、特意选得好记的东西。这就决定了它天生不是随机的，而不随机的秘密，正是一个不慌不忙的攻击者可以暴力破解的。24 个单词是没有任何人挑选过的 256 位随机数；它们是猜不出来的。所以钱包做的每一份备份——<code>backup</code> 生成的文件，以及它发到 Telegram 的副本——都用一把从这些单词推导出的钥匙封存，密码永远打不开它们。自 2026 年 10 月起，一份备份包含电脑上的每一个钱包，每个钱包的那一部分都用它自己的单词所对应的公钥封存，所以每一部分只用它自己的单词就能打开——绝不能用另一个钱包的单词打开。"
+  },
+  {
+   "id": 68,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "That is why the wallet shows you the words when it is created, explains them, and asks you for two of them by number before it lets you go on. Write them on paper and keep it somewhere a fire that reaches your computer will not reach, or keep them in your password manager — the wallet prints them so they copy clean. Never as a screenshot or a photo: those end up in a photo library and its cloud backup, unencrypted, often on every device in the family.",
+   "t": "这就是为什么钱包在创建时会把单词显示给你、解释它们，并在让你继续之前按序号抽问其中两个。把它们写在纸上，放在一个烧到你电脑的火烧不到的地方，或者存进你的密码管理器——钱包以纯文本显示它们，复制时干干净净。千万不要截图或拍照：这些图片最后会进入相册和它的云备份，没有加密，往往还会同步到家里的每一台设备上。"
+  },
+  {
+   "id": 69,
+   "kind": "block",
+   "where": "p in #backup-words-not-password",
+   "en": "The automatic backup, plainly: after you run <code>telegram backup</code> once, the wallet posts an encrypted copy of every wallet on the computer into your bot's chat and keeps it current while it is open — a full copy every day, the changes within minutes of a payment, silently, only the last two full copies kept in the chat. To restore on a new machine, run <code>telegram restore</code> there, forward the bot everything from the last dashed line in the chat to the end, and give the words of the wallet you want back; do it once per wallet.",
+   "t": "自动备份，说白了是这样：你运行一次 <code>telegram backup</code> 之后，钱包就会把电脑上每一个钱包的加密副本发到你的机器人的聊天里，并在钱包打开期间保持最新——每天一份完整副本，每次付款后几分钟内补上变动，静悄悄的，聊天里只保留最近两份完整副本。要在新机器上恢复，就在那台机器上运行 <code>telegram restore</code>，把聊天里从最后一条虚线到末尾的所有消息转发给机器人，再输入你想找回的那个钱包的单词；每个钱包做一次。"
+  },
+  {
+   "id": 70,
+   "kind": "block",
+   "where": "summary in #forgot-password",
+   "en": "I forgot my wallet password. Is my money gone?",
+   "t": "我忘了钱包密码。我的钱没了吗？"
+  },
+  {
+   "id": 71,
+   "kind": "block",
+   "where": "p in #forgot-password",
+   "en": "No. Your money is sealed with your 24 words; the password only guards the wallet on this computer. Close the wallet and type <code>wallet password reset &lt;name&gt;</code> in the terminal wallet. It asks for the 24 words, checks them against the wallet, asks for a new password, and leaves your notes exactly as they were. The old keys file stays beside the wallet in case the old password comes back to you.",
+   "t": "没有。你的钱是用你的 24 个单词封存的；密码只守护这台电脑上的钱包。关闭钱包，在终端钱包里输入 <code>wallet password reset &lt;name&gt;</code>。它会要你输入 24 个单词，拿它们和钱包核对，再要你设一个新密码，你的纸币则原封不动。旧的密钥文件会留在钱包旁边，以防你又想起了旧密码。"
+  },
+  {
+   "id": 72,
+   "kind": "block",
+   "where": "p in #forgot-password",
+   "en": "To change a password you still know, open the wallet and type <code>wallet password</code>. Backups are never affected either way: they are sealed with the words, not the password.",
+   "t": "要修改一个你还记得的密码，打开钱包，输入 <code>wallet password</code>。无论哪种情况，备份都不受影响：它们是用单词封存的，不是用密码。"
+  },
+  {
+   "id": 73,
+   "kind": "block",
+   "where": "summary in #backup-covers-every-wallet",
+   "en": "Does the backup cover all my wallets, or only the one that is open?",
+   "t": "备份涵盖我所有的钱包，还是只涵盖打开的那个？"
+  },
+  {
+   "id": 74,
+   "kind": "block",
+   "where": "p in #backup-covers-every-wallet",
+   "en": "All of them, since October 2026. A wallet you put aside and never open is exactly the one a dead disk would take for good, so whichever wallet is open backs up every wallet in the folder: its own files and the others'.",
+   "t": "自 2026 年 10 月起，涵盖所有钱包。一个你搁在一边、从不打开的钱包，恰恰是硬盘一坏就会永远丢失的那个，所以无论打开的是哪个钱包，它都会备份文件夹里的每一个钱包：它自己的文件，以及其他钱包的文件。"
+  },
+  {
+   "id": 75,
+   "kind": "block",
+   "where": "p in #backup-covers-every-wallet",
+   "en": "Each wallet's part is sealed to a public key that its own 24 words name; the matching private key is never written anywhere, and the public one sits beside the wallet as <code>backup.pub</code>. That is what lets a closed wallet be backed up without its words or its password being around, and it keeps the promise that a wallet's words open that wallet and no other. The backup names its wallets in the clear, so the restore can ask for the right words; what is inside stays sealed.",
+   "t": "每个钱包的那一部分，都用它自己的 24 个单词所对应的公钥封存；配对的私钥从不写到任何地方，而公钥以 <code>backup.pub</code> 的形式放在钱包旁边。正因如此，一个关着的钱包也能在它的单词和密码都不在场的情况下被备份，同时也守住了这个承诺：一个钱包的单词只打开这个钱包，不打开别的。备份以明文列出它包含哪些钱包，好让恢复时能要你输入正确的单词；里面的内容依然是封存的。"
+  },
+  {
+   "id": 76,
+   "kind": "block",
+   "where": "p in #backup-covers-every-wallet",
+   "en": "A wallet made before this change has no such key until it is opened once with its password — the wallet says so — or until you type its 24 words once: at <code>open</code> the wallet lists the wallets still waiting, explains why, and asks (Enter skips one for now, <code>never</code> leaves it out; <code>telegram cover</code> asks again). The words are checked against one of that wallet's notes before anything is written. The desktop wallet has the same box on its Backup tab. <code>telegram</code> shows which wallets are covered and which are waiting.",
+   "t": "在这项改动之前创建的钱包，没有这样的钥匙，直到用它的密码打开一次——钱包会提醒你——或者直到你输入一次它的 24 个单词：在 <code>open</code> 时，钱包会列出仍在等待的钱包，解释原因，并询问你（按回车键暂时跳过一个，输入 <code>never</code> 则把它排除在外；<code>telegram cover</code> 会再问一次）。在写入任何东西之前，这些单词会先和那个钱包里的一张纸币核对。桌面钱包在它的 Backup（备份）标签页上有同样的输入框。<code>telegram</code> 会显示哪些钱包已涵盖，哪些还在等待。"
+  },
+  {
+   "id": 77,
+   "kind": "block",
+   "where": "summary in #offline-payments",
+   "en": "Do I need to be online to pay? Do I need a wallet that is always on?",
+   "t": "付款需要联网吗？需要一个一直开着的钱包吗？"
+  },
+  {
+   "id": 78,
+   "kind": "block",
+   "where": "p in #offline-payments",
+   "en": "No, and no. Bitcoin can be kept offline as a QR code, but it cannot be spent that way: paying with it means broadcasting a transaction, so somebody has to be online, and a wallet that is never online cannot pay.",
+   "t": "不需要，也不需要。比特币可以离线保存为一个 QR 码，却没法离线花掉：用它付款就是要广播一笔交易，所以总得有人在线，一个从不上线的钱包是付不了款的。"
+  },
+  {
+   "id": 79,
+   "kind": "block",
+   "where": "p in #offline-payments",
+   "en": "A Marigold note is the key itself. It can pass from hand to hand offline, exactly like a banknote — printed, texted, shown as a QR code — and the network is touched only when the new holder decides to swap the lock, which they can do whenever they next have a connection. Nothing about paying requires your wallet to be connected at that moment, or to be permanently online at all.",
+   "t": "一张 Marigold 纸币本身就是钥匙。它可以离线地在人与人之间传递，和一张钞票一模一样——打印出来、用短信发出去、显示成一个 QR 码——只有当新的持有人决定换锁时，才会碰到网络，而他们可以等下次有网络时再换。付款这件事，不需要你的钱包在那一刻联网，更不需要它永远在线。"
+  },
+  {
+   "id": 80,
+   "kind": "block",
+   "where": "summary in #notes-on-a-phone",
+   "en": "Can I keep notes on my phone as QR codes?",
+   "t": "我能把纸币以 QR 码的形式存在手机上吗？"
+  },
+  {
+   "id": 81,
+   "kind": "block",
+   "where": "p in #notes-on-a-phone",
+   "en": "Yes, and it is worth being clear about what that is. Marigold has no standalone phone app on purpose: the full wallet runs on a computer or a server you control. Your phone can still be used in two ways — as a remote control through Telegram, with the wallet open on a connected machine, or simply as a place to keep pictures of note QR codes, the way you keep banknotes in a wallet.",
+   "t": "可以，而且值得把这件事说清楚。Marigold 有意不做独立的手机应用：完整的钱包运行在你自己掌控的电脑或服务器上。你的手机仍然有两种用法——通过 Telegram 当遥控器，前提是钱包在一台联网的机器上开着；或者干脆当作存放纸币 QR 码图片的地方，就像你把钞票放进皮夹一样。"
+  },
+  {
+   "id": 82,
+   "kind": "block",
+   "where": "p in #notes-on-a-phone",
+   "en": "A note is a key, and a QR code of that key <em>is</em> the money. Anyone who sees, copies or scans the picture can claim the note by putting their own lock on it. So treat those pictures exactly like cash: not in a shared album, not in a chat, not on a screen someone else can photograph.",
+   "t": "一张纸币就是一把钥匙，而这把钥匙的 QR 码<em>就是</em>钱本身。任何人只要看到、复制或扫描这张图片，就能给它换上自己的锁，把这张纸币据为己有。所以请把这些图片完全当作现金对待：不放进共享相册，不发到聊天里，不放在别人能拍到的屏幕上。"
+  },
+  {
+   "id": 83,
+   "kind": "block",
+   "where": "summary in #cost-to-pay",
+   "en": "What does it cost to pay someone?",
+   "t": "付钱给别人要花多少钱？"
+  },
+  {
+   "id": 84,
+   "kind": "block",
+   "where": "p in #cost-to-pay",
+   "en": "0.01 MAGLD — one hundredth of a coin — for any everyday payment, however much you are sending. The fee is a single small note handed over with the payment, so a coffee and a car cost the same to move. Only unusually large operations, bundling dozens of notes at once, step up to two or three hundredths.",
+   "t": "0.01 MAGLD——一枚币的百分之一——适用于任何日常付款，不管你转的是多少。手续费就是随付款一起递出去的一张小面额纸币，所以买一杯咖啡和买一辆车，搬动的代价一样。只有特别大的操作，一次打包几十张纸币，才会涨到百分之二或百分之三。"
+  },
+  {
+   "id": 85,
+   "kind": "block",
+   "where": "p in #cost-to-pay",
+   "en": "And when a hundredth of a coin stops being small change? The smallest note is 0.01 MAGLD and the fee is one such note. Should 1 MAGLD come to be worth more than about a dollar, the plan on record is to add a 0.001 note (or smaller) by a network upgrade and make the fee that new smallest note. Every existing note stays exactly as it is; the table of note sizes has room reserved for the new rung. The ladder does not start at a petal because every note size is a separate key to rotate on every payment — cash stops at the cent for the same reason.",
+   "t": "那么，等到一枚币的百分之一不再是零钱了呢？最小的纸币是 0.01 MAGLD，手续费就是一张这样的纸币。倘若 1 MAGLD 的价值超过大约一美元，已经记录在案的计划是通过一次网络升级加入 0.001（或更小）的纸币，并把手续费改为这张新的最小纸币。所有现有纸币保持原样；纸币面额表已经为这新的一级预留了位置。面额阶梯之所以不从一个花瓣开始，是因为每一种面额都是一把独立的钥匙，每次付款都要轮换——现金停在「分」这一级，也是同样的道理。"
+  },
+  {
+   "id": 86,
+   "kind": "block",
+   "where": "h2",
+   "en": "Your phone and your bot",
+   "t": "你的手机和你的机器人"
+  },
+  {
+   "id": 87,
+   "kind": "block",
+   "where": "summary in #make-the-bot",
+   "en": "How do I make the Telegram bot, step by step?",
+   "t": "怎样一步步做出 Telegram 机器人？"
+  },
+  {
+   "id": 88,
+   "kind": "block",
+   "where": "p in #make-the-bot",
+   "en": "Under ten minutes, once. You make a bot of your own in Telegram, hand its token to your wallet, and pair the two with a code. From then on your phone is a remote control for the wallet at home, and the bot's chat holds your backup. Nothing of ours is in between.",
+   "t": "不到十分钟，只做一次。你在 Telegram 里做一个属于你自己的机器人，把它的令牌交给你的钱包，再用一个码把两者配对。从此你的手机就是家里那个钱包的遥控器，而机器人的聊天窗口替你保管备份。中间没有任何属于我们的东西。"
+  },
+  {
+   "id": 89,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "<strong>Open Telegram</strong> on your phone (or the desktop app) and search for <code>BotFather</code>. Pick the one with the blue verified tick, <code>@BotFather</code>. Tap <em>Start</em>.",
+   "t": "在手机（或桌面应用）上<strong>打开 Telegram</strong>，搜索 <code>BotFather</code>。选带蓝色认证标记的那个，<code>@BotFather</code>。点 <em>Start</em>（开始）。"
+  },
+  {
+   "id": 90,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "Send it <code>/newbot</code>.",
+   "t": "给它发送 <code>/newbot</code>。"
+  },
+  {
+   "id": 91,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "It asks for a <strong>name</strong>: anything you like, this is what the chat is called. For example <code>Dom's Marigold</code>. Send it.",
+   "t": "它会要你取一个<strong>名字</strong>：随便取，这是聊天窗口显示的名称。比如 <code>Dom's Marigold</code>。发送出去。"
+  },
+  {
+   "id": 92,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "It asks for a <strong>username</strong>: letters, digits and underscores, it must end in <code>bot</code>, and it has to be one nobody has taken. For example <code>dom_marigold_bot</code>. If BotFather says it is taken, try another. Send it.",
+   "t": "它会要你取一个<strong>用户名</strong>：只能用字母、数字和下划线，必须以 <code>bot</code> 结尾，而且不能是别人已经用了的。比如 <code>dom_marigold_bot</code>。如果 BotFather 说已被占用，就换一个。发送出去。"
+  },
+  {
+   "id": 93,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "BotFather answers <em>Done! Congratulations on your new bot</em> and shows a <strong>token</strong>, a line like <code>8012345678:AAHx…</code>. Tap it to copy it. <strong>Treat the token like a password:</strong> whoever has it can talk to your wallet through the bot. Do not paste it in any chat.",
+   "t": "BotFather 会回复 <em>Done! Congratulations on your new bot</em>（完成！恭喜你有了新机器人），并显示一个<strong>令牌</strong>，形如 <code>8012345678:AAHx…</code> 的一行。点一下就能复制。<strong>像对待密码一样对待这个令牌：</strong>谁拿到它，谁就能通过这个机器人跟你的钱包说话。不要把它粘贴到任何聊天里。"
+  },
+  {
+   "id": 94,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "<strong>Give the token to your wallet.</strong> Terminal wallet: with the wallet open, type <code>telegram link</code> followed by a space and the token. Desktop wallet: Backup tab, paste the token into <em>Bot token</em>. Either way the wallet asks for a <strong>PIN</strong>: four digits or more, something you will type on the phone before the bot pays. It is not your wallet password. Type it twice.",
+   "t": "<strong>把令牌交给你的钱包。</strong>终端钱包：在钱包打开时，输入 <code>telegram link</code>，后面跟一个空格和令牌。桌面钱包：在 Backup（备份）标签页，把令牌粘贴到 <em>Bot token</em>（机器人令牌）里。两种方式下，钱包都会要你设一个 <strong>PIN 码</strong>：四位或更多数字，是机器人付款前你要在手机上输入的。它不是你的钱包密码。输入两遍。"
+  },
+  {
+   "id": 95,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "The wallet shows a line like <code>/start 482913</code>. <strong>Back in Telegram</strong>, open your new bot: tap the link BotFather showed (<code>t.me/dom_marigold_bot</code>) or search for its username. Tap <em>Start</em>, then send it that line, <code>/start 482913</code>, within fifteen minutes. The bot replies <em>Paired</em> and shows its keyboard: Balance, Pay, Request and the rest.",
+   "t": "钱包会显示一行类似 <code>/start 482913</code> 的内容。<strong>回到 Telegram</strong>，打开你的新机器人：点 BotFather 给出的链接（<code>t.me/dom_marigold_bot</code>），或者搜索它的用户名。点 <em>Start</em>（开始），然后在十五分钟内把那一行 <code>/start 482913</code> 发给它。机器人会回复 <em>Paired</em>（已配对），并显示它的键盘：Balance、Pay、Request 等等。"
+  },
+  {
+   "id": 96,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "<strong>Turn on two-step verification in Telegram</strong>: Settings → Privacy and Security → Two-Step Verification. That Telegram account can move money now, and Telegram accounts recover by SMS otherwise.",
+   "t": "<strong>在 Telegram 里开启两步验证</strong>：Settings → Privacy and Security → Two-Step Verification（设置 → 隐私与安全 → 两步验证）。这个 Telegram 账号现在能动钱了，而不开的话，Telegram 账号是靠短信找回的。"
+  },
+  {
+   "id": 97,
+   "kind": "block",
+   "where": "li in #make-the-bot",
+   "en": "The wallet now asks, once, whether to <strong>back itself up automatically</strong> to the bot's chat — in the terminal at the next <code>open</code>, in the desktop wallet as a banner. Say yes. It posts an encrypted full copy and keeps it current by itself; it opens with your 24 words and nothing else.",
+   "t": "钱包这时会问一次，要不要<strong>自动备份</strong>到机器人的聊天里——终端钱包在下一次 <code>open</code> 时问，桌面钱包则显示一条横幅。答应就好。它会发一份加密的完整副本，并自己保持最新；只有你的 24 个单词能打开它，别的都不行。"
+  },
+  {
+   "id": 98,
+   "kind": "block",
+   "where": "p in #make-the-bot",
+   "en": "Afterwards: <code>telegram</code> in the terminal shows where things stand — who the bot is paired with, the daily limit (<code>telegram limit &lt;amount&gt;</code> changes it), and the state of the backup. The bot answers as long as your wallet is running, in the terminal, in the desktop app, or as a service. If the token ever leaks, send BotFather <code>/revoke</code>, pick the bot, and <code>telegram link</code> again with the new token; the old one stops working at once.",
+   "t": "之后：在终端里输入 <code>telegram</code>，就能看到当前状况——机器人和谁配对了、每日限额（用 <code>telegram limit &lt;amount&gt;</code> 修改），以及备份的状态。只要你的钱包在运行，机器人就会回应，不管钱包是在终端里、在桌面应用里，还是作为服务运行。万一令牌泄露了，给 BotFather 发送 <code>/revoke</code>，选中这个机器人，再用新令牌执行一次 <code>telegram link</code>；旧令牌会立刻失效。"
+  },
+  {
+   "id": 99,
+   "kind": "block",
+   "where": "summary in #one-bot-several-wallets",
+   "en": "Can one bot serve several wallets?",
+   "t": "一个机器人能为几个钱包服务吗？"
+  },
+  {
+   "id": 100,
+   "kind": "block",
+   "where": "p in #one-bot-several-wallets",
+   "en": "Yes, for wallets on the same computer, opened one at a time. Telegram allows twenty bots per account, so a bot per wallet would not scale; link each wallet to the same token with <code>telegram link</code> and the bot follows whichever wallet is open. Two wallets open at once with the same bot are told so and take turns: a bot has one listener.",
+   "t": "可以，前提是这些钱包在同一台电脑上，并且每次只打开一个。Telegram 每个账号最多允许二十个机器人，所以一个钱包配一个机器人是行不通的；用 <code>telegram link</code> 把每个钱包都连到同一个令牌上，机器人就会跟着当前打开的那个钱包走。如果两个用同一个机器人的钱包同时打开，它们会收到提示并轮流使用：一个机器人只有一个监听者。"
+  },
+  {
+   "id": 101,
+   "kind": "block",
+   "where": "p in #one-bot-several-wallets",
+   "en": "The backups need nothing more: every backup covers every wallet on the computer (see above), so whichever wallet is open keeps the one chat current for all of them. Answering is the one thing kept apart — a payment code in a chat should come from one wallet — so the bot's private chat answers for the wallet that paired first, and a second wallet is told, when it pairs, that the bot can answer it in a group of its own if you want that: make a group, add the bot, then <code>telegram home &lt;group id&gt;</code> in that wallet. The backups then go to that group too, with every wallet in them, and the restore stays \"forward everything from the last dashed line in this chat\". Make the bot an admin of the group and it can tidy old copies there at any age.",
+   "t": "备份不需要额外设置：每一份备份都涵盖电脑上的每一个钱包（见上文），所以无论打开的是哪个钱包，它都会替所有钱包把同一个聊天保持最新。唯一要分开的是回应——聊天里的付款码应该只来自一个钱包——所以机器人的私聊只为最先配对的那个钱包回应；第二个钱包在配对时会被告知：如果你愿意，机器人可以在它自己的一个群组里回应它。做法是：建一个群组，把机器人加进去，然后在那个钱包里输入 <code>telegram home &lt;group id&gt;</code>。之后备份也会发到那个群组，里面包含每一个钱包，恢复方法仍然是「把这个聊天里从最后一条虚线开始的所有消息转发出去」。把机器人设为群组管理员，它就能清理那里任意时间的旧副本。"
+  }
+ ]
+}

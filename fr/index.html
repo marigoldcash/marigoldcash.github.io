@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marigold — l'argent liquide numérique en billets à valeur fixe</title>
+<meta name="description" content="Marigold est de l&#x27;argent liquide numérique en billets à valeur fixe de 1, 10, 100 et 1 000. Le réseau de test public est ouvert : installez le portefeuille, prenez des billets au robinet, payez et faites-vous payer, minez avec la puissance inutilisée de votre processeur. Aucune vente de jetons.">
+<meta property="og:title" content="Marigold — l&#x27;argent liquide numérique en billets à valeur fixe">
+<meta property="og:description" content="De l&#x27;argent liquide numérique en billets à valeur fixe de 1, 10, 100 et 1 000. Le réseau de test est ouvert, à vous de l&#x27;essayer.">
+<meta property="og:url" content="https://marigold.cash/fr/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://marigold.cash/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un billet spécimen Marigold : de l&#x27;argent liquide numérique en billets à valeur fixe de 1, 10, 100 et 1 000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marigoldcash">
+<meta property="og:url" content="https://marigold.cash">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23141f19'/%3E%3Ccircle cx='32' cy='32' r='17' fill='%23E4A33D'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%237A4212'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/chrome.css?v=746dca38">
+<style>
+  :root{
+    --ink:#141f19;
+    --note:#18291f;
+    --note-edge:#0f1813;
+    --gold:#e4a33d;
+    --amber:#c9761f;
+    --petal:#f3cf82;
+    --cream:#efe7d3;
+    --moss:#9aa894;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    background:var(--page-bg);
+    color:var(--page-fg);
+    font-family:"Fraunces",serif;
+    font-weight:300;
+    line-height:1.6;
+  }
+  /* ---------- the page under the note ---------- */
+  .page{max-width:62rem;margin:0 auto;padding:0 1.2rem 4rem}
+  .lede{
+    max-width:40em;margin:3rem auto 2.4rem;text-align:center;
+    font-size:clamp(1.15rem,2.4vw,1.4rem);line-height:1.55;color:var(--text-3);
+  }
+  .lede strong{font-weight:500;color:var(--page-fg)}
+  .kicker{
+    font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--amber);margin:0 0 .5rem;
+  }
+  h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:400;margin:0 0 .9rem;letter-spacing:.01em}
+  section{margin-top:3.4rem;scroll-margin-top:1.5rem}
+  .steps{
+    counter-reset:step;
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.1rem;
+  }
+  .step{
+    counter-increment:step;
+    background:var(--card);border:1px solid var(--line-2);border-radius:14px;padding:1.3rem 1.3rem 1.2rem;
+    box-shadow:0 18px 40px -30px var(--shadow);
+    display:flex;flex-direction:column;gap:.6rem;
+  }
+  /* the three steps: the tall first step on the left, the other two stacked on the right */
+  #start .steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-auto-rows:auto}
+  #start .step:first-child{grid-row:span 2}
+  @media (max-width:40rem){
+    #start .steps{grid-template-columns:1fr}
+    #start .step:first-child{grid-row:auto}
+  }
+  .step::before{
+    content:counter(step,decimal-leading-zero);
+    font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.2em;color:var(--amber);
+  }
+  .step h3{font-size:1.15rem;font-weight:500;margin:0}
+  .step p{margin:0;color:var(--text);font-size:.98rem}
+  .step .cta{margin-top:auto;padding-top:.6rem}
+  .step ol{margin:0;padding-left:1.2rem;color:var(--text);font-size:.98rem;display:flex;flex-direction:column;gap:.4rem}
+  .step em{font-style:italic;color:var(--page-fg)}
+  pre{
+    font-family:"IBM Plex Mono",monospace;font-size:.82rem;line-height:1.55;
+    background:var(--note);color:var(--petal);border-radius:10px;padding:.9rem 1rem;
+    overflow-x:auto;margin:.3rem 0 0;
+  }
+  code{font-family:"IBM Plex Mono",monospace;font-size:.88em;background:var(--line);border-radius:4px;padding:1px 5px}
+  pre code{background:none;padding:0;font-size:1em}
+  a{color:var(--amber)}
+  a:hover{color:var(--link-hover)}
+  .btn{
+    display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.76rem;letter-spacing:.12em;
+    text-transform:uppercase;text-decoration:none;color:var(--note-edge);background:var(--gold);
+    border:1px solid var(--amber);border-radius:10px;padding:.7rem 1rem;
+  }
+  .btn:hover{background:#f0b45a;color:var(--note)}
+  .btn.quiet{background:transparent;color:var(--text-2);border-color:var(--line-3)}
+  .btn.quiet:hover{color:var(--page-fg);border-color:var(--amber)}
+  .row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+  .dl{display:flex;flex-direction:column;gap:.6rem;margin-top:.2rem}
+  .dl select{
+    font-family:"IBM Plex Mono",monospace;font-size:.8rem;letter-spacing:.04em;color:var(--page-fg);
+    background:var(--card);border:1px solid var(--line-3);border-radius:10px;padding:.6rem .8rem;width:100%;
+  }
+  .dl .btn{text-align:center}
+  .dl-note{font-size:.82rem;color:var(--text-2);margin:0;min-height:1.2em}
+  .unsigned{border-top:1px solid var(--line);padding-top:.6rem;font-size:.92rem;color:var(--text);display:flex;flex-direction:column;gap:.5rem}
+  .unsigned[hidden]{display:none}
+  .unsigned p{margin:0}
+  .unsigned ol{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.3rem}
+  .unsigned pre{margin:0;font-size:.78rem}
+  .shot{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+  details.fine{border-top:1px solid var(--line);padding-top:.5rem;font-size:.9rem;color:var(--text)}
+  details.fine summary{cursor:pointer;color:var(--page-fg);font-weight:500}
+  details.fine p{margin:.5rem 0 0}
+  .papers{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem}
+  .paper{
+    display:block;text-decoration:none;color:inherit;
+    background:var(--note);border:1px solid rgba(228,163,61,.45);border-radius:14px;padding:1.4rem 1.4rem 1.3rem;
+    position:relative;overflow:hidden;
+  }
+  .paper::before{content:"";position:absolute;inset:8px;border:1px solid rgba(228,163,61,.25);border-radius:9px;pointer-events:none}
+  .paper .kicker{color:var(--gold)}
+  .paper h3{color:var(--cream);font-weight:400;font-size:1.3rem;margin:0 0 .4rem}
+  .paper p{color:var(--moss);margin:0;font-size:.95rem}
+  .paper:hover{border-color:var(--gold)}
+  .facts{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem;
+    font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.04em;
+  }
+  .facts div{border-top:2px solid var(--gold);padding-top:.6rem;color:var(--text)}
+  .facts b{display:block;font-size:1.25rem;font-weight:500;color:var(--page-fg);letter-spacing:0;font-family:"Fraunces",serif}
+  .note-of-caution{
+    margin-top:3.4rem;border-left:3px solid var(--gold);padding:.2rem 0 .2rem 1.1rem;color:var(--text);max-width:44em;
+  }
+</style>
+<!-- i18n:alternates -->
+<link rel="canonical" href="https://marigold.cash/fr/">
+<link rel="alternate" hreflang="en" href="https://marigold.cash/">
+<link rel="alternate" hreflang="es" href="https://marigold.cash/es/">
+<link rel="alternate" hreflang="de" href="https://marigold.cash/de/">
+<link rel="alternate" hreflang="fr" href="https://marigold.cash/fr/">
+<link rel="alternate" hreflang="it" href="https://marigold.cash/it/">
+<link rel="alternate" hreflang="pt" href="https://marigold.cash/pt/">
+<link rel="alternate" hreflang="ru" href="https://marigold.cash/ru/">
+<link rel="alternate" hreflang="zh-Hans" href="https://marigold.cash/zh/">
+<link rel="alternate" hreflang="x-default" href="https://marigold.cash/">
+<meta property="og:locale" content="fr_FR">
+<!-- /i18n:alternates -->
+</head>
+<body>
+
+<!-- chrome:header -->
+<script>
+  (function () {
+    var root = document.documentElement;
+    var t = null; try { t = localStorage.getItem("marigold-theme"); } catch (e) {}
+    if (t === "dark" || t === "light") root.setAttribute("data-theme", t);
+    var LANGS = ["es", "de", "fr", "it", "pt", "ru", "zh"], all = ["en"].concat(LANGS);
+    if (new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$").test(location.pathname)) return;
+    var pick = function (c) { c = String(c || "").toLowerCase().split(/[-_]/)[0]; return all.indexOf(c) >= 0 ? c : null; };
+    var want = null;
+    try { want = pick(new URLSearchParams(location.search).get("lang")); } catch (e) {}
+    if (!want) { try { want = pick(localStorage.getItem("marigold-lang")); } catch (e) {} }
+    if (!want) { var w = navigator.languages || [navigator.language]; for (var i = 0; i < w.length && !want; i++) want = pick(w[i]); }
+    if (!want || want === "en") return;
+    // the litepaper once kept every language in one page, with anchors like
+    // #phone-de; a link made then still lands on the right section
+    var hash = location.hash.replace(new RegExp("-" + want + "$"), "");
+    location.replace("/" + want + location.pathname + hash);
+  })();
+</script>
+<nav class="topbar">
+  <button class="tgl" id="themeBtn" type="button" aria-pressed="false">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M4.2 12H2M22 12h-2.2M6.5 6.5 4.9 4.9M19.1 19.1l-1.6-1.6M17.5 6.5l1.6-1.6M4.9 19.1l1.6-1.6"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2Z"/></svg>
+    <span class="sr" id="themeLabel">Basculer entre jour et nuit</span>
+  </button>
+  <div class="grow"></div>
+  <label class="langpick">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+    <span class="sr" id="langLabel">Langue</span>
+    <select id="langSel" aria-labelledby="langLabel">
+      <option value="en">English</option>
+      <option value="es">Español</option>
+      <option value="de">Deutsch</option>
+      <option value="fr" selected>Français</option>
+      <option value="it">Italiano</option>
+      <option value="pt">Português</option>
+      <option value="ru">Русский</option>
+      <option value="zh">中文</option>
+    </select>
+  </label>
+</nav>
+<div class="sky">
+  <header class="note" aria-label="Billet spécimen Marigold">
+    <div class="micro top" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+
+    <span class="corner tl" aria-hidden="true">1</span>
+    <span class="corner tr" aria-hidden="true">10</span>
+    <span class="corner bl" aria-hidden="true">100</span>
+    <span class="corner br" aria-hidden="true">1000</span>
+
+    <div class="face">
+      <img class="rosette" src="/rosette.svg" width="118" height="118" alt="Fleur de Marigold">
+
+      <h1 class="wordmark">Marigold</h1>
+
+      <p class="tagline">De l'argent liquide numérique en billets à valeur fixe de <strong>1, 10, 100</strong> et <strong>1 000</strong>.<br>
+      Des billets que vous détenez, remettez et comprenez.</p>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <p class="status"><a href="#start">Réseau de test public · ouvert</a></p>
+
+      <nav class="ways" aria-label="Pages">
+        <a class="take" href="/fr/#start">Prendre un billet</a>
+        <a href="/fr/litepaper/">Livre blanc abrégé</a>
+        <a href="/whitepaper/">Livre blanc (EN)</a>
+        <a href="/fr/faq/">Questions</a>
+        <a href="/fr/companies/">Entreprises</a>
+        <a href="/fr/about/">À propos</a>
+      </nav>
+    </div>
+
+    <div class="serial-row" aria-hidden="true">
+      <span>Nº 000001 — <span>spécimen</span></span>
+      <span>marigold.cash</span>
+    </div>
+
+    <div class="micro bottom" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+  </header>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById("themeBtn");
+    var dark = function () {
+      var chosen = root.getAttribute("data-theme");
+      return chosen ? chosen === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    };
+    var apply = function () { btn.setAttribute("aria-pressed", dark() ? "true" : "false"); };
+    apply();
+    btn.addEventListener("click", function () {
+      var next = dark() ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("marigold-theme", next); } catch (e) {}
+      apply();
+    });
+    var sel = document.getElementById("langSel");
+    if (!sel || sel.parentNode.hidden) return;
+    var inline = sel.getAttribute("data-mode") === "inline";
+    var m = location.pathname.match(new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$"));
+    var rest = m ? m[2] : location.pathname;
+    if (inline) { var h = (root.getAttribute("lang") || "en").split("-")[0]; if (h) sel.value = h; }
+    sel.addEventListener("change", function () {
+      var l = sel.value;
+      try { localStorage.setItem("marigold-lang", l); } catch (e) {}
+      if (inline) { var u = new URL(location.href); u.searchParams.set("lang", l); location.href = u.href; return; }
+      location.href = (l === "en" ? "" : "/" + l) + rest + location.hash;
+    });
+  })();
+</script>
+<!-- /chrome:header -->
+
+<main class="page">
+
+  <p class="lede"><strong>Marigold est de l'argent liquide numérique en billets à valeur fixe.</strong> Un billet de 1, 10, 100 ou 1 000 est à vous quand vous détenez sa clé, change de mains sous forme de code, et ne dort jamais sur un compte. Le réseau de test est ouvert : prenez-en quelques-uns au robinet, payez un ami, faites-vous payer en retour, minez-en quelques-uns avec la puissance inutilisée de votre processeur, et dites-nous ce qui a cassé.</p>
+
+  <section id="start">
+    <p class="kicker">Trois étapes</p>
+    <h2>De rien du tout à un portefeuille avec de l'argent dedans</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>Obtenez le portefeuille</h3>
+        <p>Le portefeuille Marigold est une application pour votre ordinateur. Choisissez votre système et téléchargez-la ; la page le devine d'après votre navigateur.</p>
+        <div class="dl">
+          <select id="dl-os" aria-label="Votre système">
+            <option value="windows">Windows</option>
+            <option value="macos-arm64">macOS, puce Apple (M1 à M4)</option>
+            <option value="macos-x86_64">macOS, Intel</option>
+            <option value="linux-deb">Linux, Debian ou Ubuntu (.deb)</option>
+            <option value="linux-rpm">Linux, Fedora ou openSUSE (.rpm)</option>
+            <option value="linux-appimage">Linux, toute autre distribution (.AppImage)</option>
+          </select>
+          <a class="btn" id="dl-btn" href="https://github.com/marigoldcash/marigold-wallet/releases/latest">Télécharger</a>
+          <p class="dl-note" id="dl-note"></p>
+        </div>
+        <div class="unsigned" id="unsigned-mac" hidden>
+          <ol>
+            <li>Double-cliquez sur le fichier .dmg que vous avez téléchargé. Une nouvelle fenêtre s'ouvre.</li>
+            <li>Faites glisser l'icône Marigold sur l'icône <em>Applications</em>.</li>
+            <li>Allez dans <em>Applications</em> et double-cliquez sur Marigold.</li>
+          </ol>
+          <p><strong>La première fois que vous l'ouvrez, votre Mac dira que l'application est endommagée.</strong> Elle ne l'est pas : l'application n'est pas encore signée auprès d'Apple, et sur un Mac à puce Apple, c'est le message qui s'affiche. Une seule commande règle le problème, une fois pour toutes.</p>
+          <svg class="shot" viewBox="0 0 320 150" role="img" aria-label="Le message de macOS : « Marigold » est endommagé et ne peut pas être ouvert, avec les boutons Annuler et Placer dans la corbeille ; puis une fenêtre du Terminal avec la commande qui retire la marque de quarantaine">
+  <rect x="8" y="6" width="150" height="138" rx="10" fill="#f4f4f6" stroke="#c9c9cf"/>
+  <circle cx="83" cy="34" r="14" fill="#fff" stroke="#c9c9cf"/><text x="83" y="39" text-anchor="middle" font-size="14" fill="#e0a21c">!</text>
+  <text x="83" y="60" text-anchor="middle" font-size="7.6" font-weight="700" fill="#1d1d1f">« Marigold » est endommagé et</text>
+  <text x="83" y="70" text-anchor="middle" font-size="7.6" font-weight="700" fill="#1d1d1f">ne peut pas être ouvert.</text>
+  <text x="83" y="84" text-anchor="middle" font-size="6" fill="#515154">Vous devriez le placer dans la corbeille.</text>
+  <rect x="24" y="100" width="118" height="15" rx="5" fill="#0a7cff"/><text x="83" y="110.5" text-anchor="middle" font-size="7" fill="#fff">Annuler</text>
+  <rect x="24" y="120" width="118" height="15" rx="5" fill="#fff" stroke="#c9c9cf"/><text x="83" y="130.5" text-anchor="middle" font-size="7" fill="#1d1d1f">Placer dans la corbeille</text>
+  <text x="166" y="20" font-size="7" font-weight="700" fill="#1d1d1f">Terminal</text>
+  <rect x="166" y="30" width="146" height="110" rx="8" fill="#1e1e1e" stroke="#c9c9cf"/>
+  <text x="174" y="52" font-size="6.2" fill="#9ae59a" font-family="monospace">$ xattr -dr com.apple.quarantine \</text>
+  <text x="174" y="62" font-size="6.2" fill="#9ae59a" font-family="monospace">    "/Applications/Marigold.app"</text>
+  <text x="174" y="80" font-size="6.2" fill="#dcdcdc" font-family="monospace">$ open -a Marigold</text>
+  <path d="M232 100 L212 60" stroke="#e4a33d" stroke-width="1.6" fill="none"/><circle cx="232" cy="100" r="2.2" fill="#e4a33d"/>
+</svg>
+          <ol start="4">
+            <li>Cliquez sur <em>Annuler</em> dans le message.</li>
+            <li>Ouvrez le <em>Terminal</em> (appuyez sur ⌘ Espace, tapez Terminal, appuyez sur Entrée) et collez cette ligne, puis appuyez sur Entrée :</li>
+          </ol>
+<pre><code>xattr -dr com.apple.quarantine "/Applications/Marigold.app"</code></pre>
+          <ol start="6">
+            <li>Ouvrez de nouveau Marigold depuis <em>Applications</em>.</li>
+          </ol>
+          <p>Gatekeeper, sur le Mac, refuse la signature ad hoc de l'application ; la commande retire la marque de quarantaine qu'il a posée sur le fichier téléchargé. Rien d'autre ne change. Les signatures arrivent bientôt, et cette étape disparaîtra avec elles.</p>
+        </div>
+        <div class="unsigned" id="unsigned-mac-intel" hidden>
+          <p><strong>La première fois que vous l'ouvrez, votre Mac refusera.</strong> C'est nous, pas un logiciel malveillant : l'application n'est pas encore signée auprès d'Apple, et le Mac le signale. Cela n'arrive qu'une fois.</p>
+          <svg class="shot" viewBox="0 0 320 150" role="img" aria-label="Le message de macOS : « Marigold » n&#x27;a pas été ouvert, avec les boutons Terminé et Placer dans la corbeille ; puis Réglages Système, Confidentialité et sécurité, avec le bouton Ouvrir quand même">
+  <rect x="8" y="6" width="150" height="138" rx="10" fill="#f4f4f6" stroke="#c9c9cf"/>
+  <circle cx="83" cy="34" r="14" fill="#fff" stroke="#c9c9cf"/><text x="83" y="39" text-anchor="middle" font-size="14" fill="#e0a21c">!</text>
+  <text x="83" y="62" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1d1d1f">« Marigold » n’a pas été ouvert</text>
+  <text x="83" y="76" text-anchor="middle" font-size="6.2" fill="#515154">Apple n’a pas pu vérifier que « Marigold »</text>
+  <text x="83" y="85" text-anchor="middle" font-size="6.2" fill="#515154">ne contient pas de logiciel malveillant.</text>
+  <rect x="24" y="100" width="118" height="15" rx="5" fill="#0a7cff"/><text x="83" y="110.5" text-anchor="middle" font-size="7" fill="#fff">Terminé</text>
+  <rect x="24" y="120" width="118" height="15" rx="5" fill="#fff" stroke="#c9c9cf"/><text x="83" y="130.5" text-anchor="middle" font-size="7" fill="#1d1d1f">Placer dans la corbeille</text>
+  <text x="166" y="20" font-size="7" font-weight="700" fill="#1d1d1f">Réglages Système › Confidentialité et sécurité</text>
+  <rect x="166" y="30" width="146" height="110" rx="8" fill="#fff" stroke="#c9c9cf"/>
+  <text x="176" y="50" font-size="6.5" fill="#1d1d1f">Sécurité</text>
+  <line x1="176" y1="58" x2="302" y2="58" stroke="#e5e5ea"/>
+  <text x="176" y="74" font-size="6" fill="#515154">« Marigold » a été bloqué pour</text>
+  <text x="176" y="83" font-size="6" fill="#515154">protéger votre Mac.</text>
+  <rect x="236" y="92" width="66" height="14" rx="5" fill="#0a7cff"/><text x="269" y="102" text-anchor="middle" font-size="6.5" fill="#fff">Ouvrir quand même</text>
+  <path d="M212 103 L232 99" stroke="#e4a33d" stroke-width="1.6" fill="none"/><circle cx="212" cy="103" r="2.2" fill="#e4a33d"/>
+</svg>
+          <ol>
+            <li>Cliquez sur <em>Terminé</em> dans le message.</li>
+            <li>Ouvrez <em>Réglages Système</em>, puis <em>Confidentialité et sécurité</em>, et faites défiler vers le bas.</li>
+            <li>Cliquez sur <em>Ouvrir quand même</em> à côté de Marigold, puis ouvrez de nouveau Marigold.</li>
+          </ol>
+        </div>
+        <div class="unsigned" id="unsigned-win" hidden>
+          <p><strong>La première fois que vous lancez le programme d'installation, Windows affichera un écran bleu.</strong> C'est nous, pas un logiciel malveillant : le programme d'installation n'est pas encore signé avec un certificat, et Windows le signale. Cela n'arrive qu'une fois.</p>
+          <svg class="shot" viewBox="0 0 320 150" role="img" aria-label="L&#x27;écran de Windows : Windows a protégé votre ordinateur, avec le lien Informations complémentaires, puis le bouton Exécuter quand même">
+  <rect x="8" y="6" width="150" height="138" rx="4" fill="#1f6ac2"/>
+  <text x="20" y="30" font-size="9.5" font-weight="700" fill="#fff">Windows a protégé votre ordinateur</text>
+  <text x="20" y="48" font-size="5.8" fill="#eaf1fb">Microsoft Defender SmartScreen a empêché le démarrage</text>
+  <text x="20" y="57" font-size="5.8" fill="#eaf1fb">d’une application non reconnue. L’exécution de cette</text>
+  <text x="20" y="66" font-size="5.8" fill="#eaf1fb">application peut présenter un risque pour votre ordinateur.</text>
+  <text data-ptr="ptr-more" x="20" y="84" font-size="6.2" fill="#fff" text-decoration="underline">Informations complémentaires</text>
+  <g class="ptr-more"><path d="M60 86 L74 82" stroke="#e4a33d" stroke-width="1.6" fill="none"/><circle cx="60" cy="86" r="2.2" fill="#e4a33d"/></g>
+  <rect x="100" y="118" width="48" height="16" fill="#dfe6ef"/><text x="124" y="129" text-anchor="middle" font-size="6.5" fill="#1d1d1f">Ne pas exécuter</text>
+  <rect x="166" y="6" width="150" height="138" rx="4" fill="#1f6ac2"/>
+  <text x="178" y="30" font-size="9.5" font-weight="700" fill="#fff">Windows a protégé votre ordinateur</text>
+  <text x="178" y="48" font-size="5.8" fill="#eaf1fb">Application : marigold-wallet.msi</text>
+  <text x="178" y="57" font-size="5.8" fill="#eaf1fb">Éditeur : Éditeur inconnu</text>
+  <rect x="190" y="118" width="54" height="16" fill="#dfe6ef"/><text x="217" y="129" text-anchor="middle" font-size="6.5" fill="#1d1d1f">Exécuter quand même</text>
+  <rect x="252" y="118" width="54" height="16" fill="#dfe6ef"/><text x="279" y="129" text-anchor="middle" font-size="6.5" fill="#1d1d1f">Ne pas exécuter</text>
+  <path d="M217 106 L217 114" stroke="#e4a33d" stroke-width="1.6" fill="none"/><circle cx="217" cy="104" r="2.2" fill="#e4a33d"/>
+</svg>
+          <ol>
+            <li>Cliquez sur <em>Informations complémentaires</em> sur l'écran bleu.</li>
+            <li>Cliquez sur <em>Exécuter quand même</em>.</li>
+          </ol>
+        </div>
+        <div class="unsigned" id="unsigned-linux-deb" hidden>
+          <p><strong>Linux ne demande rien.</strong> Installez le paquet comme n'importe quel autre : double-cliquez dessus, ou bien, dans un terminal ouvert dans votre dossier Téléchargements :</p>
+<pre><code>sudo apt install ./marigold-wallet-<span class="v">VERSION</span>-linux-x86_64.deb</code></pre>
+          <p>Marigold apparaît ensuite dans votre menu d'applications, et c'est le gestionnaire de paquets qui s'en occupe.</p>
+        </div>
+        <div class="unsigned" id="unsigned-linux-rpm" hidden>
+          <p><strong>Linux ne demande rien.</strong> Installez le paquet comme n'importe quel autre : double-cliquez dessus, ou bien, dans un terminal ouvert dans votre dossier Téléchargements :</p>
+<pre><code>sudo dnf install ./marigold-wallet-<span class="v">VERSION</span>-linux-x86_64.rpm</code></pre>
+          <p>Sur openSUSE, <code>sudo zypper install</code> avec le même fichier. Marigold apparaît ensuite dans votre menu d'applications.</p>
+        </div>
+        <div class="unsigned" id="unsigned-linux-appimage" hidden>
+          <p><strong>Linux ne demande rien, mais une AppImage doit être autorisée à s'exécuter.</strong> Faites un clic droit sur le fichier téléchargé, choisissez Propriétés, et cochez « Autoriser l'exécution du fichier comme un programme » (ou « Exécutable comme un programme »), puis double-cliquez dessus. Dans un terminal, la même chose s'écrit :</p>
+<pre><code>chmod +x marigold-wallet-<span class="v">VERSION</span>-linux-x86_64.AppImage
+./marigold-wallet-<span class="v">VERSION</span>-linux-x86_64.AppImage</code></pre>
+          <p>Rien n'est installé ; le fichier est l'application. Rangez-le où vous voulez. S'il refuse de démarrer avec un message à propos de FUSE, installez une fois <code>libfuse2</code> depuis votre gestionnaire de paquets.</p>
+        </div>
+        <p class="dl-note">Ce que vous installez est exactement ce qu'a produit notre compilation publique ; ensuite, l'application se met à jour d'elle-même, après vous avoir demandé votre accord. Les signatures viendront avec marigold.cash Ltd, la société derrière Marigold.</p>
+        <details class="fine">
+          <summary>Autres façons : le portefeuille en ligne de commande, Docker, un Raspberry Pi</summary>
+          <p>Le même portefeuille sous forme de commandes dans un terminal, en un seul fichier et sans installation, pour Linux, macOS, Windows et le Raspberry Pi : <a href="https://github.com/marigoldcash/marigold-wallet/releases/latest">les fichiers <code>marigold-cli</code> sur la page des versions</a>. Lui aussi se met à jour tout seul : tapez <code>update</code>.</p>
+          <p>Ou bien l'image Docker, si vous préférez ne pas lancer un programme téléchargé :</p>
+<pre><code>mkdir -p ~/.marigold
+curl -fsSLO https://raw.githubusercontent.com/marigoldcash/marigold-wallet/main/docker-compose.yml
+docker compose run --rm wallet</code></pre>
+          <p><a href="https://github.com/marigoldcash/marigold-wallet#readme">Le guide, pour l'un comme pour l'autre.</a></p>
+        </details>
+      </div>
+      <div class="step">
+        <h3>Créez un portefeuille, notez les mots</h3>
+        <p>Ouvrez l'application et choisissez <em>Create one</em> (en créer un) : un nom et un mot de passe. L'application affiche alors <strong>24 mots</strong> et vous en redemande deux. Écrivez-les sur papier ou mettez-les dans votre gestionnaire de mots de passe, jamais en capture d'écran : ils sont la clé de tout, et la seule chose qui ouvre une sauvegarde.</p>
+        <p>Choisissez ensuite comment rejoindre le réseau. <em>A public computer</em> (un ordinateur public) fonctionne tout de suite ; <em>Sync here, inside the app</em> (synchroniser ici, dans l'application) garde une copie du réseau sur votre ordinateur pour que personne ne voie quels billets sont à vous, et prend un moment la première fois.</p>
+      </div>
+      <div class="step">
+        <h3>Prenez un billet</h3>
+        <p>Le robinet distribue trois vrais billets au porteur, de 10, 1 et 0,1, une fois par heure. Copiez chaque code, ouvrez l'onglet <em>Pay</em> (payer) de l'application (« A code you were given »), collez le code et appuyez sur <em>Take it</em> (le prendre), le plus gros d'abord : le billet est alors à vous seul. L'onglet <em>Balance</em> (solde) l'affiche.</p>
+        <div class="cta row"><a class="btn" href="https://faucet.marigold.cash/?lang=fr">Le robinet</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="try">
+    <p class="kicker">Ensuite</p>
+    <h2>À essayer</h2>
+    <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(20rem,1fr))">
+      <div class="step">
+        <h3>Payer quelqu'un</h3>
+        <p><code>pay 5</code> affiche un code et un QR code. La personne à qui vous le donnez tape <code>receive</code> puis le code ; les billets sont à elle dès que le paiement arrive, et personne, vous compris, ne peut plus les dépenser ensuite.</p>
+      </div>
+      <div class="step">
+        <h3>Être payé en votre absence</h3>
+        <p><code>receive key</code> crée une clé à vous, à distribuer. Un paiement vers cette clé est verrouillé : l'expéditeur ne peut plus y toucher, vous seul pouvez le prendre, et si vous ne le faites jamais, il lui revient de lui-même.</p>
+      </div>
+      <div class="step">
+        <h3>Minez avec la puissance inutilisée de votre processeur</h3>
+        <p><code>mine start</code> dans un portefeuille qui synchronise sa propre copie, ou <code>marigold-cli mine-to &lt;address&gt; 50</code> en tant que service. Le minage tourne avec la priorité la plus basse de la machine ; vous ne le sentirez pas.</p>
+      </div>
+      <div class="step">
+        <h3>Votre téléphone</h3>
+        <p>Créez votre propre bot Telegram, appariez-le avec <code>telegram link</code> (l'onglet Backup de l'application), et votre portefeuille lui répond : solde, paiement, réception, un QR code à scanner. Les clés ne quittent jamais votre machine.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="papers">
+    <p class="kicker">À lire</p>
+    <h2>Pourquoi des billets, et pourquoi ils tiennent la route</h2>
+    <div class="papers">
+      <a class="paper" href="/fr/litepaper/">
+        <p class="kicker">Livre blanc abrégé</p>
+        <h3>Des billets que vous détenez, remettez et comprenez</h3>
+        <p>L'idée, le temps d'une soirée de lecture : des valeurs fixes, des clés au porteur, une chaîne qui reste vérifiable.</p>
+      </a>
+      <a class="paper" href="/whitepaper/">
+        <p class="kicker">Livre blanc (en anglais)</p>
+        <h3>L'ensemble des billets, en détail</h3>
+        <p>Les règles de consensus, l'engagement sur l'ensemble des billets, les signatures, les frais, et ce que la conception ne promet délibérément pas.</p>
+      </a>
+    </div>
+  </section>
+
+  <section id="companies">
+    <p class="kicker">Pour les entreprises</p>
+    <h2>Prouvez que vos documents existaient</h2>
+    <p style="color:var(--text)">Si votre entreprise signe des contrats, des feuilles de présence, des factures ou des rapports, vous devrez un jour prouver qu'un document existait à une date précise et n'a pas été modifié depuis. Marigold donne à votre entreprise un couloir à elle sur la chaîne pour apporter cette preuve, et un moyen de la vérifier qui ne dépend de personne, pas même de nous.</p>
+    <p class="row" style="margin-top:1rem"><a class="btn" href="/fr/companies/">Comment fonctionne l'ancrage, et ce qu'il coûte</a></p>
+  </section>
+
+  <section id="facts">
+    <p class="kicker">Le réseau de test</p>
+    <h2>Ce que vous rejoignez</h2>
+    <div class="facts">
+      <div><b>testnet-10</b>l'identifiant du réseau ; l'argent du réseau de test ne vaut rien, c'est voulu</div>
+      <div><b>10 blocs/s</b>un blockDAG de type Kaspa en dessous, kHeavyHash</div>
+      <div><b>0,01 à 100 000</b>huit valeurs de billets, chacune dix fois la précédente</div>
+      <div><b>remis à zéro sans préavis</b>c'est un réseau de test ; n'y gardez rien qui vous manquerait</div>
+    </div>
+  </section>
+
+
+</main>
+<!-- chrome:footer -->
+<footer class="site-foot">
+  <div class="inner">
+    <p class="lead">
+      <a href="/fr/">marigold.cash</a> &middot; <a href="https://marigoldcash.t.me">marigoldcash.t.me</a><br>
+      <span>Pas de vente de jetons. Pas de prévente. Il n'y a encore rien à acheter.</span><br>
+      <span>Quand il y aura quelque chose de réel, ce sera ici.</span>
+    </p>
+    <hr>
+    <ul class="links">
+      <li><a href="/fr/">Accueil</a></li>
+      <li><a href="/fr/litepaper/">Livre blanc abrégé</a></li>
+      <li><a href="/whitepaper/">Livre blanc (EN)</a></li>
+      <li><a href="/fr/faq/">Questions</a></li>
+      <li><a href="/fr/companies/">Entreprises</a></li>
+      <li><a href="/fr/about/">À propos</a></li>
+    </ul>
+    <ul class="links">
+      <li><a href="https://github.com/marigoldcash">GitHub</a></li>
+      <li><a href="https://x.com/marigoldcash">X</a></li>
+      <li><a href="https://www.youtube.com/@marigoldcash">YouTube</a></li>
+      <li><a href="https://marigoldcash.t.me">Telegram</a></li>
+    </ul>
+  </div>
+</footer>
+<a class="to-top" href="#top" id="toTop" aria-label="Retour en haut" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</a>
+<script>
+  (function () {
+    var b = document.getElementById("toTop"); if (!b) return;
+    var show = function () { b.hidden = (window.scrollY || document.documentElement.scrollTop) < 600; };
+    window.addEventListener("scroll", show, { passive: true }); show();
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
+      var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+    });
+  })();
+</script>
+<!-- /chrome:footer -->
+
+<script type="application/json" id="page-strings">{"note_windows": "Un programme d'installation. Windows affiche une seule fois un écran bleu : Informations complémentaires, puis Exécuter quand même.", "note_macos_arm64": "Vous ne savez pas quel Mac vous avez ? Menu Apple, À propos de ce Mac : une puce dont le nom commence par M (M1, M2…) est une puce Apple.", "note_macos_x86_64": "Une image disque : faites glisser Marigold dans Applications. Pour les Mac à processeur Intel.", "note_linux_deb": "Un paquet pour Debian, Ubuntu, Mint et les distributions apparentées.", "note_linux_rpm": "Un paquet pour Fedora, openSUSE, RHEL et les distributions apparentées.", "note_linux_appimage": "Un seul fichier qui fonctionne sur n'importe quel Linux. Rien à installer.", "download": "Télécharger", "download_version": "Télécharger {version}"}</script>
+<script>
+(function () {
+  var S = JSON.parse(document.getElementById("page-strings").textContent);
+  var sel = document.getElementById("dl-os"), btn = document.getElementById("dl-btn"), note = document.getElementById("dl-note");
+  if (!sel) return;
+  var ua = navigator.userAgent, plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+  var guess = /Windows/i.test(ua) ? "windows" : /Mac/i.test(plat) || /Mac OS/i.test(ua) ? "macos-arm64" : /Linux/i.test(plat) ? (/Fedora|SUSE|Red Hat|CentOS|Rocky|Alma/i.test(ua) ? "linux-rpm" : "linux-deb") : "";
+  if (guess) sel.value = guess;
+  var files = {
+    "windows": function (v) { return ["marigold-wallet-" + v + "-windows-x86_64.msi", S.note_windows]; },
+    "macos-arm64": function (v) { return ["marigold-wallet-" + v + "-macos-arm64.dmg", S.note_macos_arm64]; },
+    "macos-x86_64": function (v) { return ["marigold-wallet-" + v + "-macos-x86_64.dmg", S.note_macos_x86_64]; },
+    "linux-deb": function (v) { return ["marigold-wallet-" + v + "-linux-x86_64.deb", S.note_linux_deb]; },
+    "linux-rpm": function (v) { return ["marigold-wallet-" + v + "-linux-x86_64.rpm", S.note_linux_rpm]; },
+    "linux-appimage": function (v) { return ["marigold-wallet-" + v + "-linux-x86_64.AppImage", S.note_linux_appimage]; }
+  };
+  var version = null;
+  function render() {
+    var f = files[sel.value](version || "VERSION");
+    if (version) {
+      btn.href = "https://github.com/marigoldcash/marigold-wallet/releases/download/v" + version + "/" + f[0];
+      btn.textContent = S.download_version.replace("{version}", version);
+    } else {
+      btn.href = "https://github.com/marigoldcash/marigold-wallet/releases/latest";
+      btn.textContent = S.download;
+    }
+    note.textContent = f[1];
+    var os = sel.value === "macos-arm64" ? "mac" : sel.value === "macos-x86_64" ? "mac-intel" : sel.value === "windows" ? "win" : sel.value;
+    ["mac", "mac-intel", "win", "linux-deb", "linux-rpm", "linux-appimage"].forEach(function (k) { document.getElementById("unsigned-" + k).hidden = k !== os; });
+    Array.prototype.forEach.call(document.querySelectorAll(".unsigned .v"), function (el) { el.textContent = version || "VERSION"; });
+    fitShots();
+  }
+  // The pictures of macOS and Windows messages are drawn with the wording
+  // those systems use in the reader's language, which is often longer than the
+  // English the drawing was laid out for. A label that does not fit the box it
+  // sits in (a button, a dialog) has its type made smaller until it does,
+  // rather than running off the edge. English fits, so it is never touched.
+  function fitShots() {
+    Array.prototype.forEach.call(document.querySelectorAll(".unsigned:not([hidden]) svg.shot"), function (svg) {
+      var rects = Array.prototype.map.call(svg.querySelectorAll("rect"), function (r) {
+        return { x: +r.getAttribute("x"), y: +r.getAttribute("y"), w: +r.getAttribute("width"), h: +r.getAttribute("height") };
+      });
+      Array.prototype.forEach.call(svg.querySelectorAll("text"), function (t) {
+        var fs = +(t.getAttribute("data-fs") || t.getAttribute("font-size"));
+        t.setAttribute("data-fs", fs);
+        t.setAttribute("font-size", fs);
+        var x = +t.getAttribute("x"), y = +t.getAttribute("y") - fs / 3, a = t.getAttribute("text-anchor") || "start";
+        var box = null;
+        rects.forEach(function (r) {
+          if (x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h && (!box || r.w * r.h < box.w * box.h)) box = r;
+        });
+        var right = box ? box.x + box.w : +svg.viewBox.baseVal.width, left = box ? box.x : 0, pad = 3;
+        var room = a === "middle" ? 2 * Math.min(x - left, right - x) - 2 * pad : a === "end" ? x - left - pad : right - x - pad;
+        var len = t.getComputedTextLength();
+        if (len > room && room > 0) t.setAttribute("font-size", (fs * room / len).toFixed(2));
+        // a pointer drawn just after a link moves with the link's last letter
+        var ptr = t.getAttribute("data-ptr") && svg.querySelector("." + t.getAttribute("data-ptr"));
+        if (ptr) {
+          var gap = x + t.getComputedTextLength() + 5 - ptr.querySelector("circle").getAttribute("cx");
+          ptr.setAttribute("transform", gap > 0 ? "translate(" + gap.toFixed(1) + " 0)" : "");
+        }
+      });
+    });
+  }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitShots);
+  sel.addEventListener("change", render);
+  render();
+  fetch("/release.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+    if (d && /^\d+\.\d+\.\d+$/.test(d.latest)) { version = d.latest; render(); }
+  }).catch(function () {});
+})();
+</script>
+</body>
+</html>

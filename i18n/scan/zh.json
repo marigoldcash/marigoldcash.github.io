@@ -1,0 +1,90 @@
+{
+ "page": "scan",
+ "lang": "zh",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold — scan",
+   "t": "Marigold — 扫码"
+  },
+  {
+   "id": 2,
+   "kind": "block",
+   "where": "div.kicker",
+   "en": "Marigold",
+   "t": "Marigold"
+  },
+  {
+   "id": 3,
+   "kind": "block",
+   "where": "h1",
+   "en": "Scan a code",
+   "t": "扫一个码"
+  },
+  {
+   "id": 4,
+   "kind": "block",
+   "where": "p",
+   "en": "Point the camera at a Marigold code. It goes straight to your wallet.",
+   "t": "把摄像头对准一个 Marigold 码，它会直接送到你的钱包。"
+  },
+  {
+   "id": 5,
+   "kind": "block",
+   "where": "button",
+   "en": "Open the camera",
+   "t": "打开摄像头"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p",
+   "en": "Or paste it:",
+   "t": "或者粘贴进来："
+  },
+  {
+   "id": 7,
+   "kind": "attr:placeholder",
+   "where": "placeholder on textarea",
+   "en": "marigoldpay:… / marigoldnote:… / marigoldreq:…",
+   "t": "marigoldpay:… / marigoldnote:… / marigoldreq:…"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "button.quiet",
+   "en": "Send to my wallet",
+   "t": "发送到我的钱包"
+  },
+  {
+   "id": 9,
+   "kind": "string:not_a_code",
+   "where": "script message not_a_code",
+   "en": "That is not a Marigold code.",
+   "t": "这不是 Marigold 码。"
+  },
+  {
+   "id": 10,
+   "kind": "string:open_from_bot",
+   "where": "script message open_from_bot",
+   "en": "Open this from your wallet bot in Telegram; that is where the code goes.",
+   "t": "请从你在 Telegram 里的钱包机器人打开这个页面；码会送到那里。"
+  },
+  {
+   "id": 11,
+   "kind": "string:no_camera",
+   "where": "script message no_camera",
+   "en": "No camera here. Paste the code instead.",
+   "t": "这里没有摄像头。请改为粘贴码。"
+  },
+  {
+   "id": 12,
+   "kind": "string:scan_prompt",
+   "where": "script message scan_prompt",
+   "en": "A Marigold code",
+   "t": "一个 Marigold 码"
+  }
+ ]
+}

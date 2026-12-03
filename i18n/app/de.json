@@ -1,0 +1,160 @@
+{
+ "page": "app",
+ "lang": "de",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold",
+   "t": "Marigold"
+  },
+  {
+   "id": 2,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold — Testnet Faucet",
+   "t": "Marigold — Testnetz-Faucet"
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Take a note. Three testnet bearer notes, 11.10 MAGLD, straight from Telegram.",
+   "t": "Nimm einen Schein. Drei Testnetz-Scheine als Inhaberpapier, 11,10 MAGLD, direkt aus Telegram."
+  },
+  {
+   "id": 4,
+   "kind": "block",
+   "where": "div.kicker",
+   "en": "Marigold · testnet faucet",
+   "t": "Marigold · Testnetz-Faucet"
+  },
+  {
+   "id": 5,
+   "kind": "block",
+   "where": "h1",
+   "en": "Take a note.",
+   "t": "Nimm einen Schein."
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p.sub",
+   "en": "One tap gives you three real Marigold bearer notes — 10, 1 and 0.1 MAGLD, 11.10 in all. Testnet money: worthless by design, real in every other way.",
+   "t": "Ein Tippen gibt dir drei echte Marigold-Scheine als Inhaberpapier — 10, 1 und 0,1 MAGLD, zusammen 11,10. Testnetz-Geld: absichtlich wertlos, in jeder anderen Hinsicht echt."
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "button",
+   "en": "Claim a note bundle",
+   "t": "Schein-Bündel abholen"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "div.warn",
+   "en": "<strong>These are bearer notes.</strong> Whoever holds these codes owns the money. Take them into your wallet now, then treat this screen as spent paper.",
+   "t": "<strong>Das sind Inhaberpapiere.</strong> Wer diese Codes hat, dem gehört das Geld. Hol sie jetzt in deine Wallet und behandle diesen Bildschirm danach wie entwertetes Papier."
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "p.sub in #how",
+   "en": "In your wallet, once it is connected: <code>receive &lt;code&gt;</code> for each note, <strong>the big one first</strong>. Paste the text or scan the QR from another screen. The wallet checks the note on the chain and makes it yours alone; from that moment nobody else can spend it.",
+   "t": "In deiner Wallet, sobald sie verbunden ist: <code>receive &lt;code&gt;</code> für jeden Schein, <strong>den großen zuerst</strong>. Füg den Text ein oder scanne den QR-Code von einem anderen Bildschirm. Die Wallet prüft den Schein auf der Chain und macht ihn allein zu deinem; von diesem Moment an kann ihn niemand sonst ausgeben."
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "p.hint in #how",
+   "en": "New here? The wallet is at <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>.",
+   "t": "Neu hier? Die Wallet gibt es unter <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>."
+  },
+  {
+   "id": 11,
+   "kind": "string:copied",
+   "where": "script message copied",
+   "en": "Copied",
+   "t": "Kopiert"
+  },
+  {
+   "id": 12,
+   "kind": "string:select_and_copy",
+   "where": "script message select_and_copy",
+   "en": "Select and copy",
+   "t": "Markieren und kopieren"
+  },
+  {
+   "id": 13,
+   "kind": "string:minting",
+   "where": "script message minting",
+   "en": "Minting…",
+   "t": "Wird erzeugt…"
+  },
+  {
+   "id": 14,
+   "kind": "string:copy_code",
+   "where": "script message copy_code",
+   "en": "Copy code",
+   "t": "Code kopieren"
+  },
+  {
+   "id": 15,
+   "kind": "string:claimed",
+   "where": "script message claimed",
+   "en": "Claimed — take your notes",
+   "t": "Abgeholt — nimm deine Scheine"
+  },
+  {
+   "id": 16,
+   "kind": "string:unreachable",
+   "where": "script message unreachable",
+   "en": "Could not reach the faucet. Try again in a moment.",
+   "t": "Der Faucet ist nicht erreichbar. Versuch es gleich noch einmal."
+  },
+  {
+   "id": 17,
+   "kind": "string:claim",
+   "where": "script message claim",
+   "en": "Claim a note bundle",
+   "t": "Schein-Bündel abholen"
+  },
+  {
+   "id": 18,
+   "kind": "string:status",
+   "where": "script message status",
+   "en": "{ready} bundles ready · {served} claims served since restart",
+   "t": "{ready} Bündel bereit · {served} Abholungen seit dem Neustart"
+  },
+  {
+   "id": 19,
+   "kind": "string:err_daily_limit",
+   "where": "script message err_daily_limit",
+   "en": "The faucet reached its daily limit — try again tomorrow.",
+   "t": "Der Faucet hat sein Tageslimit erreicht — versuch es morgen wieder."
+  },
+  {
+   "id": 20,
+   "kind": "string:err_cooldown",
+   "where": "script message err_cooldown",
+   "en": "Easy there — one claim per hour per address. Try again in {minutes} minutes.",
+   "t": "Langsam — eine Abholung pro Stunde und Adresse. Versuch es in {minutes} Minuten wieder."
+  },
+  {
+   "id": 21,
+   "kind": "string:err_empty",
+   "where": "script message err_empty",
+   "en": "The faucet is out of ready notes right now — more are being minted, try again in a minute.",
+   "t": "Dem Faucet sind gerade die fertigen Scheine ausgegangen — neue werden erzeugt, versuch es in einer Minute wieder."
+  },
+  {
+   "id": 22,
+   "kind": "string:err_internal",
+   "where": "script message err_internal",
+   "en": "Internal faucet error — please report this.",
+   "t": "Interner Fehler im Faucet — bitte melde das."
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "page": "faucet",
+ "lang": "zh",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold — the testnet faucet",
+   "t": "Marigold — 测试网水龙头"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "The Marigold testnet faucet hands out real bearer notes: 10, 1 and 0.1 MAGLD a claim, once an hour. Testnet money, worthless by design, real in every other way.",
+   "t": "Marigold 测试网水龙头发放真正的不记名纸币：每次领取 10、1 和 0.1 MAGLD，每小时一次。测试网的钱，按设计一文不值，除此之外样样是真的。"
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold — the testnet faucet",
+   "t": "Marigold — 测试网水龙头"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Real bearer notes for the testnet: 10, 1 and 0.1 MAGLD a claim, once an hour.",
+   "t": "测试网上真正的不记名纸币：每次领取 10、1 和 0.1 MAGLD，每小时一次。"
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "一张 Marigold 样钞：面额固定为 1、10、100 和 1,000 的数字现金"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p.lede",
+   "en": "<strong>This faucet hands out real Marigold bearer notes</strong>, digital cash and not an account credit. One claim gives you three notes, 10, 1 and 0.1&nbsp;MAGLD, 11.10 in all. Testnet money: worthless by design, real in every other way.",
+   "t": "<strong>这个水龙头发放的是真正的 Marigold 不记名纸币</strong>，是数字现金，而不是记在账户里的一笔余额。领一次就有三张纸币：10、1 和 0.1&nbsp;MAGLD，共 11.10。测试网的钱：按设计一文不值，除此之外样样是真的。"
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "button.btn",
+   "en": "Claim a note bundle",
+   "t": "领取一组纸币"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "div.warn",
+   "en": "<strong>These are bearer notes.</strong> Whoever holds these codes owns the money. Import them into your wallet now, then treat this page as spent paper.",
+   "t": "<strong>这些是不记名纸币。</strong>谁拿着这些码，钱就是谁的。现在就把它们导入你的钱包，然后把这个页面当作用过的废纸。"
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "p.kicker in #how",
+   "en": "Then",
+   "t": "然后"
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "h2 in #how",
+   "en": "Put them in your wallet",
+   "t": "把它们放进你的钱包"
+  },
+  {
+   "id": 11,
+   "kind": "block",
+   "where": "h3 in #how",
+   "en": "Open the wallet",
+   "t": "打开钱包"
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "p in #how",
+   "en": "Open your Marigold wallet on the testnet. New here? <a href=\"https://marigold.cash/#start\">The three steps on marigold.cash</a> get you from nothing to a wallet in a few minutes.",
+   "t": "在测试网上打开你的 Marigold 钱包。第一次来？<a href=\"https://marigold.cash/#start\">marigold.cash 上的三个步骤</a>只需几分钟，就能让你从零开始拥有一个钱包。"
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "h3 in #how",
+   "en": "Take each note, big one first",
+   "t": "逐张收下，先收大的"
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "p in #how",
+   "en": "In the desktop app, open the <em>Pay</em> tab, paste a code under \"A code you were given\" and press <em>Take it</em>. In the terminal wallet, <code>receive &lt;code&gt;</code> does the same. Go top to bottom: the 10 first, then the 1, then the 0.1.",
+   "t": "在桌面应用里，打开 <em>Pay</em>（付款）标签页，在「A code you were given」（别人给你的码）下面粘贴一个码，然后点 <em>Take it</em>（收下）。在终端钱包里，<code>receive &lt;code&gt;</code> 做的是同一件事。从上往下来：先收 10，再收 1，最后收 0.1。"
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "h3 in #how",
+   "en": "It is yours from that moment",
+   "t": "从那一刻起，它就是你的"
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "p in #how",
+   "en": "Your wallet checks each note on the chain and at once turns its lock, so the code on this page can never be used again. Into a brand-new wallet, the first turn pays its fee out of the big note itself, so you receive the value as a spread of smaller notes, which is what you want for paying and being paid.",
+   "t": "你的钱包会在链上核对每一张纸币，并立刻换锁，所以这个页面上的码再也用不了。如果收进的是一个全新的钱包，第一次换锁的手续费就从那张大面额纸币本身里扣，于是你收到的是一组面额更小的纸币——付钱和收钱时，要的正是这样。"
+  },
+  {
+   "id": 17,
+   "kind": "string:copy_code",
+   "where": "script message copy_code",
+   "en": "Copy code",
+   "t": "复制码"
+  },
+  {
+   "id": 18,
+   "kind": "string:copied",
+   "where": "script message copied",
+   "en": "Copied ✓",
+   "t": "已复制 ✓"
+  },
+  {
+   "id": 19,
+   "kind": "string:selected",
+   "where": "script message selected",
+   "en": "Selected — press Ctrl+C",
+   "t": "已选中——请按 Ctrl+C"
+  },
+  {
+   "id": 20,
+   "kind": "string:minting",
+   "where": "script message minting",
+   "en": "Minting…",
+   "t": "正在铸造…"
+  },
+  {
+   "id": 21,
+   "kind": "string:a_note_of",
+   "where": "script message a_note_of",
+   "en": "a note of",
+   "t": "面额"
+  },
+  {
+   "id": 22,
+   "kind": "string:claimed",
+   "where": "script message claimed",
+   "en": "Claimed — import your notes",
+   "t": "已领取——导入你的纸币"
+  },
+  {
+   "id": 23,
+   "kind": "string:claim",
+   "where": "script message claim",
+   "en": "Claim a note bundle",
+   "t": "领取一组纸币"
+  },
+  {
+   "id": 24,
+   "kind": "string:status",
+   "where": "script message status",
+   "en": "{ready} bundles ready · {served} claims served since restart",
+   "t": "{ready} 组可领 · 重启以来已发放 {served} 次"
+  },
+  {
+   "id": 25,
+   "kind": "string:err_daily_limit",
+   "where": "script message err_daily_limit",
+   "en": "The faucet reached its daily limit — try again tomorrow.",
+   "t": "水龙头今天的额度已经用完——请明天再试。"
+  },
+  {
+   "id": 26,
+   "kind": "string:err_cooldown",
+   "where": "script message err_cooldown",
+   "en": "Easy there — one claim per hour per address. Try again in {minutes} minutes.",
+   "t": "别急——每个地址每小时只能领一次。请 {minutes} 分钟后再试。"
+  },
+  {
+   "id": 27,
+   "kind": "string:err_empty",
+   "where": "script message err_empty",
+   "en": "The faucet is out of ready notes right now — more are being minted, try again in a minute.",
+   "t": "水龙头眼下没有现成的纸币了——正在铸造新的，请一分钟后再试。"
+  },
+  {
+   "id": 28,
+   "kind": "string:err_internal",
+   "where": "script message err_internal",
+   "en": "Internal faucet error — please report this.",
+   "t": "水龙头内部出错——请报告这个问题。"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "page": "about",
+ "lang": "zh",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "About Marigold — who we are",
+   "t": "关于 Marigold — 我们是谁"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "Who builds Marigold, what marigold.cash Ltd is and holds, and what the registrar does for the things a chain cannot check.",
+   "t": "谁在构建 Marigold，marigold.cash Ltd 是一家什么样的公司、持有什么，以及对于链无法核验的事情，登记机构负责做什么。"
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "一张 Marigold 样钞：面额固定为 1、10、100 和 1,000 的数字现金"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "About Marigold — who we are",
+   "t": "关于 Marigold — 我们是谁"
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Who builds Marigold, what marigold.cash Ltd is and holds, and what the registrar does for the things a chain cannot check.",
+   "t": "谁在构建 Marigold，marigold.cash Ltd 是一家什么样的公司、持有什么，以及对于链无法核验的事情，登记机构负责做什么。"
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p.lede",
+   "en": "<strong>Marigold is built in the open</strong> by a small group of people who think digital money forgot what cash got right. The software, the papers and this site are public on <a href=\"https://github.com/marigoldcash\">GitHub</a>, the chain runs as a public testnet that anyone can join, and nothing about it is for sale.",
+   "t": "<strong>Marigold 是公开构建的</strong>，构建它的是一小群人：我们认为，数字货币忘掉了现金做对的那些事。软件、白皮书和这个网站都公开在 <a href=\"https://github.com/marigoldcash\">GitHub</a> 上；这条链作为一个任何人都能加入的公共测试网运行；它的一切都不出售。"
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "p.kicker in #what-we-do",
+   "en": "What we do",
+   "t": "我们做什么"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "h2 in #what-we-do",
+   "en": "Build the software, keep the lights on",
+   "t": "构建软件，让一切保持运转"
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "p in #what-we-do",
+   "en": "We write and sign the wallet and the node, in the open, under an open-source licence. We run what a public testnet needs to be usable on day one: the public node that a fresh wallet connects to, an archival node that keeps the whole history, the faucet that hands out test notes, and the release channel that tells a wallet when a newer version exists. Every one of those is a convenience, not a dependency: a wallet can run its own node, anyone can run an archive, and the chain does not know we exist.",
+   "t": "我们以开源许可证公开编写并签署钱包和节点。一个公共测试网要从第一天起就能用，需要些什么，我们就运行什么：新钱包连接的公共节点、保存全部历史的归档节点、发放测试纸币的水龙头，以及在有新版本时通知钱包的发布渠道。这些都只是便利，而不是依赖：钱包可以运行自己的节点，任何人都可以运行归档节点，而链根本不知道我们的存在。"
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "p.kicker in #company",
+   "en": "The company",
+   "t": "公司"
+  },
+  {
+   "id": 11,
+   "kind": "block",
+   "where": "h2 in #company",
+   "en": "marigold.cash Ltd",
+   "t": "marigold.cash Ltd"
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "p in #company",
+   "en": "<strong>A company limited by guarantee, registered in England and Wales.</strong> Marigold.cash Ltd, company number 17514169, registered on 12 October 2026.",
+   "t": "<strong>一家担保有限公司，在英格兰和威尔士注册。</strong>Marigold.cash Ltd，公司编号 17514169，于 2026 年 10 月 12 日注册。"
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "p in #company",
+   "en": "A company limited by guarantee has no shareholders and pays no dividends. The articles carry open-source clauses: the software the company publishes stays under an open-source licence, and the company cannot be turned into something that sells it.",
+   "t": "担保有限公司没有股东，也不派发股息。公司章程中写有开源条款：公司发布的软件始终采用开源许可证，公司也不能被改造成出售这些软件的机构。"
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "p in #company",
+   "en": "<strong>What the company holds:</strong> the name, the domain, the keys that sign the releases, and the services listed above. <strong>What it does not hold:</strong> the coin. Nobody issues Marigold; it is mined, and the chain's rules decide who gets what. There is no token sale, no presale and nothing to buy, and if someone offers you Marigold for money before the network launches, they are not us.",
+   "t": "<strong>公司持有的：</strong>名称、域名、为发布版本签名的密钥，以及上面列出的各项服务。<strong>公司不持有的：</strong>币。没有人发行 Marigold；它是挖出来的，谁得到什么由链的规则决定。没有代币销售，没有预售，也没有任何东西可买；如果有人在网络上线之前向你出售 Marigold，那不是我们。"
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "p.kicker in #registrar",
+   "en": "The registrar",
+   "t": "登记机构"
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "h2 in #registrar",
+   "en": "What the chain cannot check, someone has to",
+   "t": "链无法核验的事，总得有人来做"
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "p in #registrar",
+   "en": "Almost everything on Marigold is checked by the chain itself: a note is real or it is not, a company's lane belongs to whoever claimed it first, a proof verifies or it does not. A few things are facts about the world that no chain can check, and for those the company acts as the <strong>registrar</strong>.",
+   "t": "Marigold 上几乎所有东西都由链自己核验：一张纸币要么是真的，要么不是；一家公司的通道归最先认领它的人；一份证明要么验证通过，要么不通过。有少数几件事是关于现实世界的事实，任何链都无法核验，对于这些事，公司充当<strong>登记机构</strong>。"
+  },
+  {
+   "id": 18,
+   "kind": "block",
+   "where": "p in #registrar",
+   "en": "The first such thing is before our testers now: a proposal to pay shops that take Marigold at the till, a small share of the block reward as a thank-you for taking Marigold. But this is only for verified, genuine shops. Checking that a business is real is the registrar's work, and so is taking a till off the register when the shop closes or the device is stolen. The rules the registrar works by, how a shop is verified, revoked and appealed, are written and published before the first shop is registered, and the design is public while it is being discussed.",
+   "t": "第一件这样的事，现在已经摆在我们的测试者面前：一项提案，向在收银台接受 Marigold 的商店支付区块奖励的一小部分，作为对他们接受 Marigold 的感谢。但这只针对经过核实的真实商店。核实一家商户是否真实存在，是登记机构的工作；商店关门或设备被盗时，把那台收银设备从登记册上撤下，也是登记机构的工作。登记机构遵循的规则——商店如何核实、如何撤销、如何申诉——会在第一家商店登记之前写好并公布，而且这项设计在讨论期间就是公开的。"
+  },
+  {
+   "id": 19,
+   "kind": "block",
+   "where": "p in #registrar",
+   "en": "Company lanes need no registrar. The chain is the registry: the first valid claim of a tag holds it, and nobody keeps a list.",
+   "t": "企业通道不需要登记机构。链本身就是登记簿：一个标签归第一个有效认领它的人，没有人保管名单。"
+  },
+  {
+   "id": 20,
+   "kind": "block",
+   "where": "p.kicker in #contact",
+   "en": "Get in touch",
+   "t": "联系我们"
+  },
+  {
+   "id": 21,
+   "kind": "block",
+   "where": "h2 in #contact",
+   "en": "Where to find us",
+   "t": "在哪里找到我们"
+  },
+  {
+   "id": 22,
+   "kind": "block",
+   "where": "li in #contact",
+   "en": "<a href=\"https://marigoldcash.t.me\">marigoldcash.t.me</a> to contact us.",
+   "t": "<a href=\"https://marigoldcash.t.me\">marigoldcash.t.me</a>：联系我们。"
+  },
+  {
+   "id": 23,
+   "kind": "block",
+   "where": "li in #contact",
+   "en": "<a href=\"https://github.com/marigoldcash\">github.com/marigoldcash</a> for the code, the papers and the issue tracker.",
+   "t": "<a href=\"https://github.com/marigoldcash\">github.com/marigoldcash</a>：代码、白皮书和问题追踪。"
+  },
+  {
+   "id": 24,
+   "kind": "block",
+   "where": "li in #contact",
+   "en": "<a href=\"https://t.me/marigoldcash_official\">@marigoldcash_official</a> on Telegram for release notes.",
+   "t": "<a href=\"https://t.me/marigoldcash_official\">@marigoldcash_official</a>：在 Telegram 上获取版本发布说明。"
+  }
+ ]
+}

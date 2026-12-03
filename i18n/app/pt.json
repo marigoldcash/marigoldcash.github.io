@@ -1,0 +1,160 @@
+{
+ "page": "app",
+ "lang": "pt",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "Marigold",
+   "t": "Marigold"
+  },
+  {
+   "id": 2,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "Marigold — Testnet Faucet",
+   "t": "Marigold — Faucet da rede de testes"
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Take a note. Three testnet bearer notes, 11.10 MAGLD, straight from Telegram.",
+   "t": "Pegue uma cédula. Três cédulas ao portador da rede de testes, 11,10 MAGLD, direto do Telegram."
+  },
+  {
+   "id": 4,
+   "kind": "block",
+   "where": "div.kicker",
+   "en": "Marigold · testnet faucet",
+   "t": "Marigold · faucet da rede de testes"
+  },
+  {
+   "id": 5,
+   "kind": "block",
+   "where": "h1",
+   "en": "Take a note.",
+   "t": "Pegue uma cédula."
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p.sub",
+   "en": "One tap gives you three real Marigold bearer notes — 10, 1 and 0.1 MAGLD, 11.10 in all. Testnet money: worthless by design, real in every other way.",
+   "t": "Um toque dá a você três cédulas ao portador Marigold de verdade — de 10, 1 e 0,1 MAGLD, 11,10 ao todo. Dinheiro da rede de testes: sem valor, de propósito, mas de verdade em todo o resto."
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "button",
+   "en": "Claim a note bundle",
+   "t": "Pegar um pacote de cédulas"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "div.warn",
+   "en": "<strong>These are bearer notes.</strong> Whoever holds these codes owns the money. Take them into your wallet now, then treat this screen as spent paper.",
+   "t": "<strong>Estas são cédulas ao portador.</strong> Quem tiver estes códigos é dono do dinheiro. Leve-as para a sua carteira agora e depois trate esta tela como papel já gasto."
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "p.sub in #how",
+   "en": "In your wallet, once it is connected: <code>receive &lt;code&gt;</code> for each note, <strong>the big one first</strong>. Paste the text or scan the QR from another screen. The wallet checks the note on the chain and makes it yours alone; from that moment nobody else can spend it.",
+   "t": "Na sua carteira, depois de conectada: <code>receive &lt;code&gt;</code> para cada cédula, <strong>a maior primeiro</strong>. Cole o texto ou escaneie o QR de outra tela. A carteira confere a cédula na cadeia e a torna só sua; a partir desse momento, ninguém mais pode gastá-la."
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "p.hint in #how",
+   "en": "New here? The wallet is at <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>.",
+   "t": "Novo por aqui? A carteira está em <a href=\"https://github.com/marigoldcash/marigold-wallet\">github.com/marigoldcash/marigold-wallet</a>."
+  },
+  {
+   "id": 11,
+   "kind": "string:copied",
+   "where": "script message copied",
+   "en": "Copied",
+   "t": "Copiado"
+  },
+  {
+   "id": 12,
+   "kind": "string:select_and_copy",
+   "where": "script message select_and_copy",
+   "en": "Select and copy",
+   "t": "Selecione e copie"
+  },
+  {
+   "id": 13,
+   "kind": "string:minting",
+   "where": "script message minting",
+   "en": "Minting…",
+   "t": "Criando cédulas…"
+  },
+  {
+   "id": 14,
+   "kind": "string:copy_code",
+   "where": "script message copy_code",
+   "en": "Copy code",
+   "t": "Copiar código"
+  },
+  {
+   "id": 15,
+   "kind": "string:claimed",
+   "where": "script message claimed",
+   "en": "Claimed — take your notes",
+   "t": "Pronto — pegue as suas cédulas"
+  },
+  {
+   "id": 16,
+   "kind": "string:unreachable",
+   "where": "script message unreachable",
+   "en": "Could not reach the faucet. Try again in a moment.",
+   "t": "Não foi possível falar com o faucet. Tente de novo daqui a pouco."
+  },
+  {
+   "id": 17,
+   "kind": "string:claim",
+   "where": "script message claim",
+   "en": "Claim a note bundle",
+   "t": "Pegar um pacote de cédulas"
+  },
+  {
+   "id": 18,
+   "kind": "string:status",
+   "where": "script message status",
+   "en": "{ready} bundles ready · {served} claims served since restart",
+   "t": "{ready} pacotes prontos · {served} pedidos atendidos desde o reinício"
+  },
+  {
+   "id": 19,
+   "kind": "string:err_daily_limit",
+   "where": "script message err_daily_limit",
+   "en": "The faucet reached its daily limit — try again tomorrow.",
+   "t": "O faucet chegou ao limite do dia — tente de novo amanhã."
+  },
+  {
+   "id": 20,
+   "kind": "string:err_cooldown",
+   "where": "script message err_cooldown",
+   "en": "Easy there — one claim per hour per address. Try again in {minutes} minutes.",
+   "t": "Calma lá — um pedido por hora por endereço. Tente de novo em {minutes} minutos."
+  },
+  {
+   "id": 21,
+   "kind": "string:err_empty",
+   "where": "script message err_empty",
+   "en": "The faucet is out of ready notes right now — more are being minted, try again in a minute.",
+   "t": "O faucet está sem cédulas prontas agora — mais cédulas estão sendo criadas, tente de novo daqui a um minuto."
+  },
+  {
+   "id": 22,
+   "kind": "string:err_internal",
+   "where": "script message err_internal",
+   "en": "Internal faucet error — please report this.",
+   "t": "Erro interno do faucet — por favor, avise a gente."
+  }
+ ]
+}

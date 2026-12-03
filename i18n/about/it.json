@@ -1,0 +1,174 @@
+{
+ "page": "about",
+ "lang": "it",
+ "items": [
+  {
+   "id": 1,
+   "kind": "meta:title",
+   "where": "<title>",
+   "en": "About Marigold — who we are",
+   "t": "Chi siamo — le persone dietro Marigold"
+  },
+  {
+   "id": 2,
+   "kind": "meta:description",
+   "where": "meta description",
+   "en": "Who builds Marigold, what marigold.cash Ltd is and holds, and what the registrar does for the things a chain cannot check.",
+   "t": "Chi costruisce Marigold, che cos'è e che cosa possiede marigold.cash Ltd, e che cosa fa il conservatore del registro per le cose che una catena non può verificare."
+  },
+  {
+   "id": 3,
+   "kind": "meta:og:image:alt",
+   "where": "meta og:image:alt",
+   "en": "A Marigold specimen note: digital cash in fixed notes of 1, 10, 100 and 1,000",
+   "t": "Una banconota Marigold in facsimile: contante digitale in banconote di taglio fisso da 1, 10, 100 e 1.000"
+  },
+  {
+   "id": 4,
+   "kind": "meta:og:title",
+   "where": "meta og:title",
+   "en": "About Marigold — who we are",
+   "t": "Chi siamo — le persone dietro Marigold"
+  },
+  {
+   "id": 5,
+   "kind": "meta:og:description",
+   "where": "meta og:description",
+   "en": "Who builds Marigold, what marigold.cash Ltd is and holds, and what the registrar does for the things a chain cannot check.",
+   "t": "Chi costruisce Marigold, che cos'è e che cosa possiede marigold.cash Ltd, e che cosa fa il conservatore del registro per le cose che una catena non può verificare."
+  },
+  {
+   "id": 6,
+   "kind": "block",
+   "where": "p.lede",
+   "en": "<strong>Marigold is built in the open</strong> by a small group of people who think digital money forgot what cash got right. The software, the papers and this site are public on <a href=\"https://github.com/marigoldcash\">GitHub</a>, the chain runs as a public testnet that anyone can join, and nothing about it is for sale.",
+   "t": "<strong>Marigold si costruisce alla luce del sole</strong>, da un piccolo gruppo di persone convinte che il denaro digitale abbia dimenticato quello che il contante faceva bene. Il software, i documenti e questo sito sono pubblici su <a href=\"https://github.com/marigoldcash\">GitHub</a>, la catena gira come rete di prova pubblica a cui chiunque può unirsi, e niente di tutto questo è in vendita."
+  },
+  {
+   "id": 7,
+   "kind": "block",
+   "where": "p.kicker in #what-we-do",
+   "en": "What we do",
+   "t": "Che cosa facciamo"
+  },
+  {
+   "id": 8,
+   "kind": "block",
+   "where": "h2 in #what-we-do",
+   "en": "Build the software, keep the lights on",
+   "t": "Costruire il software, tenere le luci accese"
+  },
+  {
+   "id": 9,
+   "kind": "block",
+   "where": "p in #what-we-do",
+   "en": "We write and sign the wallet and the node, in the open, under an open-source licence. We run what a public testnet needs to be usable on day one: the public node that a fresh wallet connects to, an archival node that keeps the whole history, the faucet that hands out test notes, and the release channel that tells a wallet when a newer version exists. Every one of those is a convenience, not a dependency: a wallet can run its own node, anyone can run an archive, and the chain does not know we exist.",
+   "t": "Scriviamo e firmiamo il portafoglio e il nodo, alla luce del sole, con una licenza open source. Facciamo girare quello che serve a una rete di prova pubblica per essere usabile dal primo giorno: il nodo pubblico a cui si collega un portafoglio appena creato, un nodo archivio che conserva tutta la storia, il faucet che distribuisce banconote di prova, e il canale delle versioni che avvisa un portafoglio quando ne esiste una più recente. Ognuna di queste cose è una comodità, non una dipendenza: un portafoglio può far girare un nodo proprio, chiunque può tenere un archivio, e la catena non sa nemmeno che esistiamo."
+  },
+  {
+   "id": 10,
+   "kind": "block",
+   "where": "p.kicker in #company",
+   "en": "The company",
+   "t": "La società"
+  },
+  {
+   "id": 11,
+   "kind": "block",
+   "where": "h2 in #company",
+   "en": "marigold.cash Ltd",
+   "t": "marigold.cash Ltd"
+  },
+  {
+   "id": 12,
+   "kind": "block",
+   "where": "p in #company",
+   "en": "<strong>A company limited by guarantee, registered in England and Wales.</strong> Marigold.cash Ltd, company number 17514169, registered on 12 October 2026.",
+   "t": "<strong>Una company limited by guarantee, società senza capitale azionario registrata in Inghilterra e Galles.</strong> Marigold.cash Ltd, numero di registrazione 17514169, registrata il 12 ottobre 2026."
+  },
+  {
+   "id": 13,
+   "kind": "block",
+   "where": "p in #company",
+   "en": "A company limited by guarantee has no shareholders and pays no dividends. The articles carry open-source clauses: the software the company publishes stays under an open-source licence, and the company cannot be turned into something that sells it.",
+   "t": "Una company limited by guarantee non ha azionisti e non distribuisce dividendi. Il suo statuto contiene clausole open source: il software che la società pubblica resta sotto una licenza open source, e la società non può essere trasformata in qualcosa che lo vende."
+  },
+  {
+   "id": 14,
+   "kind": "block",
+   "where": "p in #company",
+   "en": "<strong>What the company holds:</strong> the name, the domain, the keys that sign the releases, and the services listed above. <strong>What it does not hold:</strong> the coin. Nobody issues Marigold; it is mined, and the chain's rules decide who gets what. There is no token sale, no presale and nothing to buy, and if someone offers you Marigold for money before the network launches, they are not us.",
+   "t": "<strong>Che cosa possiede la società:</strong> il nome, il dominio, le chiavi che firmano le versioni e i servizi elencati sopra. <strong>Che cosa non possiede:</strong> la moneta. Nessuno emette Marigold: si mina, e sono le regole della catena a decidere chi riceve che cosa. Non c'è nessuna vendita di token, nessuna prevendita e niente da comprare, e se qualcuno ti offre Marigold in cambio di soldi prima del lancio della rete, non siamo noi."
+  },
+  {
+   "id": 15,
+   "kind": "block",
+   "where": "p.kicker in #registrar",
+   "en": "The registrar",
+   "t": "Il conservatore del registro"
+  },
+  {
+   "id": 16,
+   "kind": "block",
+   "where": "h2 in #registrar",
+   "en": "What the chain cannot check, someone has to",
+   "t": "Quello che la catena non può verificare, deve verificarlo qualcuno"
+  },
+  {
+   "id": 17,
+   "kind": "block",
+   "where": "p in #registrar",
+   "en": "Almost everything on Marigold is checked by the chain itself: a note is real or it is not, a company's lane belongs to whoever claimed it first, a proof verifies or it does not. A few things are facts about the world that no chain can check, and for those the company acts as the <strong>registrar</strong>.",
+   "t": "Quasi tutto su Marigold lo verifica la catena stessa: una banconota è vera oppure no, la corsia di un'azienda appartiene a chi l'ha rivendicata per primo, una prova regge oppure no. Alcune cose però sono fatti del mondo che nessuna catena può verificare, e per quelle la società fa da <strong>conservatore del registro</strong>."
+  },
+  {
+   "id": 18,
+   "kind": "block",
+   "where": "p in #registrar",
+   "en": "The first such thing is before our testers now: a proposal to pay shops that take Marigold at the till, a small share of the block reward as a thank-you for taking Marigold. But this is only for verified, genuine shops. Checking that a business is real is the registrar's work, and so is taking a till off the register when the shop closes or the device is stolen. The rules the registrar works by, how a shop is verified, revoked and appealed, are written and published before the first shop is registered, and the design is public while it is being discussed.",
+   "t": "La prima di queste cose è già davanti ai nostri tester: una proposta per pagare i negozi che accettano Marigold alla cassa, una piccola parte della ricompensa di blocco come ringraziamento per accettare Marigold. Ma vale solo per negozi verificati e reali. Controllare che un'attività sia vera è il lavoro del conservatore del registro, e lo è anche togliere una cassa dal registro quando il negozio chiude o il dispositivo viene rubato. Le regole con cui lavora il conservatore del registro, cioè come un negozio viene verificato, revocato e come si presenta ricorso, vengono scritte e pubblicate prima che si registri il primo negozio, e il progetto è pubblico mentre se ne discute."
+  },
+  {
+   "id": 19,
+   "kind": "block",
+   "where": "p in #registrar",
+   "en": "Company lanes need no registrar. The chain is the registry: the first valid claim of a tag holds it, and nobody keeps a list.",
+   "t": "Le corsie delle aziende non hanno bisogno di un conservatore del registro. Il registro è la catena: la prima rivendicazione valida di una sigla se la tiene, e nessuno tiene un elenco."
+  },
+  {
+   "id": 20,
+   "kind": "block",
+   "where": "p.kicker in #contact",
+   "en": "Get in touch",
+   "t": "Contattaci"
+  },
+  {
+   "id": 21,
+   "kind": "block",
+   "where": "h2 in #contact",
+   "en": "Where to find us",
+   "t": "Dove trovarci"
+  },
+  {
+   "id": 22,
+   "kind": "block",
+   "where": "li in #contact",
+   "en": "<a href=\"https://marigoldcash.t.me\">marigoldcash.t.me</a> to contact us.",
+   "t": "<a href=\"https://marigoldcash.t.me\">marigoldcash.t.me</a> per contattarci."
+  },
+  {
+   "id": 23,
+   "kind": "block",
+   "where": "li in #contact",
+   "en": "<a href=\"https://github.com/marigoldcash\">github.com/marigoldcash</a> for the code, the papers and the issue tracker.",
+   "t": "<a href=\"https://github.com/marigoldcash\">github.com/marigoldcash</a> per il codice, i documenti e le segnalazioni."
+  },
+  {
+   "id": 24,
+   "kind": "block",
+   "where": "li in #contact",
+   "en": "<a href=\"https://t.me/marigoldcash_official\">@marigoldcash_official</a> on Telegram for release notes.",
+   "t": "<a href=\"https://t.me/marigoldcash_official\">@marigoldcash_official</a> su Telegram per le note di rilascio."
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marigold para empresas — demuestra que tus registros estaban ahí</title>
+<meta name="description" content="Un carril propio en la cadena de Marigold: ancla las huellas de tus registros con una transacción por lote y deja que cualquiera las verifique años después sin preguntarte a ti, ni a nosotros, ni a nadie.">
+<meta property="og:image" content="https://marigold.cash/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un billete de muestra de Marigold: efectivo digital en billetes fijos de 1, 10, 100 y 1.000">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@marigoldcash">
+<meta property="og:title" content="Marigold para empresas — demuestra que tus registros estaban ahí">
+<meta property="og:description" content="Un carril propio en la cadena de Marigold: ancla las huellas de tus registros con una transacción por lote y deja que cualquiera las verifique años después sin preguntarte a ti, ni a nosotros, ni a nadie.">
+<meta property="og:url" content="https://marigold.cash/es/companies/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/chrome.css?v=746dca38">
+<style>
+  :root{
+    --ink:#141f19; --note:#18291f; --note-edge:#0f1813; --gold:#e4a33d;
+    --amber:#c9761f; --petal:#f3cf82; --cream:#efe7d3; --moss:#9aa894;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--page-bg);color:var(--page-fg);font-family:"Fraunces",serif;font-weight:300;line-height:1.6}
+  /* ---------- the page under the note ---------- */
+  .page{max-width:62rem;margin:0 auto;padding:0 1.2rem 1rem}
+  .lede{
+    max-width:40em;margin:3rem auto 2.4rem;text-align:center;
+    font-size:clamp(1.15rem,2.4vw,1.4rem);line-height:1.55;color:var(--text-3);
+  }
+  .lede strong{font-weight:500;color:var(--page-fg)}
+  .kicker{
+    font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--amber);margin:0 0 .5rem;
+  }
+  h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:400;margin:0 0 .9rem;letter-spacing:.01em}
+  section{margin-top:3.4rem;scroll-margin-top:1.5rem}
+  .steps{
+    counter-reset:step;
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.1rem;
+  }
+  .step{
+    counter-increment:step;
+    background:var(--card);border:1px solid var(--line-2);border-radius:14px;padding:1.3rem 1.3rem 1.2rem;
+    box-shadow:0 18px 40px -30px var(--shadow);
+    display:flex;flex-direction:column;gap:.6rem;
+  }
+  .step::before{
+    content:counter(step,decimal-leading-zero);
+    font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.2em;color:var(--amber);
+  }
+  .step h3{font-size:1.15rem;font-weight:500;margin:0}
+  .step p{margin:0;color:var(--text);font-size:.98rem}
+  .step .cta{margin-top:auto;padding-top:.6rem}
+  .step ol{margin:0;padding-left:1.2rem;color:var(--text);font-size:.98rem;display:flex;flex-direction:column;gap:.4rem}
+  .step em{font-style:italic;color:var(--page-fg)}
+  pre{
+    font-family:"IBM Plex Mono",monospace;font-size:.82rem;line-height:1.55;
+    background:var(--note);color:var(--petal);border-radius:10px;padding:.9rem 1rem;
+    overflow-x:auto;margin:.3rem 0 0;
+  }
+  code{font-family:"IBM Plex Mono",monospace;font-size:.88em;background:var(--line);border-radius:4px;padding:1px 5px}
+  pre code{background:none;padding:0;font-size:1em}
+  a{color:var(--amber)}
+  a:hover{color:var(--link-hover)}
+  .btn{
+    display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:.76rem;letter-spacing:.12em;
+    text-transform:uppercase;text-decoration:none;color:var(--note-edge);background:var(--gold);
+    border:1px solid var(--amber);border-radius:10px;padding:.7rem 1rem;
+  }
+  .btn:hover{background:#f0b45a;color:var(--note)}
+  .btn.quiet{background:transparent;color:var(--text-2);border-color:var(--line-3)}
+  .btn.quiet:hover{color:var(--page-fg);border-color:var(--amber)}
+  .row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+  .dl{display:flex;flex-direction:column;gap:.6rem;margin-top:.2rem}
+  .dl select{
+    font-family:"IBM Plex Mono",monospace;font-size:.8rem;letter-spacing:.04em;color:var(--page-fg);
+    background:var(--card);border:1px solid var(--line-3);border-radius:10px;padding:.6rem .8rem;width:100%;
+  }
+  .dl .btn{text-align:center}
+  .dl-note{font-size:.82rem;color:var(--text-2);margin:0;min-height:1.2em}
+  .unsigned{border-top:1px solid var(--line);padding-top:.6rem;font-size:.92rem;color:var(--text);display:flex;flex-direction:column;gap:.5rem}
+  .unsigned[hidden]{display:none}
+  .unsigned p{margin:0}
+  .unsigned ol{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.3rem}
+  .unsigned pre{margin:0;font-size:.78rem}
+  .shot{width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+  details.fine{border-top:1px solid var(--line);padding-top:.5rem;font-size:.9rem;color:var(--text)}
+  details.fine summary{cursor:pointer;color:var(--page-fg);font-weight:500}
+  details.fine p{margin:.5rem 0 0}
+  .papers{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.1rem}
+  .paper{
+    display:block;text-decoration:none;color:inherit;
+    background:var(--note);border:1px solid rgba(228,163,61,.45);border-radius:14px;padding:1.4rem 1.4rem 1.3rem;
+    position:relative;overflow:hidden;
+  }
+  .paper::before{content:"";position:absolute;inset:8px;border:1px solid rgba(228,163,61,.25);border-radius:9px;pointer-events:none}
+  .paper .kicker{color:var(--gold)}
+  .paper h3{color:var(--cream);font-weight:400;font-size:1.3rem;margin:0 0 .4rem}
+  .paper p{color:var(--moss);margin:0;font-size:.95rem}
+  .paper:hover{border-color:var(--gold)}
+  .facts{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem;
+    font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.04em;
+  }
+  .facts div{border-top:2px solid var(--gold);padding-top:.6rem;color:var(--text)}
+  .facts b{display:block;font-size:1.25rem;font-weight:500;color:var(--page-fg);letter-spacing:0;font-family:"Fraunces",serif}
+  .note-of-caution{
+    margin-top:3.4rem;border-left:3px solid var(--gold);padding:.2rem 0 .2rem 1.1rem;color:var(--text);max-width:44em;
+  }
+  .prose{color:var(--text);display:flex;flex-direction:column;gap:.9rem}
+  .prose strong{font-weight:500;color:var(--page-fg)}
+  .prose ul{padding-left:1.2rem;display:flex;flex-direction:column;gap:.4rem}
+</style>
+<!-- i18n:alternates -->
+<link rel="canonical" href="https://marigold.cash/es/companies/">
+<link rel="alternate" hreflang="en" href="https://marigold.cash/companies/">
+<link rel="alternate" hreflang="es" href="https://marigold.cash/es/companies/">
+<link rel="alternate" hreflang="de" href="https://marigold.cash/de/companies/">
+<link rel="alternate" hreflang="fr" href="https://marigold.cash/fr/companies/">
+<link rel="alternate" hreflang="it" href="https://marigold.cash/it/companies/">
+<link rel="alternate" hreflang="pt" href="https://marigold.cash/pt/companies/">
+<link rel="alternate" hreflang="ru" href="https://marigold.cash/ru/companies/">
+<link rel="alternate" hreflang="zh-Hans" href="https://marigold.cash/zh/companies/">
+<link rel="alternate" hreflang="x-default" href="https://marigold.cash/companies/">
+<meta property="og:locale" content="es_ES">
+<!-- /i18n:alternates -->
+</head>
+<body>
+
+<!-- chrome:header -->
+<script>
+  (function () {
+    var root = document.documentElement;
+    var t = null; try { t = localStorage.getItem("marigold-theme"); } catch (e) {}
+    if (t === "dark" || t === "light") root.setAttribute("data-theme", t);
+    var LANGS = ["es", "de", "fr", "it", "pt", "ru", "zh"], all = ["en"].concat(LANGS);
+    if (new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$").test(location.pathname)) return;
+    var pick = function (c) { c = String(c || "").toLowerCase().split(/[-_]/)[0]; return all.indexOf(c) >= 0 ? c : null; };
+    var want = null;
+    try { want = pick(new URLSearchParams(location.search).get("lang")); } catch (e) {}
+    if (!want) { try { want = pick(localStorage.getItem("marigold-lang")); } catch (e) {} }
+    if (!want) { var w = navigator.languages || [navigator.language]; for (var i = 0; i < w.length && !want; i++) want = pick(w[i]); }
+    if (!want || want === "en") return;
+    // the litepaper once kept every language in one page, with anchors like
+    // #phone-de; a link made then still lands on the right section
+    var hash = location.hash.replace(new RegExp("-" + want + "$"), "");
+    location.replace("/" + want + location.pathname + hash);
+  })();
+</script>
+<nav class="topbar">
+  <button class="tgl" id="themeBtn" type="button" aria-pressed="false">
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.2M12 19.4v2.2M4.2 12H2M22 12h-2.2M6.5 6.5 4.9 4.9M19.1 19.1l-1.6-1.6M17.5 6.5l1.6-1.6M4.9 19.1l1.6-1.6"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4 8.4 8.4 0 1 0 20 14.2Z"/></svg>
+    <span class="sr" id="themeLabel">Cambiar entre día y noche</span>
+  </button>
+  <div class="grow"></div>
+  <label class="langpick">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+    <span class="sr" id="langLabel">Idioma</span>
+    <select id="langSel" aria-labelledby="langLabel">
+      <option value="en">English</option>
+      <option value="es" selected>Español</option>
+      <option value="de">Deutsch</option>
+      <option value="fr">Français</option>
+      <option value="it">Italiano</option>
+      <option value="pt">Português</option>
+      <option value="ru">Русский</option>
+      <option value="zh">中文</option>
+    </select>
+  </label>
+</nav>
+<div class="sky">
+  <header class="note compact" aria-label="Billete de muestra de Marigold">
+    <div class="micro top" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+
+    <span class="corner tl" aria-hidden="true">1</span>
+    <span class="corner tr" aria-hidden="true">10</span>
+    <span class="corner bl" aria-hidden="true">100</span>
+    <span class="corner br" aria-hidden="true">1000</span>
+
+    <div class="face">
+      <img class="rosette" src="/rosette.svg" width="118" height="118" alt="Flor de Marigold">
+
+      <p class="wordmark"><a href="/es/">Marigold</a></p>
+
+      <h1 class="title">Para empresas</h1>
+
+      <p class="tag">demuestra que tus registros estaban ahí: un carril propio en la cadena</p>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <p class="status">Para empresas · anclaje</p>
+
+      <nav class="ways" aria-label="Páginas">
+        <a href="/es/">Inicio</a>
+        <a href="/es/litepaper/">Litepaper</a>
+        <a href="/whitepaper/">Whitepaper (en inglés)</a>
+        <a href="/es/faq/">Preguntas</a>
+        <a aria-current="page" href="/es/companies/">Empresas</a>
+        <a href="/es/about/">Quiénes somos</a>
+      </nav>
+    </div>
+
+    <div class="serial-row" aria-hidden="true">
+      <span>Nº 000005 — <span>muestra</span></span>
+      <span>marigold.cash</span>
+    </div>
+
+    <div class="micro bottom" aria-hidden="true">marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · marigold · digital cash · </div>
+  </header>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement, btn = document.getElementById("themeBtn");
+    var dark = function () {
+      var chosen = root.getAttribute("data-theme");
+      return chosen ? chosen === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    };
+    var apply = function () { btn.setAttribute("aria-pressed", dark() ? "true" : "false"); };
+    apply();
+    btn.addEventListener("click", function () {
+      var next = dark() ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("marigold-theme", next); } catch (e) {}
+      apply();
+    });
+    var sel = document.getElementById("langSel");
+    if (!sel || sel.parentNode.hidden) return;
+    var inline = sel.getAttribute("data-mode") === "inline";
+    var m = location.pathname.match(new RegExp("^\\/(es|de|fr|it|pt|ru|zh)(\\/.*)$"));
+    var rest = m ? m[2] : location.pathname;
+    if (inline) { var h = (root.getAttribute("lang") || "en").split("-")[0]; if (h) sel.value = h; }
+    sel.addEventListener("change", function () {
+      var l = sel.value;
+      try { localStorage.setItem("marigold-lang", l); } catch (e) {}
+      if (inline) { var u = new URL(location.href); u.searchParams.set("lang", l); location.href = u.href; return; }
+      location.href = (l === "en" ? "" : "/" + l) + rest + location.hash;
+    });
+  })();
+</script>
+<!-- /chrome:header -->
+
+<main class="page">
+
+  <section id="anchoring" style="margin-top:2.6rem">
+    <div class="prose" style="margin-bottom:1.8rem">
+    <p>Si tu negocio firma contratos, hojas de asistencia, facturas o informes, algún día tendrás que demostrar que un registro concreto existía en un día concreto y que no se ha modificado desde entonces. Marigold te da un sitio en la cadena para hacer esa prueba, y una forma de comprobarla que no depende de nadie, ni siquiera de nosotros.</p>
+    <p>Ese sitio es un <strong>carril</strong>: el rincón propio de tu empresa en la cadena, una etiqueta de cuatro letras, como el símbolo de una acción en bolsa, que lleva cada entrada que haces. Quien busque tus registros los encuentra por esa etiqueta, y nadie más puede hacer entradas con ella. Reclamas un carril una sola vez, con una única transacción desde el monedero Marigold —<code>lane claim ACME &lt;your company's key&gt; "Acme Ltd"</code>— por 100 MAGLD pagados al registro. La primera reclamación válida de una etiqueta se queda con ella. La reclamación queda anotada en la propia cadena, así que no hay formulario que rellenar, ni cuenta con nosotros, ni nadie que pueda quitártelo; guarda el número de transacción que te da el monedero: es tu prueba de propiedad. <em>Hoy, en la red de pruebas,</em> puedes reclamar un carril enseguida con monedas de prueba del grifo, para aprender el procedimiento y construir tu integración; el dinero de la red de pruebas no vale nada y la red de pruebas puede reiniciarse antes del lanzamiento, así que en el lanzamiento vuelves a reclamar tu carril de verdad, en la red principal.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>Lo que hace por ti</h3>
+        <p>Todo archivo digital tiene una huella: una serie corta de letras y números (un <em>hash</em>) que un ordenador calcula a partir del contenido del archivo. Cambia un solo carácter del archivo y la huella cambia por completo. A partir de ella no se puede reconstruir el archivo, así que no revela nada.</p>
+        <p>Anclar un registro significa poner su huella en la cadena, en tu carril, con una pequeña transacción. Desde ese momento la cadena guarda una constancia, con fecha y hora, de que existía un archivo con exactamente esa huella. Para anclar muchos registros a la vez, una técnica estándar (un <em>árbol de Merkle</em>) combina todas sus huellas en una sola, así que un mes entero de documentos firmados cuesta una sola transacción. Cada cliente recibe su registro, una breve <em>prueba de inclusión</em> que lo vincula con esa huella combinada, y el número de transacción.</p>
+        <p>Esa es toda la integración: una transacción por lote, nada de los registros en sí en la cadena y ninguna moneda en manos de tus clientes. Lo único que necesita tu sistema es una pequeña cantidad de MAGLD para pagar las comisiones de las transacciones.</p>
+      </div>
+      <div class="step">
+        <h3>Lo que hace falta para verificar</h3>
+        <p>Años después, cualquiera que tenga un registro y su prueba puede comprobarlo sin preguntarte a ti, ni a nosotros, ni a nadie:</p>
+        <ol>
+          <li>Vuelve a calcular la huella del registro. Si formaba parte de un conjunto de registros, hay que recorrer hacia atrás el árbol de Merkle; nuestro software se encarga de eso.</li>
+          <li>Busca la transacción, por su número o buscando en tu carril, en un <em>nodo de archivo</em>: una copia de la cadena que guarda todo el historial en lugar de borrar las entradas antiguas.</li>
+          <li>Comprueba que la transacción lleva esa huella combinada y lee la hora del bloque que la contiene. Esa hora es la que da fe.</li>
+        </ol>
+        <p>La codificación está publicada al completo, así que un programador puede escribir tanto la parte que ancla como la que comprueba en una tarde, en cualquier lenguaje.</p>
+        <div class="cta row"><a class="btn quiet" href="https://github.com/marigoldcash/marigold/blob/main/docs/marigold/LANE-REGISTRY.md">El registro, al completo (en inglés)</a><a class="btn quiet" href="https://github.com/marigoldcash/marigold/blob/main/docs/marigold/ANCHORING-GATEWAY.md">La codificación (en inglés)</a></div>
+      </div>
+      <div class="step">
+        <h3>La verificación como servicio</h3>
+        <p>Comprobar contra un nodo de archivo es gratis, y puedes tener el tuyo propio. Si prefieres no hacerlo, marigold.cash mantiene uno y responde a consultas de verificación a través de una interfaz web sencilla: si esta huella está anclada, en qué bloque y a qué hora.</p>
+        <p>10 MAGLD al mes por carril, que mantienen el archivo en marcha tanto si alguien verifica como si no. 0,01 MAGLD por consulta de verificación. Ambos importes se descuentan de un saldo que recargas en Marigold, y se muestran en la página de tu carril.</p>
+        <p><strong>La cadena no se queda con nada.</strong> Cada comisión pagada en la cadena va a los mineros que la protegen. Lo que cobra el servicio de verificación es lo que marigold.cash cobra por un servicio que mantiene, igual que cualquier proveedor cobra por el alojamiento, y con eso se pagan el archivo y las personas que construyen el software. Tus registros, tu carril y tus pruebas nunca dependen de ese servicio: si desapareciera mañana, cada comprobación descrita arriba seguiría funcionando contra cualquier nodo de archivo.</p>
+      </div>
+    </div>
+    <p class="note-of-caution" style="margin-top:2rem;max-width:none">El servicio de verificación abre junto con la pasarela de anclaje. Hasta entonces, verifica gratis contra cualquier nodo de archivo, incluido el nuestro.</p>
+  </section>
+
+  <section id="who">
+    <p class="kicker">Quién mantiene esto</p>
+    <h2>El archivo, el servicio y la cadena son tres cosas distintas</h2>
+    <div class="prose">
+      <p>La cadena es pública y no pertenece a nadie; tu carril, tus pruebas y la posibilidad de que cualquiera las verifique viven allí y no dependen de ninguna empresa. El nodo de archivo y el servicio de verificación los mantiene marigold.cash Ltd, la empresa sin ánimo de lucro que construye el software de Marigold, y son una comodidad, no una dependencia. En <a href="/es/about/">Quiénes somos</a> contamos qué es la empresa y qué hace.</p>
+    </div>
+  </section>
+
+</main>
+<!-- chrome:footer -->
+<footer class="site-foot">
+  <div class="inner">
+    <p class="lead">
+      <a href="/es/">marigold.cash</a> &middot; <a href="https://marigoldcash.t.me">marigoldcash.t.me</a><br>
+      <span>Sin venta de tokens. Sin preventa. Todavía no hay nada que comprar.</span><br>
+      <span>Cuando haya algo real, estará aquí.</span>
+    </p>
+    <hr>
+    <ul class="links">
+      <li><a href="/es/">Inicio</a></li>
+      <li><a href="/es/litepaper/">Litepaper</a></li>
+      <li><a href="/whitepaper/">Whitepaper (en inglés)</a></li>
+      <li><a href="/es/faq/">Preguntas</a></li>
+      <li><a href="/es/companies/">Empresas</a></li>
+      <li><a href="/es/about/">Quiénes somos</a></li>
+    </ul>
+    <ul class="links">
+      <li><a href="https://github.com/marigoldcash">GitHub</a></li>
+      <li><a href="https://x.com/marigoldcash">X</a></li>
+      <li><a href="https://www.youtube.com/@marigoldcash">YouTube</a></li>
+      <li><a href="https://marigoldcash.t.me">Telegram</a></li>
+    </ul>
+  </div>
+</footer>
+<a class="to-top" href="#top" id="toTop" aria-label="Volver arriba" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</a>
+<script>
+  (function () {
+    var b = document.getElementById("toTop"); if (!b) return;
+    var show = function () { b.hidden = (window.scrollY || document.documentElement.scrollTop) < 600; };
+    window.addEventListener("scroll", show, { passive: true }); show();
+    b.addEventListener("click", function (e) {
+      e.preventDefault();
+      var smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+    });
+  })();
+</script>
+<!-- /chrome:footer -->
+
+</body>
+</html>
