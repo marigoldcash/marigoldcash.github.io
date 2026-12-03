@@ -48,8 +48,8 @@
    "id": 7,
    "kind": "block",
    "where": "p in #anchoring",
-   "en": "That place is a <strong>lane</strong>: your company's own corner of the chain, a four-letter tag, like a ticker symbol, that every entry you make carries. Anyone looking for your records finds them by that tag, and nobody else can make entries under it. You claim a lane once, with a single transaction from the Marigold wallet — <code>lane claim ACME &lt;your company's key&gt; \"Acme Ltd\"</code> — for 100 MAGLD paid to the registry. The first valid claim of a tag holds it. The claim is recorded on the chain itself, so there is no form to fill, no account with us, and no one who can take it away; keep the transaction number the wallet gives you, it is your proof of ownership. <em>On the testnet today</em> you can claim a lane right away with test coins from the faucet, to learn the procedure and build your integration; testnet money is worth nothing and the testnet may be reset before launch, so you claim your real lane again at launch, on the main network.",
-   "t": "这个地方就是一条<strong>通道</strong>：你的公司在链上的专属角落，一个四个字母的标签，就像股票代码，你写入的每一条记录都带着它。任何想找你的记录的人，都能凭这个标签找到它们，而别人无法以这个标签写入任何记录。通道只需认领一次，用 Marigold 钱包发一笔交易——<code>lane claim ACME &lt;your company's key&gt; \"Acme Ltd\"</code>——向登记簿支付 100 MAGLD。一个标签归第一个有效认领它的人。认领记录在链上，所以不用填表，不用在我们这里开户，也没有人能把它收回；保存好钱包给你的交易编号，那就是你的所有权证明。<em>今天在测试网上</em>，你就可以用水龙头领来的测试币马上认领一条通道，熟悉流程、搭建你的集成；测试网的钱一文不值，测试网也可能在上线前重置，所以上线时，你要在主网上重新认领你真正的通道。"
+   "en": "That place is a <strong>lane</strong>: your company's own corner of the chain, a short tag, like a ticker symbol, that every entry you make carries. Anyone looking for your records finds them by that tag, and nobody else can make entries under it. You claim a lane once, with a single transaction from the Marigold wallet — <code>lane claim ACME &lt;your company's key&gt; \"Acme Ltd\"</code> — for 100 MAGLD paid to the registry. The first valid claim of a tag holds it. The claim is recorded on the chain itself, so there is no form to fill, no account with us, and no one who can take it away; keep the transaction number the wallet gives you, it is your proof of ownership. <em>On the testnet today</em> you can claim a lane right away with test coins from the faucet, to learn the procedure and build your integration; testnet money is worth nothing and the testnet may be reset before launch, so you claim your real lane again at launch, on the main network.",
+   "t": "这个地方就是一条<strong>通道</strong>：你的公司在链上的专属角落，一个简短的标签，就像股票代码，你写入的每一条记录都带着它。任何想找你的记录的人，都能凭这个标签找到它们，而别人无法以这个标签写入任何记录。通道只需认领一次，用 Marigold 钱包发一笔交易——<code>lane claim ACME &lt;your company's key&gt; \"Acme Ltd\"</code>——向登记簿支付 100 MAGLD。一个标签归第一个有效认领它的人。认领记录在链上，所以不用填表，不用在我们这里开户，也没有人能把它收回；保存好钱包给你的交易编号，那就是你的所有权证明。<em>今天在测试网上</em>，你就可以用水龙头领来的测试币马上认领一条通道，熟悉流程、搭建你的集成；测试网的钱一文不值，测试网也可能在上线前重置，所以上线时，你要在主网上重新认领你真正的通道。"
   },
   {
    "id": 8,
@@ -146,8 +146,8 @@
    "id": 21,
    "kind": "block",
    "where": "p in #anchoring",
-   "en": "10 MAGLD a month per lane, which keeps the archive running whether or not anyone verifies. 0.01 MAGLD per verification call. Both are drawn from a balance you top up in marigold, and shown on your lane's page.",
-   "t": "每条通道每月 10 MAGLD，无论有没有人核验，这笔钱都用来维持归档节点运行。每次核验请求 0.01 MAGLD。两者都从你在 marigold 里充值的余额中扣除，并显示在你的通道页面上。"
+   "en": "10 MAGLD a month per lane, which keeps the archive running whether or not anyone verifies. 0.01 MAGLD per verification call. Both are drawn from a prepaid marigold account you keep topped up, and shown on your lane's page.",
+   "t": "每条通道每月 10 MAGLD，无论有没有人核验，这笔钱都用来维持归档节点运行。每次核验请求 0.01 MAGLD。两者都从你在 marigold 服务上开设的预付费账户中扣除（账户余额由你自己按时充值），并显示在你的通道页面上。"
   },
   {
    "id": 22,
