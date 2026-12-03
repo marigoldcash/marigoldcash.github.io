@@ -335,8 +335,8 @@
    "id": 48,
    "kind": "block",
    "where": "p in #lost-notes",
-   "en": "So keep a backup — the wallet can keep one for you, see the answers below — and please read them rather than assuming it works the way other wallets do. It does not.",
-   "t": "Quindi tieni un backup (il portafoglio può tenerlo per te, vedi le risposte qui sotto) e leggile, per favore, invece di dare per scontato che funzioni come negli altri portafogli. Non è così."
+   "en": "So keep a backup. The wallet keeps one for you, and it does not work the way other wallets' backups do: the backup is your notes, the 24 words are only the key to it, and you need both.",
+   "t": "Quindi tieni un backup. Il portafoglio ne tiene uno per te, e non funziona come i backup degli altri portafogli: il backup sono le tue banconote, le 24 parole sono solo la chiave per aprirlo, e ti servono tutte e due le cose."
   },
   {
    "id": 49,
@@ -405,8 +405,8 @@
    "id": 58,
    "kind": "block",
    "where": "td in #words-are-not-a-backup",
-   "en": "<strong>Nothing.</strong> A backup never opens with the password (see the next answer)",
-   "t": "<strong>Niente.</strong> Un backup non si apre mai con la password (vedi la risposta successiva)"
+   "en": "<strong>Nothing.</strong> A backup opens only with the 24 words, never with the password",
+   "t": "<strong>Niente.</strong> Un backup si apre solo con le 24 parole, mai con la password"
   },
   {
    "id": 59,

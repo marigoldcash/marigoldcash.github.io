@@ -335,8 +335,8 @@
    "id": 48,
    "kind": "block",
    "where": "p in #lost-notes",
-   "en": "So keep a backup — the wallet can keep one for you, see the answers below — and please read them rather than assuming it works the way other wallets do. It does not.",
-   "t": "所以要留一份备份——钱包可以替你保管一份，见后面的回答——并且请把那些回答读一读，而不是以为它和其他钱包的做法一样。它不一样。"
+   "en": "So keep a backup. The wallet keeps one for you, and it does not work the way other wallets' backups do: the backup is your notes, the 24 words are only the key to it, and you need both.",
+   "t": "所以要留一份备份。钱包会替你保管一份，而且它和其他钱包的备份不一样：备份就是你的纸币，24 个单词只是打开它的钥匙，两样你都需要。"
   },
   {
    "id": 49,
@@ -405,8 +405,8 @@
    "id": 58,
    "kind": "block",
    "where": "td in #words-are-not-a-backup",
-   "en": "<strong>Nothing.</strong> A backup never opens with the password (see the next answer)",
-   "t": "<strong>什么也找不回。</strong>备份从来不能用密码打开（见下一个回答）"
+   "en": "<strong>Nothing.</strong> A backup opens only with the 24 words, never with the password",
+   "t": "<strong>什么也找不回。</strong>备份只能用 24 个单词打开，绝不能用密码打开"
   },
   {
    "id": 59,
