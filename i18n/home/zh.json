@@ -760,55 +760,83 @@
   },
   {
    "id": 109,
+   "kind": "block",
+   "where": "p.kicker in #sponsors",
+   "en": "Sponsors",
+   "t": "赞助方"
+  },
+  {
+   "id": 110,
+   "kind": "block",
+   "where": "h2 in #sponsors",
+   "en": "Sponsored by timepro360.com",
+   "t": "由 timepro360.com 赞助"
+  },
+  {
+   "id": 111,
+   "kind": "block",
+   "where": "p in #sponsors",
+   "en": "<a href=\"https://timepro360.com\">timepro360.com</a>, a global time and attendance company, sponsors Marigold and will anchor its attendance records on the chain when the main network launches. Sponsors pay for the work and get no say over the chain.",
+   "t": "<a href=\"https://timepro360.com\">timepro360.com</a> 是一家全球性的考勤管理公司，它赞助 Marigold，并将在主网上线后把自己的考勤记录锚定在链上。赞助方为 Marigold 的开发出钱，但对这条链没有任何发言权。"
+  },
+  {
+   "id": 112,
+   "kind": "block",
+   "where": "p.row in #sponsors",
+   "en": "<a class=\"btn\" href=\"/companies/#sponsors\">Sponsoring Marigold</a>",
+   "t": "<a class=\"btn\" href=\"/companies/#sponsors\">成为赞助方</a>"
+  },
+  {
+   "id": 113,
    "kind": "string:note_windows",
    "where": "script message note_windows",
    "en": "An installer. Windows shows a blue screen once: More info, Run anyway.",
    "t": "这是一个安装程序。Windows 会显示一次蓝色界面：点「更多信息」，再点「仍要运行」。"
   },
   {
-   "id": 110,
+   "id": 114,
    "kind": "string:note_macos_arm64",
    "where": "script message note_macos_arm64",
    "en": "Not sure which Mac? Apple menu, About This Mac: a chip named M-something is Apple silicon.",
    "t": "不确定是哪种 Mac？打开苹果菜单 >「关于本机」：芯片名称以 M 开头的，就是 Apple 芯片。"
   },
   {
-   "id": 111,
+   "id": 115,
    "kind": "string:note_macos_x86_64",
    "where": "script message note_macos_x86_64",
    "en": "A disk image: drag Marigold to Applications. For Macs with an Intel processor.",
    "t": "磁盘映像：把 Marigold 拖到「应用程序」。适用于搭载 Intel 处理器的 Mac。"
   },
   {
-   "id": 112,
+   "id": 116,
    "kind": "string:note_linux_deb",
    "where": "script message note_linux_deb",
    "en": "A package for Debian, Ubuntu, Mint and their relatives.",
    "t": "适用于 Debian、Ubuntu、Mint 及其衍生发行版的软件包。"
   },
   {
-   "id": 113,
+   "id": 117,
    "kind": "string:note_linux_rpm",
    "where": "script message note_linux_rpm",
    "en": "A package for Fedora, openSUSE, RHEL and their relatives.",
    "t": "适用于 Fedora、openSUSE、RHEL 及其衍生发行版的软件包。"
   },
   {
-   "id": 114,
+   "id": 118,
    "kind": "string:note_linux_appimage",
    "where": "script message note_linux_appimage",
    "en": "One file that runs on any Linux. No install.",
    "t": "一个文件，任何 Linux 上都能运行。无需安装。"
   },
   {
-   "id": 115,
+   "id": 119,
    "kind": "string:download",
    "where": "script message download",
    "en": "Download",
    "t": "下载"
   },
   {
-   "id": 116,
+   "id": 120,
    "kind": "string:download_version",
    "where": "script message download_version",
    "en": "Download {version}",

@@ -166,19 +166,54 @@
   {
    "id": 24,
    "kind": "block",
+   "where": "p.kicker in #sponsors",
+   "en": "Sponsors",
+   "t": "赞助方"
+  },
+  {
+   "id": 25,
+   "kind": "block",
+   "where": "h2 in #sponsors",
+   "en": "Who pays for the work",
+   "t": "谁为这些工作出钱"
+  },
+  {
+   "id": 26,
+   "kind": "block",
+   "where": "p in #sponsors",
+   "en": "Marigold is built by a non-profit, and sponsors pay for the work. Our first sponsor is <a href=\"https://timepro360.com\">timepro360.com</a>, a global time and attendance company, which will anchor its attendance records on the chain when the main network launches.",
+   "t": "Marigold 由一家非营利机构构建，工作经费来自赞助方。我们的第一家赞助方是 <a href=\"https://timepro360.com\">timepro360.com</a>，一家全球性的考勤管理公司；主网上线后，它将把自己的考勤记录锚定在链上。"
+  },
+  {
+   "id": 27,
+   "kind": "block",
+   "where": "p in #sponsors",
+   "en": "A sponsor pays for the work and gets nothing on the chain in return: no say over its rules, and no favours on it. A sponsor's lane is claimed and paid for like anyone else's.",
+   "t": "赞助方为这些工作出钱，但在链上得不到任何回报：对链的规则没有任何发言权，在链上也不享受任何特殊待遇。赞助方的通道和其他任何人的一样认领、一样付费。"
+  },
+  {
+   "id": 28,
+   "kind": "block",
+   "where": "p in #sponsors",
+   "en": "If your company would like to sponsor Marigold, <a href=\"https://marigoldcash.t.me\">get in touch on Telegram</a>.",
+   "t": "如果你的公司愿意赞助 Marigold，请<a href=\"https://marigoldcash.t.me\">在 Telegram 上联系我们</a>。"
+  },
+  {
+   "id": 29,
+   "kind": "block",
    "where": "p.kicker in #who",
    "en": "Who runs this",
    "t": "由谁运营"
   },
   {
-   "id": 25,
+   "id": 30,
    "kind": "block",
    "where": "h2 in #who",
    "en": "The archive, the service and the chain are three different things",
    "t": "归档节点、服务和链，是三样不同的东西"
   },
   {
-   "id": 26,
+   "id": 31,
    "kind": "block",
    "where": "p in #who",
    "en": "The chain is public and belongs to nobody; your lane, your proofs and anyone's ability to verify them live there and depend on no company. The archival node and the verification service are run by the non-profit marigold.cash Ltd, the company that builds the Marigold software, and they are a convenience, not a dependency. <a href=\"/about/\">Who we are</a> says what the company is and what it does.",

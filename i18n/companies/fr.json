@@ -166,19 +166,54 @@
   {
    "id": 24,
    "kind": "block",
+   "where": "p.kicker in #sponsors",
+   "en": "Sponsors",
+   "t": "Sponsors"
+  },
+  {
+   "id": 25,
+   "kind": "block",
+   "where": "h2 in #sponsors",
+   "en": "Who pays for the work",
+   "t": "Qui paie le travail"
+  },
+  {
+   "id": 26,
+   "kind": "block",
+   "where": "p in #sponsors",
+   "en": "Marigold is built by a non-profit, and sponsors pay for the work. Our first sponsor is <a href=\"https://timepro360.com\">timepro360.com</a>, a global time and attendance company, which will anchor its attendance records on the chain when the main network launches.",
+   "t": "Marigold est construit par une société à but non lucratif, et ce sont les sponsors qui paient le travail. Notre premier sponsor est <a href=\"https://timepro360.com\">timepro360.com</a>, une entreprise internationale de gestion des temps et des présences, qui ancrera ses relevés de présence sur la chaîne au lancement du réseau principal."
+  },
+  {
+   "id": 27,
+   "kind": "block",
+   "where": "p in #sponsors",
+   "en": "A sponsor pays for the work and gets nothing on the chain in return: no say over its rules, and no favours on it. A sponsor's lane is claimed and paid for like anyone else's.",
+   "t": "Un sponsor paie le travail et ne reçoit rien en retour sur la chaîne : aucun pouvoir de décision sur ses règles, et aucun traitement de faveur. Le couloir d'un sponsor se réserve et se paie comme celui de n'importe qui."
+  },
+  {
+   "id": 28,
+   "kind": "block",
+   "where": "p in #sponsors",
+   "en": "If your company would like to sponsor Marigold, <a href=\"https://marigoldcash.t.me\">get in touch on Telegram</a>.",
+   "t": "Si votre entreprise souhaite sponsoriser Marigold, <a href=\"https://marigoldcash.t.me\">contactez-nous sur Telegram</a>."
+  },
+  {
+   "id": 29,
+   "kind": "block",
    "where": "p.kicker in #who",
    "en": "Who runs this",
    "t": "Qui fait tourner tout cela"
   },
   {
-   "id": 25,
+   "id": 30,
    "kind": "block",
    "where": "h2 in #who",
    "en": "The archive, the service and the chain are three different things",
    "t": "L'archive, le service et la chaîne sont trois choses différentes"
   },
   {
-   "id": 26,
+   "id": 31,
    "kind": "block",
    "where": "p in #who",
    "en": "The chain is public and belongs to nobody; your lane, your proofs and anyone's ability to verify them live there and depend on no company. The archival node and the verification service are run by the non-profit marigold.cash Ltd, the company that builds the Marigold software, and they are a convenience, not a dependency. <a href=\"/about/\">Who we are</a> says what the company is and what it does.",

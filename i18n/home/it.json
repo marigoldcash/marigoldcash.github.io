@@ -760,55 +760,83 @@
   },
   {
    "id": 109,
+   "kind": "block",
+   "where": "p.kicker in #sponsors",
+   "en": "Sponsors",
+   "t": "Sponsor"
+  },
+  {
+   "id": 110,
+   "kind": "block",
+   "where": "h2 in #sponsors",
+   "en": "Sponsored by timepro360.com",
+   "t": "Con il sostegno di timepro360.com"
+  },
+  {
+   "id": 111,
+   "kind": "block",
+   "where": "p in #sponsors",
+   "en": "<a href=\"https://timepro360.com\">timepro360.com</a>, a global time and attendance company, sponsors Marigold and will anchor its attendance records on the chain when the main network launches. Sponsors pay for the work and get no say over the chain.",
+   "t": "<a href=\"https://timepro360.com\">timepro360.com</a>, un'azienda internazionale di rilevazione presenze, sponsorizza Marigold e ancorerà sulla catena i propri registri delle presenze quando partirà la rete principale. Gli sponsor pagano il lavoro e non hanno nessuna voce in capitolo sulla catena."
+  },
+  {
+   "id": 112,
+   "kind": "block",
+   "where": "p.row in #sponsors",
+   "en": "<a class=\"btn\" href=\"/companies/#sponsors\">Sponsoring Marigold</a>",
+   "t": "<a class=\"btn\" href=\"/companies/#sponsors\">Diventa sponsor</a>"
+  },
+  {
+   "id": 113,
    "kind": "string:note_windows",
    "where": "script message note_windows",
    "en": "An installer. Windows shows a blue screen once: More info, Run anyway.",
    "t": "Un programma di installazione. Windows mostra una volta una schermata blu: Ulteriori informazioni, Esegui comunque."
   },
   {
-   "id": 110,
+   "id": 114,
    "kind": "string:note_macos_arm64",
    "where": "script message note_macos_arm64",
    "en": "Not sure which Mac? Apple menu, About This Mac: a chip named M-something is Apple silicon.",
    "t": "Non sai quale Mac hai? Menu Apple, Informazioni su questo Mac: un chip che si chiama M-qualcosa è Apple silicon."
   },
   {
-   "id": 111,
+   "id": 115,
    "kind": "string:note_macos_x86_64",
    "where": "script message note_macos_x86_64",
    "en": "A disk image: drag Marigold to Applications. For Macs with an Intel processor.",
    "t": "Un'immagine disco: trascina Marigold in Applicazioni. Per i Mac con processore Intel."
   },
   {
-   "id": 112,
+   "id": 116,
    "kind": "string:note_linux_deb",
    "where": "script message note_linux_deb",
    "en": "A package for Debian, Ubuntu, Mint and their relatives.",
    "t": "Un pacchetto per Debian, Ubuntu, Mint e distribuzioni simili."
   },
   {
-   "id": 113,
+   "id": 117,
    "kind": "string:note_linux_rpm",
    "where": "script message note_linux_rpm",
    "en": "A package for Fedora, openSUSE, RHEL and their relatives.",
    "t": "Un pacchetto per Fedora, openSUSE, RHEL e distribuzioni simili."
   },
   {
-   "id": 114,
+   "id": 118,
    "kind": "string:note_linux_appimage",
    "where": "script message note_linux_appimage",
    "en": "One file that runs on any Linux. No install.",
    "t": "Un solo file che funziona su qualsiasi Linux. Nessuna installazione."
   },
   {
-   "id": 115,
+   "id": 119,
    "kind": "string:download",
    "where": "script message download",
    "en": "Download",
    "t": "Scarica"
   },
   {
-   "id": 116,
+   "id": 120,
    "kind": "string:download_version",
    "where": "script message download_version",
    "en": "Download {version}",
