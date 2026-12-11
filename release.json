@@ -26,34 +26,34 @@
     }
   ],
   "release": {
-    "version": "2.91.359",
-    "issued_at": 1796272561,
+    "version": "2.92.360",
+    "issued_at": 1797017703,
     "assets": {
-      "marigold-cli-linux-arm64": "16d26fe02252945848e1915aa4682883e8245a1d8a7d7366c744688df55c9a97",
-      "marigold-cli-linux-x86_64": "e950b4e6e34f51fab11e2c2bcddea7f657ae1549391b419c82f530cac5e54cc3",
-      "marigold-cli-macos-arm64": "c7641f9a23879bcd4e9fe47c3d34d747d467c5568df27b4ec3e7a1d646e3e755",
-      "marigold-cli-macos-universal": "8655cc1a1a85e3379beb4a443704be1692b58298f4737abd5fddd4598050917a",
-      "marigold-cli-macos-x86_64": "6a9639c5b95d87c03ff7fa636d53ce54c88b1890077028c823a13bc0ed128aa5",
-      "marigold-cli-windows-x86_64.exe": "2af4d5bec3ae73d1a9f0bd86e0ed3f86e8525c3571e80c175965d6fdc1d5ce71",
-      "marigold-trustee-signer-linux-arm64": "a0765d7aa7ac2a98760fbee4c88501dcdeaa4be2b3560f940a9b60a9eb721bb8",
-      "marigoldd-linux-arm64": "da54d53ba3d44357bb94d50981639b858d8138669a4ee91d63f913ccf2322a58"
+      "marigold-cli-linux-arm64": "2c163ddd9f0d57ad2f434a2cf6bf72f43d19cb5d39ed1e2453233cbcab25a1c6",
+      "marigold-cli-linux-x86_64": "a3ad6da1694e0e9130dad2d2de6934ca2a5cf08e02f8c57899cfe4ba5637e68d",
+      "marigold-cli-macos-arm64": "c6b2158f8ff09331ba663992fe60b1a01aa522f9baa4bb7af925efbd02a3224a",
+      "marigold-cli-macos-universal": "7d2b42824e96c5226fc821506c337c1f44c5b3bf7dc378f505cc0343f0e3c729",
+      "marigold-cli-macos-x86_64": "c4debfc8ca8cc5b8e8d93a5767a04726f9217aa2d8f54c626c395f5bd24d8b5f",
+      "marigold-cli-windows-x86_64.exe": "dc5aa4ad02316d3712a801882b946d53148f04fe0b4a59fab140f23c2c32a4ed",
+      "marigold-trustee-signer-linux-arm64": "4be8f538be7fec07c2c84366876842fece4adf5744929d2ed601fdf196475426",
+      "marigoldd-linux-arm64": "1c6d59ad801f3864b8f712e19aec224d58ead54d405e2b02ec8a7c1eb5e49061"
     },
     "signatures": [
       {
         "trustee": 0,
-        "signature": "843ddbe5a21f6dd3dc114fc6cc2f7067527153f76bfddf8c0312e5de02e0d5fe7a216489bca8bc3ab3732995519cb3b0e0c94fe888a021a6ec77b0928d4d4398"
+        "signature": "f1262d40484413eb610894dbf68fee6941a7ce695688b5766085b61f521dfacb32e332d06f4d3b0fc04a3a6d6f610f90af919904630a3e47d6aa9a7596ac5ea2"
       },
       {
         "trustee": 1,
-        "signature": "6305bf06c743ebd6210bd5a92bb50d2841cc6124457df7831ac39c537aa7b3c99b342e60b68bcffb4ba27a4f2bd1dbc95c0adec193d1acaca03fe55f0741d42b"
+        "signature": "8fcc94e7c9bdc80ffa12d12fb6ee59373ff990802d9456f6d044a36fa08294fc58ae6bc6cc7d81991eb7f3ab94787f6fa232cd94ba13dd6e736e98a0cb80f619"
       },
       {
         "trustee": 2,
-        "signature": "c6e42ecd45b71396d77f2b1c83d82a6435b3dc1dbbbc109d13e54569f7566858641837134de438f2e6ab1fabb7f75add3534ca16e5b5ed92bf7e50062795a4d4"
+        "signature": "bbd09e6827516e84d9530670d7a1d735b949be7d77ca421dcea901ab6e452942812cfd3fb8ec1d71355ea336880603ac2d1cd235dacae30f72f6d6663f3ff4be"
       },
       {
         "trustee": 3,
-        "signature": "e1632c74907d5b5c8351850f416c764766c1e77d9c62868407380dab81d9aa35e6cd15860aad7d3670c911b45a9ebe57987b59871bb60fd3c19d452c3ed7cf73"
+        "signature": "5a0cc56aecae639110908541fc8e3243e6b576affb5a915e7d1ff244cc545b2159ab5646b46ea4e4f10646f85764dcacdf7fdcf6c4e461cbd7d457a97c2958c7"
       }
     ]
   }
